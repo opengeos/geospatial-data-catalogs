@@ -35,7 +35,7 @@
         ],
         "stacOrCswTbox": [
             "2020-11-01T00:00:00.000Z",
-            "2026-12-02T00:00:00.000Z"
+            "2026-12-09T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -91,7 +91,7 @@
         ],
         "stacOrCswTbox": [
             "2022-11-01T03:00:00.000Z",
-            "2026-12-01T00:00:00.000Z"
+            "2026-12-08T00:00:00.000Z"
         ],
         "mainVariables": [
             "Velocity",
@@ -143,7 +143,7 @@
         ],
         "stacOrCswTbox": [
             "2021-10-01T00:00:00.000Z",
-            "2026-12-01T00:00:00.000Z"
+            "2026-12-07T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -198,7 +198,7 @@
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            "2026-10-06T00:00:00.000Z"
+            "2026-10-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -256,14 +256,7 @@
             "1993-01-01T00:00:00.000Z",
             "2025-12-31T00:00:00.000Z"
         ],
-        "mainVariables": [
-            "Temperature",
-            "Salinity",
-            "Sea surface height",
-            "Velocity",
-            "Mixed layer thickness",
-            "Sea ice"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 82,
         "thumbnailMeta": {
@@ -272,7 +265,59 @@
                 "tags": []
             }
         },
-        "tempExtentEnd": "2024-12-15",
+        "tempExtentEnd": "2025-12-15",
+        "omiFigureUrl": null
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Global Ocean Low Resolution Ensemble Physics Reanalysis",
+        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/GLOBAL_MULTIYEAR_PHY_LR-ENS_001_034.jpg",
+        "sources": [
+            "Numerical models"
+        ],
+        "processingLevel": "Level 4",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": {
+            "row": {
+                "magnitude": 1,
+                "units": "degree"
+            },
+            "column": {
+                "magnitude": 1,
+                "units": "degree"
+            }
+        },
+        "vertLevels": 75,
+        "tempExtentBegin": "1961-01-01",
+        "tempResolutions": [
+            "Monthly"
+        ],
+        "stacOrCswBbox": [
+            -180,
+            -80,
+            179,
+            90
+        ],
+        "stacOrCswTbox": [
+            "1961-01-01T00:00:00.000Z",
+            "2024-12-01T00:00:00.000Z"
+        ],
+        "mainVariables": [],
+        "_isViewableOmi": false,
+        "numLayers": 73,
+        "thumbnailMeta": {
+            "basemapId": "light",
+            "overlays": {
+                "tags": [
+                    {
+                        "name": "CIGAR-CS"
+                    }
+                ]
+            }
+        },
+        "tempExtentEnd": "2024-12-31",
         "omiFigureUrl": null
     },
     {
@@ -310,7 +355,7 @@
         ],
         "stacOrCswTbox": [
             "1980-01-01T00:00:00.000Z",
-            "2026-08-31T21:00:00.000Z"
+            "2026-09-30T21:00:00.000Z"
         ],
         "mainVariables": [
             "Velocity",
@@ -436,7 +481,7 @@
                 ]
             }
         },
-        "tempExtentEnd": "2025-06-30",
+        "tempExtentEnd": "2025-12-31",
         "omiFigureUrl": null
     },
     {
@@ -475,11 +520,11 @@
         ],
         "stacOrCswTbox": [
             "2021-07-05T00:00:00.000Z",
-            "2026-11-30T23:00:00.000Z"
+            "2026-12-07T23:00:00.000Z"
         ],
         "mainVariables": [],
         "_isViewableOmi": false,
-        "numLayers": 73,
+        "numLayers": 75,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -523,7 +568,7 @@
         ],
         "stacOrCswTbox": [
             "2024-11-28T00:00:00.000Z",
-            "2026-11-29T11:00:00.000Z"
+            "2026-12-05T23:00:00.000Z"
         ],
         "mainVariables": [
             "Velocity",
@@ -562,8 +607,8 @@
                 "units": "km"
             }
         },
-        "vertLevels": 40,
-        "tempExtentBegin": "2019-05-04",
+        "vertLevels": 44,
+        "tempExtentBegin": "2022-11-24",
         "tempResolutions": [
             "Daily",
             "Monthly"
@@ -575,19 +620,12 @@
             90
         ],
         "stacOrCswTbox": [
-            "2019-01-01T00:00:00.000Z",
-            "2026-11-30T00:00:00.000Z"
+            "2024-10-26T00:00:00.000Z",
+            "2026-12-07T00:00:00.000Z"
         ],
-        "mainVariables": [
-            "Plankton",
-            "Organic carbon",
-            "Nutrients",
-            "Oxygen",
-            "Carbonate system",
-            "Optics"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
-        "numLayers": 28,
+        "numLayers": 30,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -631,14 +669,12 @@
             90.0
         ],
         "stacOrCswTbox": [
-            "2019-08-01T00:00:00.000Z",
-            "2026-11-29T23:00:00.000Z"
+            "2024-11-01T00:00:00.000Z",
+            "2026-12-06T23:00:00.000Z"
         ],
-        "mainVariables": [
-            "Sea ice"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
-        "numLayers": 22,
+        "numLayers": 24,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -682,11 +718,11 @@
         ],
         "stacOrCswTbox": [
             "2018-01-01T00:00:00.000Z",
-            "2026-11-30T23:45:00.000Z"
+            "2026-12-07T23:45:00.000Z"
         ],
         "mainVariables": [],
         "_isViewableOmi": false,
-        "numLayers": 5,
+        "numLayers": 7,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -777,7 +813,7 @@
             }
         },
         "vertLevels": null,
-        "tempExtentBegin": "1964-01-01",
+        "tempExtentBegin": "1960-01-01",
         "tempResolutions": [
             "Hourly",
             "Multi-yearly"
@@ -798,14 +834,14 @@
             "Sea ice"
         ],
         "_isViewableOmi": false,
-        "numLayers": 15,
+        "numLayers": 18,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
                 "tags": []
             }
         },
-        "tempExtentEnd": "2025-03-31",
+        "tempExtentEnd": "2026-07-31",
         "omiFigureUrl": null
     },
     {
@@ -892,7 +928,7 @@
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            "2026-07-31T00:00:00.000Z"
+            "2026-08-31T00:00:00.000Z"
         ],
         "mainVariables": [],
         "_isViewableOmi": false,
@@ -938,23 +974,16 @@
         "stacOrCswBbox": [
             9.0415325165,
             53.0082931519,
-            30.208656311,
+            30.2079868317,
             65.891418457
         ],
         "stacOrCswTbox": [
-            "2021-11-01T00:00:00.000Z",
-            "2026-11-30T12:00:00.000Z"
+            "2024-11-01T00:00:00.000Z",
+            "2026-12-06T12:00:00.000Z"
         ],
-        "mainVariables": [
-            "Temperature",
-            "Salinity",
-            "Sea surface height",
-            "Velocity",
-            "Mixed layer thickness",
-            "Sea ice"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
-        "numLayers": 49,
+        "numLayers": 70,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -991,21 +1020,21 @@
             "Hourly"
         ],
         "stacOrCswBbox": [
-            9.0138874054,
+            9.0138082504,
             53.0082893372,
-            30.2077388763,
-            65.9077758789
+            30.2084217072,
+            65.9085617065
         ],
         "stacOrCswTbox": [
-            "2021-10-01T01:00:00.000Z",
-            "2026-11-30T12:00:00.000Z"
+            "2024-11-02T01:00:00.000Z",
+            "2026-12-07T12:00:00.000Z"
         ],
         "mainVariables": [
             "Velocity",
             "Wave"
         ],
         "_isViewableOmi": false,
-        "numLayers": 21,
+        "numLayers": 23,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -1045,16 +1074,16 @@
         "stacOrCswBbox": [
             9.0415325165,
             53.0082931519,
-            30.208656311,
+            30.2079868317,
             65.891418457
         ],
         "stacOrCswTbox": [
-            "2022-11-01T00:00:00.000Z",
-            "2026-11-29T00:00:00.000Z"
+            "2024-11-01T00:00:00.000Z",
+            "2026-12-06T00:00:00.000Z"
         ],
         "mainVariables": [],
         "_isViewableOmi": false,
-        "numLayers": 40,
+        "numLayers": 47,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -1267,7 +1296,7 @@
         ],
         "stacOrCswTbox": [
             "2021-11-01T00:00:00.000Z",
-            "2026-11-29T00:00:00.000Z"
+            "2026-12-07T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -1277,7 +1306,7 @@
             "Mixed layer thickness"
         ],
         "_isViewableOmi": false,
-        "numLayers": 57,
+        "numLayers": 59,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -1321,7 +1350,7 @@
         ],
         "stacOrCswTbox": [
             "2024-08-17T00:00:00.000Z",
-            "2026-12-01T11:00:00.000Z"
+            "2026-12-08T11:00:00.000Z"
         ],
         "mainVariables": [
             "Velocity",
@@ -1373,8 +1402,8 @@
             47
         ],
         "stacOrCswTbox": [
-            "2023-10-01T00:00:00.000Z",
-            "2026-11-30T23:00:00.000Z"
+            "2024-11-01T00:00:00.000Z",
+            "2026-12-07T23:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -1384,7 +1413,7 @@
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 40,
+        "numLayers": 53,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -1493,7 +1522,7 @@
             "Wave"
         ],
         "_isViewableOmi": false,
-        "numLayers": 35,
+        "numLayers": 38,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -1597,7 +1626,7 @@
         ],
         "stacOrCswTbox": [
             "2024-10-01T00:00:00.000Z",
-            "2026-12-01T00:00:00.000Z"
+            "2026-12-08T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -1651,15 +1680,12 @@
             56.000919342
         ],
         "stacOrCswTbox": [
-            "2022-11-26T00:00:00.000Z",
-            "2026-11-30T23:00:00.000Z"
+            "2024-11-25T00:00:00.000Z",
+            "2026-12-07T23:00:00.000Z"
         ],
-        "mainVariables": [
-            "Velocity",
-            "Wave"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
-        "numLayers": 23,
+        "numLayers": 30,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -1705,7 +1731,7 @@
         ],
         "stacOrCswTbox": [
             "2024-10-01T00:00:00.000Z",
-            "2026-11-28T00:00:00.000Z"
+            "2026-12-05T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -1925,7 +1951,7 @@
         ],
         "stacOrCswTbox": [
             "2023-11-01T00:00:00.000Z",
-            "2026-11-29T23:00:00.000Z"
+            "2026-12-07T23:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -1935,7 +1961,7 @@
             "Mixed layer thickness"
         ],
         "_isViewableOmi": false,
-        "numLayers": 46,
+        "numLayers": 53,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -1979,7 +2005,7 @@
         ],
         "stacOrCswTbox": [
             "2024-11-06T00:00:00.000Z",
-            "2026-12-01T11:00:00.000Z"
+            "2026-12-08T11:00:00.000Z"
         ],
         "mainVariables": [
             "Velocity",
@@ -2030,18 +2056,12 @@
             45.9791679382
         ],
         "stacOrCswTbox": [
-            "2024-07-23T00:00:00.000Z",
-            "2026-11-30T00:00:00.000Z"
+            "2024-09-01T00:00:00.000Z",
+            "2026-12-07T00:00:00.000Z"
         ],
-        "mainVariables": [
-            "Plankton",
-            "Nutrients",
-            "Oxygen",
-            "Carbonate system",
-            "Optics"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
-        "numLayers": 52,
+        "numLayers": 76,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -2251,7 +2271,7 @@
         ],
         "stacOrCswTbox": [
             "2024-08-02T00:00:00.000Z",
-            "2026-11-28T00:00:00.000Z"
+            "2026-12-05T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -2261,7 +2281,7 @@
             "Mixed layer thickness"
         ],
         "_isViewableOmi": false,
-        "numLayers": 39,
+        "numLayers": 56,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -2306,7 +2326,7 @@
         ],
         "stacOrCswTbox": [
             "2024-07-29T00:00:00.000Z",
-            "2026-11-27T00:00:00.000Z"
+            "2026-12-04T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -2365,7 +2385,7 @@
         ],
         "stacOrCswTbox": [
             "2024-08-06T00:00:00.000Z",
-            "2026-11-27T23:00:00.000Z"
+            "2026-12-04T23:00:00.000Z"
         ],
         "mainVariables": [
             "Velocity",
@@ -2417,7 +2437,7 @@
         ],
         "stacOrCswTbox": [
             "2024-07-29T00:00:00.000Z",
-            "2026-11-27T00:00:00.000Z"
+            "2026-12-04T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -2496,6 +2516,58 @@
     },
     {
         "catalogue": "CMEMS",
+        "title": "Atlantic - European North West Shelf - Wave Physics Reanalysis",
+        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/NWSHELF_MULTIYEAR_WAV_004_015.jpg",
+        "sources": [
+            "Numerical models"
+        ],
+        "processingLevel": "Level 4",
+        "areas": [
+            "Atlantic: NW European Shelf",
+            "Atlantic: North"
+        ],
+        "geoResolution": {
+            "row": {
+                "magnitude": 0.03,
+                "units": "degree"
+            },
+            "column": {
+                "magnitude": 0.0135,
+                "units": "degree"
+            }
+        },
+        "vertLevels": null,
+        "tempExtentBegin": "1980-01-01",
+        "tempResolutions": [
+            "Hourly"
+        ],
+        "stacOrCswBbox": [
+            -16,
+            46,
+            13,
+            62.7432403564
+        ],
+        "stacOrCswTbox": [
+            "1980-01-01T00:00:00.000Z",
+            "2026-08-31T23:00:00.000Z"
+        ],
+        "mainVariables": [
+            "Velocity",
+            "Wave"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 34,
+        "thumbnailMeta": {
+            "basemapId": "light",
+            "overlays": {
+                "tags": []
+            }
+        },
+        "tempExtentEnd": null,
+        "omiFigureUrl": null
+    },
+    {
+        "catalogue": "CMEMS",
         "title": "Atlantic- European North West Shelf- Wave Physics Reanalysis",
         "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/NWSHELF_REANALYSIS_WAV_004_015.jpg",
         "sources": [
@@ -2524,7 +2596,7 @@
         "stacOrCswBbox": [
             -16,
             46,
-            13,
+            12.9999713898,
             62.7438468933
         ],
         "stacOrCswTbox": [
@@ -2536,7 +2608,7 @@
             "Wave"
         ],
         "_isViewableOmi": false,
-        "numLayers": 19,
+        "numLayers": 17,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -2637,13 +2709,13 @@
         ],
         "stacOrCswTbox": [
             "2022-05-03T00:00:00.000Z",
-            "2026-11-21T16:08:02.969Z"
+            "2026-11-28T16:09:01.984Z"
         ],
         "mainVariables": [
             "Sea surface height"
         ],
         "_isViewableOmi": false,
-        "numLayers": 141,
+        "numLayers": 142,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -2688,7 +2760,7 @@
         ],
         "stacOrCswTbox": [
             "2022-10-04T00:00:00.000Z",
-            "2026-11-22T00:00:00.000Z"
+            "2026-11-29T00:00:00.000Z"
         ],
         "mainVariables": [
             "Sea surface height",
@@ -2909,13 +2981,13 @@
         ],
         "stacOrCswTbox": [
             "2022-03-14T01:03:00.000Z",
-            "2026-11-21T15:20:23.000Z"
+            "2026-11-28T16:05:49.000Z"
         ],
         "mainVariables": [
             "Sea surface height"
         ],
         "_isViewableOmi": false,
-        "numLayers": 141,
+        "numLayers": 142,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -2965,7 +3037,7 @@
         ],
         "stacOrCswTbox": [
             "2022-10-04T00:00:00.000Z",
-            "2026-11-22T00:00:00.000Z"
+            "2026-11-29T00:00:00.000Z"
         ],
         "mainVariables": [
             "Sea surface height",
@@ -3398,15 +3470,16 @@
             89.9972229004
         ],
         "stacOrCswTbox": [
-            "2026-11-04T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-05T00:00:00.000Z",
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
+            "Organic carbon",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 101,
+        "numLayers": 126,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -3458,14 +3531,15 @@
         ],
         "stacOrCswTbox": [
             "2023-04-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
+            "Organic carbon",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 110,
+        "numLayers": 133,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -3620,21 +3694,21 @@
             "Daily"
         ],
         "stacOrCswBbox": [
-            -180,
-            65,
-            180,
-            90
+            -179.995,
+            52.005,
+            179.995,
+            89.995
         ],
         "stacOrCswTbox": [
-            "2023-04-10T00:00:00.000Z",
-            null
+            "2026-11-17T00:00:00.000Z",
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 3,
+        "numLayers": 14,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -3737,15 +3811,15 @@
             65.9972229004
         ],
         "stacOrCswTbox": [
-            "2026-11-03T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-08T00:00:00.000Z",
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 75,
+        "numLayers": 95,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -3795,7 +3869,7 @@
         ],
         "stacOrCswTbox": [
             "2026-10-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton"
@@ -3849,7 +3923,7 @@
         ],
         "stacOrCswTbox": [
             "2020-01-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -3905,7 +3979,7 @@
         ],
         "stacOrCswTbox": [
             "2020-01-08T00:00:00.000Z",
-            "2026-10-01T00:00:00.000Z"
+            "2026-10-31T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -3960,7 +4034,7 @@
         ],
         "stacOrCswTbox": [
             "2026-10-31T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -4069,7 +4143,7 @@
         ],
         "stacOrCswTbox": [
             "2020-01-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -4125,7 +4199,7 @@
         ],
         "stacOrCswTbox": [
             "2020-01-02T00:00:00.000Z",
-            "2026-10-01T00:00:00.000Z"
+            "2026-10-29T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -4179,15 +4253,16 @@
             47.9986495972
         ],
         "stacOrCswTbox": [
-            "2026-11-07T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-09T00:00:00.000Z",
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
+            "Organic carbon",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 55,
+        "numLayers": 57,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -4236,14 +4311,15 @@
         ],
         "stacOrCswTbox": [
             "2025-12-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
+            "Organic carbon",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 17,
+        "numLayers": 51,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -4292,7 +4368,7 @@
         ],
         "stacOrCswTbox": [
             "2020-01-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -4349,7 +4425,7 @@
         ],
         "stacOrCswTbox": [
             "2020-01-01T00:00:00.000Z",
-            "2026-10-01T00:00:00.000Z"
+            "2026-10-31T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -4404,7 +4480,7 @@
         ],
         "stacOrCswTbox": [
             "2020-01-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -4460,7 +4536,7 @@
         ],
         "stacOrCswTbox": [
             "2020-01-01T00:00:00.000Z",
-            "2026-10-01T00:00:00.000Z"
+            "2026-10-31T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -4514,15 +4590,16 @@
             45.9986495972
         ],
         "stacOrCswTbox": [
-            "2026-11-06T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-09-21T00:00:00.000Z",
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
+            "Organic carbon",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 62,
+        "numLayers": 67,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -4571,14 +4648,15 @@
         ],
         "stacOrCswTbox": [
             "2022-01-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
+            "Organic carbon",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 17,
+        "numLayers": 59,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -4628,7 +4706,7 @@
         ],
         "stacOrCswTbox": [
             "2020-01-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -4685,7 +4763,7 @@
         ],
         "stacOrCswTbox": [
             "2020-01-04T00:00:00.000Z",
-            "2026-10-01T00:00:00.000Z"
+            "2026-10-31T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
@@ -4854,14 +4932,15 @@
         ],
         "stacOrCswTbox": [
             "1997-09-04T00:00:00.000Z",
-            "2026-11-14T00:00:00.000Z"
+            "2026-11-21T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
+            "Organic carbon",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 84,
+        "numLayers": 104,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -4913,14 +4992,15 @@
         ],
         "stacOrCswTbox": [
             "1997-09-01T00:00:00.000Z",
-            "2026-11-14T00:00:00.000Z"
+            "2026-11-21T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
+            "Organic carbon",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 121,
+        "numLayers": 144,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -4971,14 +5051,13 @@
         ],
         "stacOrCswTbox": [
             "1997-09-04T00:00:00.000Z",
-            "2026-11-13T00:00:00.000Z"
+            "2026-11-20T00:00:00.000Z"
         ],
         "mainVariables": [
-            "Plankton",
-            "Optics"
+            "Plankton"
         ],
         "_isViewableOmi": false,
-        "numLayers": 32,
+        "numLayers": 42,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -5082,14 +5161,14 @@
         ],
         "stacOrCswTbox": [
             "1997-09-04T00:00:00.000Z",
-            "2026-11-14T00:00:00.000Z"
+            "2026-11-21T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 75,
+        "numLayers": 95,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -5139,7 +5218,7 @@
         ],
         "stacOrCswTbox": [
             "1997-09-01T00:00:00.000Z",
-            "2026-11-13T00:00:00.000Z"
+            "2026-11-20T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton"
@@ -5193,14 +5272,15 @@
         ],
         "stacOrCswTbox": [
             "1997-09-04T00:00:00.000Z",
-            "2026-11-13T00:00:00.000Z"
+            "2026-11-20T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
+            "Organic carbon",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 56,
+        "numLayers": 58,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -5303,14 +5383,15 @@
         ],
         "stacOrCswTbox": [
             "1997-09-16T00:00:00.000Z",
-            "2026-11-13T00:00:00.000Z"
+            "2026-11-20T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
+            "Organic carbon",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 55,
+        "numLayers": 28,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -5359,13 +5440,15 @@
         ],
         "stacOrCswTbox": [
             "1997-09-01T00:00:00.000Z",
-            "2026-11-09T00:00:00.000Z"
+            "2026-11-16T00:00:00.000Z"
         ],
         "mainVariables": [
-            "Plankton"
+            "Plankton",
+            "Organic carbon",
+            "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 15,
+        "numLayers": 48,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -5413,14 +5496,15 @@
         ],
         "stacOrCswTbox": [
             "1997-09-16T00:00:00.000Z",
-            "2026-11-13T00:00:00.000Z"
+            "2026-11-20T00:00:00.000Z"
         ],
         "mainVariables": [
             "Plankton",
+            "Organic carbon",
             "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 62,
+        "numLayers": 67,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -5470,13 +5554,15 @@
         ],
         "stacOrCswTbox": [
             "1997-09-01T00:00:00.000Z",
-            "2026-11-09T00:00:00.000Z"
+            "2026-11-16T00:00:00.000Z"
         ],
         "mainVariables": [
-            "Plankton"
+            "Plankton",
+            "Organic carbon",
+            "Optics"
         ],
         "_isViewableOmi": false,
-        "numLayers": 15,
+        "numLayers": 56,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -5524,7 +5610,7 @@
         ],
         "stacOrCswTbox": [
             "2026-01-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -5581,7 +5667,7 @@
         ],
         "stacOrCswTbox": [
             "2020-12-20T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -5638,7 +5724,7 @@
         ],
         "stacOrCswTbox": [
             "2024-01-17T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -5698,7 +5784,7 @@
         ],
         "stacOrCswTbox": [
             "2020-12-20T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -5754,7 +5840,7 @@
         ],
         "stacOrCswTbox": [
             "2018-01-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -5808,7 +5894,7 @@
         ],
         "stacOrCswTbox": [
             "2019-03-11T00:00:00.000Z",
-            "2026-11-21T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -5862,7 +5948,7 @@
         ],
         "stacOrCswTbox": [
             "2023-08-10T00:00:00.000Z",
-            "2026-11-21T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -5916,7 +6002,7 @@
         ],
         "stacOrCswTbox": [
             "2022-05-01T00:00:00.000Z",
-            "2026-11-20T23:00:00.000Z"
+            "2026-11-27T23:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -5942,7 +6028,7 @@
     {
         "catalogue": "CMEMS",
         "title": "Black Sea - High Resolution and Ultra High Resolution L3S Sea Surface Temperature",
-        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SST_BS_SST_L3S_NRT_OBSERVATIONS_010_013.jpg",
+        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SST_BLK_PHY_L3S_NRT_010_013.jpg",
         "sources": [
             "Satellite observations"
         ],
@@ -5973,7 +6059,7 @@
         ],
         "stacOrCswTbox": [
             "2008-01-01T00:00:00.000Z",
-            "2026-11-21T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -5996,7 +6082,7 @@
     {
         "catalogue": "CMEMS",
         "title": "Black Sea High Resolution and Ultra High Resolution Sea Surface Temperature Analysis",
-        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SST_BS_SST_L4_NRT_OBSERVATIONS_010_006.jpg",
+        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SST_BLK_PHY_L4_NRT_010_006.jpg",
         "sources": [
             "Satellite observations"
         ],
@@ -6027,7 +6113,7 @@
         ],
         "stacOrCswTbox": [
             "2008-01-01T00:00:00.000Z",
-            "2026-11-21T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -6081,7 +6167,7 @@
         ],
         "stacOrCswTbox": [
             "2020-01-01T00:00:00.000Z",
-            "2026-11-20T23:00:00.000Z"
+            "2026-11-27T23:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -6107,7 +6193,7 @@
     {
         "catalogue": "CMEMS",
         "title": "Mediterranean Sea - High Resolution and Ultra High Resolution L3S Sea Surface Temperature",
-        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SST_MED_SST_L3S_NRT_OBSERVATIONS_010_012.jpg",
+        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SST_MED_PHY_L3S_NRT_010_012.jpg",
         "sources": [
             "Satellite observations"
         ],
@@ -6138,7 +6224,7 @@
         ],
         "stacOrCswTbox": [
             "2008-01-01T00:00:00.000Z",
-            "2026-11-21T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -6161,7 +6247,7 @@
     {
         "catalogue": "CMEMS",
         "title": "Mediterranean Sea High Resolution and Ultra High Resolution Sea Surface Temperature Analysis",
-        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SST_MED_SST_L4_NRT_OBSERVATIONS_010_004.jpg",
+        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SST_MED_PHY_L4_NRT_010_004.jpg",
         "sources": [
             "Satellite observations"
         ],
@@ -6192,7 +6278,7 @@
         ],
         "stacOrCswTbox": [
             "2008-01-01T00:00:00.000Z",
-            "2026-11-21T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -6246,7 +6332,7 @@
         ],
         "stacOrCswTbox": [
             "2019-01-01T00:00:00.000Z",
-            "2026-11-20T23:00:00.000Z"
+            "2026-11-27T23:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -6303,7 +6389,7 @@
         ],
         "stacOrCswTbox": [
             "1980-01-01T00:00:00.000Z",
-            "2024-12-31T00:00:00.000Z"
+            "2026-11-13T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -6324,7 +6410,7 @@
                 ]
             }
         },
-        "tempExtentEnd": "2021-12-31",
+        "tempExtentEnd": null,
         "omiFigureUrl": null
     },
     {
@@ -6611,7 +6697,7 @@
     {
         "catalogue": "CMEMS",
         "title": "Baltic Sea- Sea Surface Temperature Reprocessed",
-        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SST_BAL_SST_L4_REP_OBSERVATIONS_010_016.jpg",
+        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SST_BAL_PHY_L4_MY_010_016.jpg",
         "sources": [
             "Satellite observations"
         ],
@@ -6642,7 +6728,7 @@
         ],
         "stacOrCswTbox": [
             "1982-01-01T00:00:00.000Z",
-            "2024-12-31T00:00:00.000Z"
+            "2026-06-30T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -6697,7 +6783,7 @@
         ],
         "stacOrCswTbox": [
             "1982-01-01T00:00:00.000Z",
-            "2026-10-21T00:00:00.000Z"
+            "2026-10-29T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -6751,7 +6837,7 @@
         ],
         "stacOrCswTbox": [
             "1982-01-01T00:00:00.000Z",
-            "2026-10-21T00:00:00.000Z"
+            "2026-10-29T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -6805,7 +6891,7 @@
         ],
         "stacOrCswTbox": [
             "1982-01-01T00:00:00.000Z",
-            "2026-10-21T00:00:00.000Z"
+            "2026-10-29T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -6859,7 +6945,7 @@
         ],
         "stacOrCswTbox": [
             "1982-01-01T00:00:00.000Z",
-            "2026-10-21T00:00:00.000Z"
+            "2026-10-29T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
@@ -6913,7 +6999,7 @@
         ],
         "stacOrCswTbox": [
             "2024-09-28T00:00:00.000Z",
-            "2026-11-21T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Sea ice"
@@ -6964,7 +7050,7 @@
         ],
         "stacOrCswTbox": [
             "2023-10-18T00:00:00.000Z",
-            "2026-11-16T00:00:00.000Z"
+            "2026-11-23T00:00:00.000Z"
         ],
         "mainVariables": [
             "Sea ice"
@@ -7018,7 +7104,7 @@
         ],
         "stacOrCswTbox": [
             "2024-06-02T00:00:00.000Z",
-            "2026-11-21T12:00:00.000Z"
+            "2026-11-28T12:00:00.000Z"
         ],
         "mainVariables": [
             "Sea ice"
@@ -7072,7 +7158,7 @@
         ],
         "stacOrCswTbox": [
             "2023-02-02T00:00:00.000Z",
-            "2026-11-19T00:00:00.000Z"
+            "2026-11-23T00:00:00.000Z"
         ],
         "mainVariables": [
             "Sea ice"
@@ -7095,7 +7181,7 @@
         "sources": [
             "Satellite observations"
         ],
-        "processingLevel": "Level 3",
+        "processingLevel": "",
         "areas": [
             "Arctic Ocean"
         ],
@@ -7105,8 +7191,8 @@
                 "units": "degree"
             },
             "column": {
-                "magnitude": 10,
-                "units": "km"
+                "magnitude": 0.05,
+                "units": "degree"
             }
         },
         "vertLevels": null,
@@ -7122,7 +7208,7 @@
         ],
         "stacOrCswTbox": [
             "2025-11-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -7183,11 +7269,10 @@
         ],
         "stacOrCswTbox": [
             "2018-01-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
-            "Temperature",
-            "Sea ice"
+            "Temperature"
         ],
         "_isViewableOmi": false,
         "numLayers": 8,
@@ -7241,14 +7326,14 @@
             89.9955
         ],
         "stacOrCswTbox": [
-            "2020-09-01T12:10:00.000Z",
-            "2026-11-20T15:00:00.000Z"
+            "2020-09-02T12:00:00.000Z",
+            "2026-11-27T15:00:00.000Z"
         ],
         "mainVariables": [
             "Sea ice"
         ],
         "_isViewableOmi": false,
-        "numLayers": 6,
+        "numLayers": 4,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -7290,7 +7375,7 @@
         ],
         "stacOrCswTbox": [
             "2023-11-25T06:40:00.000Z",
-            "2026-11-21T23:27:52.000Z"
+            "2026-11-28T23:52:56.000Z"
         ],
         "mainVariables": [
             "Sea ice"
@@ -7344,7 +7429,7 @@
         ],
         "stacOrCswTbox": [
             "2018-01-01T00:00:00.000Z",
-            "2026-11-19T00:00:00.000Z"
+            "2026-11-26T00:00:00.000Z"
         ],
         "mainVariables": [
             "Sea ice"
@@ -7447,7 +7532,7 @@
         ],
         "stacOrCswTbox": [
             "1978-10-25T12:00:00.000Z",
-            "2026-11-05T00:00:00.000Z"
+            "2026-11-12T00:00:00.000Z"
         ],
         "mainVariables": [
             "Sea ice"
@@ -7633,7 +7718,7 @@
         "sources": [
             "Satellite observations"
         ],
-        "processingLevel": "Level 3",
+        "processingLevel": "",
         "areas": [
             "Arctic Ocean"
         ],
@@ -7681,7 +7766,7 @@
                 ]
             }
         },
-        "tempExtentEnd": null,
+        "tempExtentEnd": "2026-06-30",
         "omiFigureUrl": null
     },
     {
@@ -7739,7 +7824,7 @@
                 ]
             }
         },
-        "tempExtentEnd": "2023-12-31",
+        "tempExtentEnd": "2026-12-31",
         "omiFigureUrl": null
     },
     {
@@ -7826,7 +7911,7 @@
         ],
         "stacOrCswTbox": [
             "2014-10-03T20:11:44.000Z",
-            "2026-11-20T23:19:55.000Z"
+            "2026-11-27T23:45:02.000Z"
         ],
         "mainVariables": [
             "Sea ice"
@@ -7880,7 +7965,7 @@
         ],
         "stacOrCswTbox": [
             "2014-10-03T00:00:00.000Z",
-            "2026-11-19T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Sea ice"
@@ -8047,13 +8132,13 @@
         ],
         "stacOrCswTbox": [
             "2016-01-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Wind"
         ],
         "_isViewableOmi": false,
-        "numLayers": 1044,
+        "numLayers": 992,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -8102,7 +8187,7 @@
         ],
         "stacOrCswTbox": [
             "2024-06-13T04:00:00.000Z",
-            "2026-11-20T23:00:00.000Z"
+            "2026-11-27T23:00:00.000Z"
         ],
         "mainVariables": [
             "Wind"
@@ -8156,7 +8241,7 @@
         ],
         "stacOrCswTbox": [
             "2024-04-01T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Wind"
@@ -8215,7 +8300,7 @@
         ],
         "stacOrCswTbox": [
             "2024-06-27T00:00:00.000Z",
-            "2026-11-21T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Wind"
@@ -8272,7 +8357,7 @@
         ],
         "stacOrCswTbox": [
             "2024-06-27T00:00:00.000Z",
-            "2026-11-21T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Wind"
@@ -8329,7 +8414,7 @@
         ],
         "stacOrCswTbox": [
             "2024-06-27T00:00:00.000Z",
-            "2026-11-21T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Wind"
@@ -8386,7 +8471,7 @@
         ],
         "stacOrCswTbox": [
             "2024-06-27T00:00:00.000Z",
-            "2026-11-21T00:00:00.000Z"
+            "2026-11-28T00:00:00.000Z"
         ],
         "mainVariables": [
             "Wind"
@@ -8449,7 +8534,7 @@
             "Wind"
         ],
         "_isViewableOmi": false,
-        "numLayers": 580,
+        "numLayers": 620,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -8617,13 +8702,13 @@
         ],
         "stacOrCswTbox": [
             "2018-03-13T00:00:00.000Z",
-            "2026-06-29T00:00:00.000Z"
+            "2026-07-30T00:00:00.000Z"
         ],
         "mainVariables": [
             "Wind"
         ],
         "_isViewableOmi": false,
-        "numLayers": 56,
+        "numLayers": 84,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -8675,13 +8760,13 @@
         ],
         "stacOrCswTbox": [
             "2018-03-13T00:00:00.000Z",
-            "2026-06-29T00:00:00.000Z"
+            "2026-07-30T00:00:00.000Z"
         ],
         "mainVariables": [
             "Wind"
         ],
         "_isViewableOmi": false,
-        "numLayers": 56,
+        "numLayers": 84,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -8733,13 +8818,13 @@
         ],
         "stacOrCswTbox": [
             "2018-03-13T00:00:00.000Z",
-            "2026-06-29T00:00:00.000Z"
+            "2026-07-30T00:00:00.000Z"
         ],
         "mainVariables": [
             "Wind"
         ],
         "_isViewableOmi": false,
-        "numLayers": 56,
+        "numLayers": 84,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -8790,13 +8875,13 @@
         ],
         "stacOrCswTbox": [
             "2018-03-13T00:00:00.000Z",
-            "2026-06-29T00:00:00.000Z"
+            "2026-07-30T00:00:00.000Z"
         ],
         "mainVariables": [
             "Wind"
         ],
         "_isViewableOmi": false,
-        "numLayers": 56,
+        "numLayers": 84,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -8847,13 +8932,13 @@
         ],
         "stacOrCswTbox": [
             "2018-03-13T00:00:00.000Z",
-            "2026-06-29T00:00:00.000Z"
+            "2026-07-30T00:00:00.000Z"
         ],
         "mainVariables": [
             "Wind"
         ],
         "_isViewableOmi": false,
-        "numLayers": 56,
+        "numLayers": 84,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -8911,7 +8996,7 @@
         ],
         "stacOrCswTbox": [
             "2023-11-21T00:00:00.000Z",
-            "2026-11-22T01:44:44.000Z"
+            "2026-11-29T02:06:00.000Z"
         ],
         "mainVariables": [
             "Wind",
@@ -8973,7 +9058,7 @@
         ],
         "stacOrCswTbox": [
             "2021-01-01T00:00:00.000Z",
-            "2026-11-20T18:00:00.000Z"
+            "2026-11-27T18:00:00.000Z"
         ],
         "mainVariables": [
             "Wave"
@@ -9396,7 +9481,7 @@
     },
     {
         "catalogue": "CMEMS",
-        "title": "Global Ocean- in-situ Near real time observations of ocean currents",
+        "title": "Global Ocean - Near Real Time Ocean Currents product",
         "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/INSITU_GLO_PHY_UV_DISCRETE_NRT_013_048.jpg",
         "sources": [
             "In-situ observations"
@@ -9427,12 +9512,9 @@
         ],
         "stacOrCswTbox": [
             "1986-06-02T09:00:00.000Z",
-            "2026-11-21T06:28:07.000Z"
+            "2026-11-28T07:10:18.000Z"
         ],
-        "mainVariables": [
-            "Temperature",
-            "Velocity"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 16,
         "thumbnailMeta": {
@@ -9476,17 +9558,9 @@
         ],
         "stacOrCswTbox": [
             "1800-02-28T00:00:00.000Z",
-            "2026-11-22T01:20:00.000Z"
+            "2026-11-29T23:30:00.000Z"
         ],
-        "mainVariables": [
-            "Temperature",
-            "Salinity",
-            "Sea surface height",
-            "Velocity",
-            "Wave",
-            "Plankton",
-            "Oxygen"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 998,
         "thumbnailMeta": {
@@ -9500,7 +9574,7 @@
     },
     {
         "catalogue": "CMEMS",
-        "title": "Global Ocean in situ - Delayed Mode temperature and salinity CORA -objective analysis",
+        "title": "Global Ocean - Delayed Mode Gridded Temperature and Salinity CORA product",
         "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/INSITU_GLO_PHY_TS_OA_MY_013_052.jpg",
         "sources": [
             "In-situ observations"
@@ -9534,14 +9608,14 @@
         ],
         "stacOrCswTbox": [
             "1960-01-01T00:00:00.000Z",
-            "2025-06-01T00:00:00.000Z"
+            "2025-12-01T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
             "Salinity"
         ],
         "_isViewableOmi": false,
-        "numLayers": 6,
+        "numLayers": 3,
         "thumbnailMeta": {
             "basemapId": "bathymetry",
             "overlays": {
@@ -9582,7 +9656,7 @@
         "stacOrCswBbox": [
             -180,
             -82.3516998291,
-            179.9998931885,
+            179.9999847412,
             90
         ],
         "stacOrCswTbox": [
@@ -9595,7 +9669,7 @@
             "Oxygen"
         ],
         "_isViewableOmi": false,
-        "numLayers": 227,
+        "numLayers": 277,
         "thumbnailMeta": {
             "basemapId": "bathymetry",
             "overlays": {
@@ -9611,7 +9685,7 @@
     },
     {
         "catalogue": "CMEMS",
-        "title": "Global Ocean- CORA- In-situ Observations Yearly Delivery in Delayed Mode",
+        "title": "Global Ocean - Delayed Mode Temperature and Salinity CORA product",
         "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/INSITU_GLO_PHY_TS_DISCRETE_MY_013_001.jpg",
         "sources": [
             "In-situ observations"
@@ -9664,59 +9738,7 @@
     },
     {
         "catalogue": "CMEMS",
-        "title": "Global Ocean - In Situ reprocessed carbon observations - SOCATv2025 / GLODAPv2.2023",
-        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/INSITU_GLO_BGC_CARBON_DISCRETE_MY_013_050.jpg",
-        "sources": [
-            "In-situ observations"
-        ],
-        "processingLevel": "Level 3",
-        "areas": [
-            "Global Ocean",
-            "Arctic Ocean",
-            "Baltic Sea",
-            "Black Sea",
-            "Mediterranean Sea",
-            "Atlantic: Iberia-Biscay-Ireland",
-            "Atlantic: North",
-            "Atlantic: NW European Shelf"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1957-10-21",
-        "tempResolutions": [
-            "Instantaneous"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            -89.875,
-            179.9999847412,
-            90
-        ],
-        "stacOrCswTbox": [
-            "1957-10-22T22:00:00.000Z",
-            "2025-01-31T13:38:27.000Z"
-        ],
-        "mainVariables": [
-            "Carbonate system"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 156,
-        "thumbnailMeta": {
-            "basemapId": "bathymetry",
-            "overlays": {
-                "tags": [
-                    {
-                        "name": "Carbon"
-                    }
-                ]
-            }
-        },
-        "tempExtentEnd": "2025-01-31",
-        "omiFigureUrl": null
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Global Ocean-Delayed Mode in-situ Observations of surface and sub-surface ocean currents",
+        "title": "Global Ocean - Delayed Mode Surface and Sub-surface Currents product",
         "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044.jpg",
         "sources": [
             "In-situ observations"
@@ -9742,18 +9764,15 @@
             -180,
             -78.3071594238,
             179.9999694824,
-            89.9979324341
+            89.99949646
         ],
         "stacOrCswTbox": [
             "1979-12-11T04:00:00.000Z",
-            "2026-01-30T23:00:00.000Z"
+            "2026-04-30T23:00:00.000Z"
         ],
-        "mainVariables": [
-            "Temperature",
-            "Velocity"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
-        "numLayers": 14,
+        "numLayers": 13,
         "thumbnailMeta": {
             "basemapId": "bathymetry",
             "overlays": {
@@ -9790,10 +9809,11 @@
         ],
         "geoResolution": null,
         "vertLevels": null,
-        "tempExtentBegin": "1886-10-31",
+        "tempExtentBegin": "1821-01-01",
         "tempResolutions": [
             "Instantaneous",
-            "Hourly"
+            "Hourly",
+            "Daily"
         ],
         "stacOrCswBbox": [
             -178.1602325439,
@@ -9805,11 +9825,9 @@
             "1821-05-25T05:00:00.000Z",
             "2025-12-31T23:59:55.000Z"
         ],
-        "mainVariables": [
-            "Sea surface height"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
-        "numLayers": 3,
+        "numLayers": 5,
         "thumbnailMeta": {
             "basemapId": "bathymetry",
             "overlays": {
@@ -9820,7 +9838,7 @@
                 ]
             }
         },
-        "tempExtentEnd": "2022-12-31",
+        "tempExtentEnd": "",
         "omiFigureUrl": null
     },
     {
@@ -9849,17 +9867,15 @@
         ],
         "stacOrCswBbox": [
             -180,
-            -90,
+            -69.1999969482,
             179.9989929199,
             9.969209968e+36
         ],
         "stacOrCswTbox": [
             "1970-04-27T18:00:00.000Z",
-            "2025-06-30T23:59:00.000Z"
+            "2025-12-31T23:59:00.000Z"
         ],
-        "mainVariables": [
-            "Wave"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 52,
         "thumbnailMeta": {
@@ -9896,21 +9912,13 @@
             -180,
             -78.8499984741,
             179.9999847412,
-            90
+            1093.9666748047
         ],
         "stacOrCswTbox": [
             "1841-03-21T00:00:00.000Z",
-            "2026-11-22T02:20:00.000Z"
+            "2026-11-29T02:20:00.000Z"
         ],
-        "mainVariables": [
-            "Temperature",
-            "Salinity",
-            "Sea surface height",
-            "Velocity",
-            "Wave",
-            "Plankton",
-            "Oxygen"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 166,
         "thumbnailMeta": {
@@ -9947,17 +9955,9 @@
         ],
         "stacOrCswTbox": [
             "1860-05-24T07:00:00.000Z",
-            "2026-11-21T22:28:00.000Z"
+            "2026-11-27T16:28:00.000Z"
         ],
-        "mainVariables": [
-            "Temperature",
-            "Salinity",
-            "Sea surface height",
-            "Velocity",
-            "Wave",
-            "Plankton",
-            "Oxygen"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 157,
         "thumbnailMeta": {
@@ -9994,17 +9994,9 @@
         ],
         "stacOrCswTbox": [
             "1841-03-21T00:00:00.000Z",
-            "2026-11-21T19:46:00.000Z"
+            "2026-11-28T20:00:00.000Z"
         ],
-        "mainVariables": [
-            "Temperature",
-            "Salinity",
-            "Sea surface height",
-            "Velocity",
-            "Wave",
-            "Plankton",
-            "Oxygen"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 138,
         "thumbnailMeta": {
@@ -10042,17 +10034,9 @@
         ],
         "stacOrCswTbox": [
             "2020-01-01T00:00:00.000Z",
-            "2026-11-22T02:24:00.000Z"
+            "2026-11-29T03:20:00.000Z"
         ],
-        "mainVariables": [
-            "Temperature",
-            "Salinity",
-            "Sea surface height",
-            "Velocity",
-            "Wave",
-            "Plankton",
-            "Oxygen"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 137,
         "thumbnailMeta": {
@@ -10089,17 +10073,9 @@
         ],
         "stacOrCswTbox": [
             "2020-01-01T00:00:00.000Z",
-            "2026-11-22T01:13:00.000Z"
+            "2026-11-29T01:13:00.000Z"
         ],
-        "mainVariables": [
-            "Temperature",
-            "Salinity",
-            "Sea surface height",
-            "Velocity",
-            "Wave",
-            "Plankton",
-            "Oxygen"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 115,
         "thumbnailMeta": {
@@ -10137,17 +10113,9 @@
         ],
         "stacOrCswTbox": [
             "2020-01-01T00:00:00.000Z",
-            "2026-11-22T02:10:00.000Z"
+            "2026-11-29T03:20:00.000Z"
         ],
-        "mainVariables": [
-            "Temperature",
-            "Salinity",
-            "Sea surface height",
-            "Velocity",
-            "Wave",
-            "Plankton",
-            "Oxygen"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 121,
         "thumbnailMeta": {
@@ -10190,16 +10158,16 @@
         "stacOrCswBbox": [
             -100,
             -5,
-            13,
+            13.0050001144,
             40
         ],
         "stacOrCswTbox": [
             "2023-11-01T00:00:00.000Z",
-            "2026-11-20T19:50:00.000Z"
+            "2026-11-27T12:10:00.000Z"
         ],
         "mainVariables": [],
         "_isViewableOmi": false,
-        "numLayers": 14,
+        "numLayers": 16,
         "thumbnailMeta": {
             "basemapId": "dark",
             "overlays": {
@@ -10250,7 +10218,7 @@
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            "2026-11-15T00:00:00.000Z"
+            "2026-11-22T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -10309,7 +10277,7 @@
         ],
         "stacOrCswTbox": [
             "1993-01-06T00:00:00.000Z",
-            "2026-11-11T00:00:00.000Z"
+            "2026-11-18T00:00:00.000Z"
         ],
         "mainVariables": [
             "Velocity"
@@ -10377,7 +10345,7 @@
     {
         "catalogue": "CMEMS",
         "title": "Global Total (COPERNICUS-GLOBCURRENT), Ekman and Geostrophic currents at the Surface and 15m",
-        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/MULTIOBS_GLO_PHY_MYNRT_015_003.jpg",
+        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/MULTIOBS_GLO_PHY_UV_3D_MYNRT_015_003.jpg",
         "sources": [
             "In-situ observations",
             "Numerical models",
@@ -10389,11 +10357,11 @@
         ],
         "geoResolution": {
             "row": {
-                "magnitude": 0.25,
+                "magnitude": 0.125,
                 "units": "degree"
             },
             "column": {
-                "magnitude": 0.25,
+                "magnitude": -18,
                 "units": "degree"
             }
         },
@@ -10405,18 +10373,16 @@
             "Monthly"
         ],
         "stacOrCswBbox": [
-            -179.875,
-            -89.875,
-            179.875,
-            89.875
+            -179.9375,
+            -89.9375,
+            179.9375,
+            89.9375
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            "2026-11-20T23:00:00.000Z"
+            "2026-11-27T23:00:00.000Z"
         ],
-        "mainVariables": [
-            "Velocity"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 86,
         "thumbnailMeta": {
@@ -10434,8 +10400,8 @@
     },
     {
         "catalogue": "CMEMS",
-        "title": "Global Ocean 3D Chlorophyll-a concentration, Particulate Backscattering coefficient, Particulate Organic Carbon, Downwelling Photosynthetic Available Radiation and downwelling irradiance at three different wavelengths (ED380, ED412 and ED490)",
-        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/MULTIOBS_GLO_BIO_BGC_3D_REP_015_010.jpg",
+        "title": "Global Ocean 3D biogeochemical properties",
+        "thumbnailUrl": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/MULTIOBS_GLO_BGC_3D_MY_015_010.jpg",
         "sources": [
             "In-situ observations",
             "Satellite observations"
@@ -10458,7 +10424,7 @@
         "tempExtentBegin": "1998-01-01",
         "tempResolutions": [
             "Weekly",
-            "Multi-yearly"
+            "Monthly"
         ],
         "stacOrCswBbox": [
             -179.875,
@@ -10468,15 +10434,11 @@
         ],
         "stacOrCswTbox": [
             "1998-01-07T00:00:00.000Z",
-            "2023-12-27T00:00:00.000Z"
+            "2024-12-25T00:00:00.000Z"
         ],
-        "mainVariables": [
-            "Plankton",
-            "Organic carbon",
-            "Optics"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": false,
-        "numLayers": 28,
+        "numLayers": 40,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -10531,7 +10493,7 @@
         ],
         "stacOrCswTbox": [
             "2010-01-12T00:00:00.000Z",
-            "2026-11-20T00:00:00.000Z"
+            "2026-11-27T00:00:00.000Z"
         ],
         "mainVariables": [
             "Salinity"
@@ -10586,7 +10548,7 @@
         ],
         "stacOrCswTbox": [
             "2010-06-03T00:00:00.000Z",
-            "2025-12-25T00:00:00.000Z"
+            "2026-06-25T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -10644,14 +10606,14 @@
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            "2026-11-15T00:00:00.000Z"
+            "2026-11-22T00:00:00.000Z"
         ],
         "mainVariables": [
             "Salinity",
             "Surface density"
         ],
         "_isViewableOmi": false,
-        "numLayers": 20,
+        "numLayers": 30,
         "thumbnailMeta": {
             "basemapId": "light",
             "overlays": {
@@ -10731,9 +10693,9 @@
         ],
         "processingLevel": "Level 4",
         "areas": [
-            "Global Ocean",
             "Atlantic: NW",
-            "Atlantic: North"
+            "Atlantic: North",
+            "Global Ocean"
         ],
         "geoResolution": {
             "row": {
@@ -10758,7 +10720,7 @@
         ],
         "stacOrCswTbox": [
             "2025-05-21T00:00:00.000Z",
-            "2026-11-22T12:00:00.000Z"
+            "2026-11-30T18:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -10821,219 +10783,6 @@
         },
         "tempExtentEnd": "",
         "omiFigureUrl": null
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Antarctic Sea Ice Extent from Reanalysis",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/ANTARCTIC_OMI_SI_extent.png",
-        "sources": [
-            "Numerical models"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean",
-            "Antarctic Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1993-01-01",
-        "tempResolutions": [
-            "Monthly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            -90,
-            180,
-            0
-        ],
-        "stacOrCswTbox": [
-            "1993-01-01T00:00:00.000Z",
-            "2023-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Sea ice"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 5,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2023-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/ANTARCTIC_OMI_SI_extent-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Antarctic Monthly Sea Ice Extent from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/ANTARCTIC_OMI_SI_extent_obs.png",
-        "sources": [
-            "Satellite observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean",
-            "Antarctic Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1979-01-01",
-        "tempResolutions": [
-            "Monthly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            -90,
-            180,
-            0
-        ],
-        "stacOrCswTbox": [
-            "1979-01-01T00:00:00.000Z",
-            "2025-05-05T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Sea ice"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 3,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2025-05-05",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/ANTARCTIC_OMI_SI_extent_obs-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Arctic Sea Ice Extent from Reanalysis",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/ARCTIC_OMI_SI_extent.png",
-        "sources": [
-            "Numerical models"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Arctic Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1993-01-01",
-        "tempResolutions": [
-            "Monthly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            0,
-            180,
-            90
-        ],
-        "stacOrCswTbox": [
-            "1993-01-01T00:00:00.000Z",
-            "2023-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Sea ice"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 5,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2023-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/ARCTIC_OMI_SI_extent-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Arctic Monthly Mean Sea Ice Extent from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/ARCTIC_OMI_SI_extent_obs.png",
-        "sources": [
-            "Satellite observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Arctic Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1979-01-01",
-        "tempResolutions": [
-            "Monthly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            60,
-            180,
-            90
-        ],
-        "stacOrCswTbox": [
-            "1979-01-01T00:00:00.000Z",
-            "2025-05-05T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Sea ice"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 3,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2025-05-05",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/ARCTIC_OMI_SI_extent_obs-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Arctic Freshwater Content from Reanalysis",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/ARCTIC_OMI_TEMPSAL_FWC.png",
-        "sources": [
-            "Numerical models"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Arctic Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1993-01-01",
-        "tempResolutions": [
-            "Monthly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            62,
-            180,
-            90
-        ],
-        "stacOrCswTbox": [
-            "1993-01-01T00:00:00.000Z",
-            "2017-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Salinity"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 5,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2017-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/ARCTIC_OMI_TEMPSAL_FWC-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Black Sea Oxygen Trend from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/BLKSEA_OMI_HEALTH_oxygen_trend.png",
-        "sources": [
-            "In-situ observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Black Sea"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1955-01-01",
-        "tempResolutions": [
-            "Monthly"
-        ],
-        "stacOrCswBbox": null,
-        "stacOrCswTbox": [
-            "1955-01-01T00:00:00.000Z",
-            "2021-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Oxygen"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 7,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2021-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/BLKSEA_OMI_HEALTH_oxygen_trend-hq.png"
     },
     {
         "catalogue": "CMEMS",
@@ -11127,519 +10876,6 @@
     },
     {
         "catalogue": "CMEMS",
-        "title": "Black Sea Surface Temperature time series and trend from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/BLKSEA_OMI_TEMPSAL_sst_area_averaged_anomalies.png",
-        "sources": [
-            "Satellite observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Black Sea"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1982-01-01",
-        "tempResolutions": [
-            "Monthly"
-        ],
-        "stacOrCswBbox": [
-            26.38,
-            38.73,
-            42.38,
-            48.78
-        ],
-        "stacOrCswTbox": [
-            "1982-01-01T00:00:00.000Z",
-            null
-        ],
-        "mainVariables": [
-            "Temperature"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 2,
-        "thumbnailMeta": null,
-        "tempExtentEnd": null,
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/BLKSEA_OMI_TEMPSAL_sst_area_averaged_anomalies-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Black Sea Surface Temperature trend map from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/BLKSEA_OMI_TEMPSAL_sst_trend.png",
-        "sources": [
-            "Satellite observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Black Sea"
-        ],
-        "geoResolution": {
-            "row": {
-                "magnitude": 0.05,
-                "units": "degree"
-            },
-            "column": {
-                "magnitude": 0.05,
-                "units": "degree"
-            }
-        },
-        "vertLevels": null,
-        "tempExtentBegin": "1982-01-01",
-        "tempResolutions": [
-            "Yearly"
-        ],
-        "stacOrCswBbox": [
-            26.375,
-            38.7249984741,
-            42.375,
-            48.7750015259
-        ],
-        "stacOrCswTbox": [
-            "1982-01-01T00:00:00.000Z",
-            null
-        ],
-        "mainVariables": [
-            "Temperature"
-        ],
-        "_isViewableOmi": true,
-        "numLayers": 2,
-        "thumbnailMeta": null,
-        "tempExtentEnd": null,
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/BLKSEA_OMI_TEMPSAL_sst_trend-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Nino 3.4 Temporal Evolution of Vertical Profile of Temperature from Reanalysis",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_CLIMVAR_enso_Tzt_anomaly.png",
-        "sources": [
-            "Numerical models"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1993-01-01",
-        "tempResolutions": [
-            "Monthly"
-        ],
-        "stacOrCswBbox": [
-            -170,
-            -5,
-            -120,
-            5
-        ],
-        "stacOrCswTbox": [
-            "1993-01-01T00:00:00.000Z",
-            "2023-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Temperature"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 10,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2023-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_CLIMVAR_enso_Tzt_anomaly-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Nino 3.4 Sea Surface Temperature time series from Reanalysis",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_CLIMVAR_enso_sst_area_averaged_anomaly.png",
-        "sources": [
-            "Numerical models"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1993-01-01",
-        "tempResolutions": [
-            "Monthly"
-        ],
-        "stacOrCswBbox": [
-            -170,
-            -5,
-            -120,
-            5
-        ],
-        "stacOrCswTbox": [
-            "1993-01-01T00:00:00.000Z",
-            "2023-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Temperature"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 5,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2023-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_CLIMVAR_enso_sst_area_averaged_anomaly-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Global Ocean Yearly CO2 Sink from Multi-Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_HEALTH_carbon_co2_flux_integrated.png",
-        "sources": [
-            "In-situ observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1985-01-01",
-        "tempResolutions": [
-            "Yearly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            -90,
-            180,
-            90
-        ],
-        "stacOrCswTbox": [
-            "1985-01-01T00:00:00.000Z",
-            null
-        ],
-        "mainVariables": [
-            "Carbonate system"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 2,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_HEALTH_carbon_co2_flux_integrated-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Global Ocean acidification - mean sea water pH time series and trend from Multi-Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_HEALTH_carbon_ph_area_averaged.png",
-        "sources": [
-            "In-situ observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1985-01-01",
-        "tempResolutions": [
-            "Yearly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            -90,
-            180,
-            90
-        ],
-        "stacOrCswTbox": [
-            "1985-01-01T00:00:00.000Z",
-            null
-        ],
-        "mainVariables": [
-            "Carbonate system"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 2,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_HEALTH_carbon_ph_area_averaged-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Global ocean acidification - mean sea water pH trend map from Multi-Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_HEALTH_carbon_ph_trend.png",
-        "sources": [
-            "In-situ observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1985-01-01",
-        "tempResolutions": [
-            "Multi-yearly"
-        ],
-        "stacOrCswBbox": [
-            -179.875,
-            -88.125,
-            179.875,
-            89.875
-        ],
-        "stacOrCswTbox": [
-            "1985-01-01T00:00:00.000Z",
-            null
-        ],
-        "mainVariables": [
-            "Carbonate system"
-        ],
-        "_isViewableOmi": true,
-        "numLayers": 2,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_HEALTH_carbon_ph_trend-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Atlantic Meridional Overturning Circulation AMOC profile at 26N from Reanalysis",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_NATLANTIC_amoc_26N_profile.png",
-        "sources": [
-            "Numerical models"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1993-01-01",
-        "tempResolutions": [
-            "Multi-yearly"
-        ],
-        "stacOrCswBbox": null,
-        "stacOrCswTbox": [
-            "1993-01-01T00:00:00.000Z",
-            "2023-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Velocity"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 5,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2023-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_NATLANTIC_amoc_26N_profile-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Atlantic Meridional Overturning Circulation AMOC timeseries at 26N from Reanalysis",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_NATLANTIC_amoc_max26N_timeseries.png",
-        "sources": [
-            "Numerical models"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1993-01-01",
-        "tempResolutions": [
-            "Monthly"
-        ],
-        "stacOrCswBbox": null,
-        "stacOrCswTbox": [
-            "1993-01-01T00:00:00.000Z",
-            "2023-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Velocity"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 5,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2023-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_NATLANTIC_amoc_max26N_timeseries-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Global Ocean Sea Surface Temperature time series and trend from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_TEMPSAL_sst_area_averaged_anomalies.png",
-        "sources": [
-            "Satellite observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1982-01-01",
-        "tempResolutions": [
-            "Monthly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            -90,
-            180,
-            90
-        ],
-        "stacOrCswTbox": [
-            "1982-01-01T00:00:00.000Z",
-            null
-        ],
-        "mainVariables": [
-            "Temperature"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 2,
-        "thumbnailMeta": null,
-        "tempExtentEnd": null,
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_TEMPSAL_sst_area_averaged_anomalies-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Global Ocean Sea Surface Temperature trend map from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_TEMPSAL_sst_trend.png",
-        "sources": [
-            "Satellite observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": {
-            "row": {
-                "magnitude": 0.05,
-                "units": "degree"
-            },
-            "column": {
-                "magnitude": 0.05,
-                "units": "degree"
-            }
-        },
-        "vertLevels": null,
-        "tempExtentBegin": "1982-01-01",
-        "tempResolutions": [],
-        "stacOrCswBbox": [
-            -179.9750061035,
-            -89.9749984741,
-            179.9750061035,
-            89.9750061035
-        ],
-        "stacOrCswTbox": [
-            "1982-01-01T00:00:00.000Z",
-            null
-        ],
-        "mainVariables": [
-            "Temperature"
-        ],
-        "_isViewableOmi": true,
-        "numLayers": 1,
-        "thumbnailMeta": null,
-        "tempExtentEnd": null,
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_TEMPSAL_sst_trend-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Mean Heat Transport across sections from Reanalysis",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_WMHE_heattrp.png",
-        "sources": [
-            "Numerical models"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1993-01-01",
-        "tempResolutions": [
-            "Multi-yearly",
-            "Yearly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            -90,
-            180,
-            90
-        ],
-        "stacOrCswTbox": [
-            "1993-01-01T00:00:00.000Z",
-            "2017-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Velocity"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 11,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2017-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_WMHE_heattrp-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Northward Heat Transport for Global Ocean, Atlantic and Indian+Pacific basins from Reanalysis",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_WMHE_northward_mht.png",
-        "sources": [
-            "Numerical models"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1993-01-01",
-        "tempResolutions": [
-            "Multi-yearly",
-            "Yearly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            -90,
-            180,
-            90
-        ],
-        "stacOrCswTbox": [
-            "1993-01-01T00:00:00.000Z",
-            "2017-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Velocity"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 33,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2017-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_WMHE_northward_mht-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Mean Volume Transport across sections from Reanalysis",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_WMHE_voltrp.png",
-        "sources": [
-            "Numerical models"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1993-01-01",
-        "tempResolutions": [
-            "Multi-yearly",
-            "Yearly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            -90,
-            180,
-            90
-        ],
-        "stacOrCswTbox": [
-            "1993-01-01T00:00:00.000Z",
-            "2017-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Velocity"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 11,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2017-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/GLOBAL_OMI_WMHE_voltrp-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
         "title": "Iberia Biscay Ireland Coastal Upwelling Index from Reanalysis",
         "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/IBI_OMI_CURRENTS_cui.png",
         "sources": [
@@ -11674,98 +10910,6 @@
         "thumbnailMeta": null,
         "tempExtentEnd": "2021-08-01",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/IBI_OMI_CURRENTS_cui-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Iberia Biscay Ireland Significant Wave Height extreme from Reanalysis",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/IBI_OMI_SEASTATE_extreme_var_swh_mean_and_anomaly.png",
-        "sources": [
-            "Numerical models"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Atlantic: Iberia-Biscay-Ireland",
-            "Atlantic: North"
-        ],
-        "geoResolution": {
-            "row": {
-                "magnitude": 0.01,
-                "units": "degree"
-            },
-            "column": {
-                "magnitude": 0.01,
-                "units": "degree"
-            }
-        },
-        "vertLevels": null,
-        "tempExtentBegin": "1980-01-01",
-        "tempResolutions": [
-            "Yearly"
-        ],
-        "stacOrCswBbox": [
-            -19,
-            26,
-            5.0007362366,
-            56.000919342
-        ],
-        "stacOrCswTbox": [
-            "1980-01-01T00:00:00.000Z",
-            "2024-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Wave"
-        ],
-        "_isViewableOmi": true,
-        "numLayers": 2,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2024-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/IBI_OMI_SEASTATE_extreme_var_swh_mean_and_anomaly-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Iberia Biscay Ireland Strong Wave Incidence index from Reanalysis",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/IBI_OMI_SEASTATE_swi.png",
-        "sources": [
-            "Numerical models"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Atlantic: Iberia-Biscay-Ireland",
-            "Atlantic: North"
-        ],
-        "geoResolution": {
-            "row": {
-                "magnitude": 0.01,
-                "units": "degree"
-            },
-            "column": {
-                "magnitude": 0.01,
-                "units": "degree"
-            }
-        },
-        "vertLevels": null,
-        "tempExtentBegin": "1980-01-01",
-        "tempResolutions": [
-            "Monthly"
-        ],
-        "stacOrCswBbox": [
-            -19,
-            26,
-            5.0007362366,
-            56.000919342
-        ],
-        "stacOrCswTbox": [
-            "1980-01-01T00:00:00.000Z",
-            "2025-04-30T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Wave"
-        ],
-        "_isViewableOmi": true,
-        "numLayers": 9,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2025-04-30",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/IBI_OMI_SEASTATE_swi-hq.png"
     },
     {
         "catalogue": "CMEMS",
@@ -11894,87 +11038,6 @@
         "thumbnailMeta": null,
         "tempExtentEnd": "2020-12-31",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/MEDSEA_OMI_TEMPSAL_extreme_var_temp_mean_and_anomaly-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Mediterranean Sea Surface Temperature time series and trend from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/MEDSEA_OMI_TEMPSAL_sst_area_averaged_anomalies.png",
-        "sources": [
-            "Satellite observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Mediterranean Sea"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1982-01-01",
-        "tempResolutions": [
-            "Monthly"
-        ],
-        "stacOrCswBbox": [
-            5.56,
-            30.13,
-            36.33,
-            46.03
-        ],
-        "stacOrCswTbox": [
-            "1982-01-01T00:00:00.000Z",
-            null
-        ],
-        "mainVariables": [
-            "Temperature"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 2,
-        "thumbnailMeta": null,
-        "tempExtentEnd": null,
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/MEDSEA_OMI_TEMPSAL_sst_area_averaged_anomalies-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Mediterranean Sea Surface Temperature trend map from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/MEDSEA_OMI_TEMPSAL_sst_trend.png",
-        "sources": [
-            "Satellite observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Mediterranean Sea"
-        ],
-        "geoResolution": {
-            "row": {
-                "magnitude": 0.05,
-                "units": "degree"
-            },
-            "column": {
-                "magnitude": 0.05,
-                "units": "degree"
-            }
-        },
-        "vertLevels": null,
-        "tempExtentBegin": "1982-01-01",
-        "tempResolutions": [
-            "Yearly"
-        ],
-        "stacOrCswBbox": [
-            -5.5634651184,
-            30.125,
-            36.3250007629,
-            46.0250015259
-        ],
-        "stacOrCswTbox": [
-            "1982-01-01T00:00:00.000Z",
-            null
-        ],
-        "mainVariables": [
-            "Temperature"
-        ],
-        "_isViewableOmi": true,
-        "numLayers": 2,
-        "thumbnailMeta": null,
-        "tempExtentEnd": null,
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/MEDSEA_OMI_TEMPSAL_sst_trend-hq.png"
     },
     {
         "catalogue": "CMEMS",
@@ -12126,6 +11189,108 @@
     },
     {
         "catalogue": "CMEMS",
+        "title": "Northward Heat Transport for Global Ocean, Atlantic and Indian+Pacific basins from Reanalysis",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CIRCULATION_HEATTRP_GLOBAL_northward_mht.png",
+        "sources": [
+            "Numerical models"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1993-01-01",
+        "tempResolutions": [
+            "Multi-yearly"
+        ],
+        "stacOrCswBbox": [
+            -180,
+            -90,
+            180,
+            90
+        ],
+        "stacOrCswTbox": [
+            "1993-01-01T00:00:00.000Z",
+            "2024-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [],
+        "_isViewableOmi": false,
+        "numLayers": 30,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2024-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CIRCULATION_HEATTRP_GLOBAL_northward_mht-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Atlantic Meridional Overturning Circulation AMOC profile at 26N from Reanalysis",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CIRCULATION_MOC_ATLANTIC_amoc_26N_profile.png",
+        "sources": [
+            "Numerical models"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1993-01-01",
+        "tempResolutions": [
+            "Multi-yearly"
+        ],
+        "stacOrCswBbox": [
+            0,
+            26.5,
+            0,
+            26.5
+        ],
+        "stacOrCswTbox": [
+            "1993-01-01T00:00:00.000Z",
+            "2024-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [],
+        "_isViewableOmi": false,
+        "numLayers": 5,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2024-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CIRCULATION_MOC_ATLANTIC_amoc_26N_profile-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Atlantic Meridional Overturning Circulation AMOC timeseries at 26N from Reanalysis",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CIRCULATION_MOC_ATLANTIC_amoc_26N_profile_timeseries.png",
+        "sources": [
+            "Numerical models"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1993-01-01",
+        "tempResolutions": [
+            "Monthly"
+        ],
+        "stacOrCswBbox": [
+            -180,
+            26.5,
+            180,
+            26.5
+        ],
+        "stacOrCswTbox": [
+            "1993-01-01T00:00:00.000Z",
+            "2024-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [],
+        "_isViewableOmi": false,
+        "numLayers": 5,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2024-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CIRCULATION_MOC_ATLANTIC_amoc_26N_profile_timeseries-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
         "title": "Black Sea Overturning Circulation Index from Reanalysis",
         "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CIRCULATION_MOC_BLKSEA_area_averaged_mean.png",
         "sources": [
@@ -12141,7 +11306,12 @@
         "tempResolutions": [
             "Yearly"
         ],
-        "stacOrCswBbox": null,
+        "stacOrCswBbox": [
+            27.25,
+            40.5,
+            42,
+            47
+        ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
             null
@@ -12250,13 +11420,13 @@
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            "2024-12-31T00:00:00.000Z"
+            "2025-12-31T00:00:00.000Z"
         ],
         "mainVariables": [],
         "_isViewableOmi": false,
-        "numLayers": 33,
+        "numLayers": 28,
         "thumbnailMeta": null,
-        "tempExtentEnd": "2024-12-31",
+        "tempExtentEnd": "2025-12-31",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CIRCULATION_VOLTRANS_IBI_section_integrated_anomalies-hq.png"
     },
     {
@@ -12284,13 +11454,13 @@
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            "2024-12-31T00:00:00.000Z"
+            "2025-12-31T00:00:00.000Z"
         ],
         "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 3,
         "thumbnailMeta": null,
-        "tempExtentEnd": "2024-12-31",
+        "tempExtentEnd": "2025-12-31",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_OFC_BALTIC_area_averaged_anomalies-hq.png"
     },
     {
@@ -12318,13 +11488,13 @@
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            "2024-12-31T00:00:00.000Z"
+            "2025-12-31T00:00:00.000Z"
         ],
         "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 3,
         "thumbnailMeta": null,
-        "tempExtentEnd": "2024-12-31",
+        "tempExtentEnd": "2025-12-31",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_OHC_BALTIC_area_averaged_anomalies-hq.png"
     },
     {
@@ -12366,8 +11536,8 @@
     },
     {
         "catalogue": "CMEMS",
-        "title": "Global Ocean Heat Content (0-2000m) time series and trend from Reanalysis & Multi-Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_OHC_GLOBAL_area_averaged_anomalies_0_2000.png",
+        "title": "Global Ocean Heat Content time series and trend from Reanalysis & Multi-Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_OHC_GLOBAL_area_averaged_anomalies.png",
         "sources": [
             "In-situ observations",
             "Numerical models",
@@ -12379,7 +11549,7 @@
         ],
         "geoResolution": null,
         "vertLevels": null,
-        "tempExtentBegin": "2005-01-01",
+        "tempExtentBegin": "1961-01-01",
         "tempResolutions": [
             "Yearly"
         ],
@@ -12390,93 +11560,17 @@
             60
         ],
         "stacOrCswTbox": [
-            "2005-01-01T00:00:00.000Z",
-            "2023-12-31T00:00:00.000Z"
+            "1961-01-01T00:00:00.000Z",
+            "2024-12-31T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
         ],
         "_isViewableOmi": false,
-        "numLayers": 10,
+        "numLayers": 30,
         "thumbnailMeta": null,
-        "tempExtentEnd": "2023-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_OHC_GLOBAL_area_averaged_anomalies_0_2000-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Global Ocean Heat Content (0-300m) from Reanalysis & Multi-Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_OHC_GLOBAL_area_averaged_anomalies_0_300.png",
-        "sources": [
-            "In-situ observations",
-            "Numerical models",
-            "Satellite observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "2005-01-01",
-        "tempResolutions": [
-            "Yearly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            -60,
-            180,
-            60
-        ],
-        "stacOrCswTbox": [
-            "2005-01-01T00:00:00.000Z",
-            "2023-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Temperature"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 10,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2023-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_OHC_GLOBAL_area_averaged_anomalies_0_300-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Global Ocean Heat Content (0-700m) from Reanalysis & Multi-Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_OHC_GLOBAL_area_averaged_anomalies_0_700.png",
-        "sources": [
-            "In-situ observations",
-            "Numerical models",
-            "Satellite observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "2005-01-01",
-        "tempResolutions": [
-            "Yearly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            -60,
-            180,
-            60
-        ],
-        "stacOrCswTbox": [
-            "2005-01-01T00:00:00.000Z",
-            "2023-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Temperature"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 10,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2023-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_OHC_GLOBAL_area_averaged_anomalies_0_700-hq.png"
+        "tempExtentEnd": "2024-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_OHC_GLOBAL_area_averaged_anomalies-hq.png"
     },
     {
         "catalogue": "CMEMS",
@@ -12502,7 +11596,7 @@
             }
         },
         "vertLevels": null,
-        "tempExtentBegin": "2005-01-01",
+        "tempExtentBegin": "1993-01-01",
         "tempResolutions": [
             "Yearly"
         ],
@@ -12513,16 +11607,16 @@
             90
         ],
         "stacOrCswTbox": [
-            "2005-01-01T00:00:00.000Z",
-            "2023-12-31T00:00:00.000Z"
+            "1993-01-01T00:00:00.000Z",
+            "2024-12-31T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
         ],
         "_isViewableOmi": true,
-        "numLayers": 7,
+        "numLayers": 9,
         "thumbnailMeta": null,
-        "tempExtentEnd": "2023-12-31",
+        "tempExtentEnd": "2024-12-31",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_OHC_GLOBAL_trend-hq.png"
     },
     {
@@ -12530,7 +11624,6 @@
         "title": "Iberia Biscay Ireland Ocean Heat Content Anomaly (0-2000m) time series and trend from Reanalysis & Multi-Observations Reprocessing",
         "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_OHC_IBI_area_averaged_anomalies.png",
         "sources": [
-            "In-situ observations",
             "Numerical models"
         ],
         "processingLevel": "",
@@ -12552,15 +11645,15 @@
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            "2024-12-31T00:00:00.000Z"
+            "2025-12-31T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature"
         ],
         "_isViewableOmi": false,
-        "numLayers": 7,
+        "numLayers": 6,
         "thumbnailMeta": null,
-        "tempExtentEnd": "2024-12-31",
+        "tempExtentEnd": "2025-12-31",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_OHC_IBI_area_averaged_anomalies-hq.png"
     },
     {
@@ -12636,6 +11729,150 @@
     },
     {
         "catalogue": "CMEMS",
+        "title": "Antarctic Sea Ice Extent from Reanalysis",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SI_ANTARCTIC_extent.png",
+        "sources": [
+            "Numerical models"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1993-01-01",
+        "tempResolutions": [
+            "Monthly"
+        ],
+        "stacOrCswBbox": [
+            -180,
+            -90,
+            180,
+            0
+        ],
+        "stacOrCswTbox": [
+            "1993-01-01T00:00:00.000Z",
+            "2024-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [
+            "Sea ice"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 5,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2024-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SI_ANTARCTIC_extent-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Antarctic Monthly Sea Ice Extent from Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SI_ANTARCTIC_extent_obs.png",
+        "sources": [
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1979-01-01",
+        "tempResolutions": [
+            "Monthly"
+        ],
+        "stacOrCswBbox": [
+            -180,
+            -90,
+            180,
+            0
+        ],
+        "stacOrCswTbox": [
+            "1979-01-01T00:00:00.000Z",
+            "2025-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [
+            "Sea ice"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 3,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2025-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SI_ANTARCTIC_extent_obs-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Arctic Sea Ice Extent from Reanalysis",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SI_ARCTIC_extent.png",
+        "sources": [
+            "Numerical models"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Arctic Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1993-01-01",
+        "tempResolutions": [
+            "Monthly"
+        ],
+        "stacOrCswBbox": [
+            -180,
+            0,
+            180,
+            90
+        ],
+        "stacOrCswTbox": [
+            "1993-01-01T00:00:00.000Z",
+            "2024-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [
+            "Sea ice"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 5,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2024-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SI_ARCTIC_extent.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Arctic Monthly Mean Sea Ice Extent from Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SI_ARCTIC_extent_obs.png",
+        "sources": [
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Arctic Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1979-01-01",
+        "tempResolutions": [
+            "Monthly"
+        ],
+        "stacOrCswBbox": [
+            -180,
+            60,
+            180,
+            90
+        ],
+        "stacOrCswTbox": [
+            "1979-01-01T00:00:00.000Z",
+            "2025-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [
+            "Sea ice"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 3,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2025-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SI_ARCTIC_extent_obs-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
         "title": "Sea Ice Area/Volume Transport in the Nordic Seas from Reanalysis",
         "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SI_ARCTIC_transport.png",
         "sources": [
@@ -12695,9 +11932,11 @@
             "1993-01-01T00:00:00.000Z",
             null
         ],
-        "mainVariables": [],
+        "mainVariables": [
+            "Sea ice"
+        ],
         "_isViewableOmi": false,
-        "numLayers": 4,
+        "numLayers": 5,
         "thumbnailMeta": null,
         "tempExtentEnd": "",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SI_BALTIC_extent-hq.png"
@@ -12729,9 +11968,11 @@
             "1993-01-01T00:00:00.000Z",
             null
         ],
-        "mainVariables": [],
+        "mainVariables": [
+            "Sea ice"
+        ],
         "_isViewableOmi": false,
-        "numLayers": 4,
+        "numLayers": 5,
         "thumbnailMeta": null,
         "tempExtentEnd": "",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SI_BALTIC_volume-hq.png"
@@ -12781,7 +12022,7 @@
         ],
         "processingLevel": "",
         "areas": [
-            "Baltic Sea"
+            "Black Sea"
         ],
         "geoResolution": null,
         "vertLevels": null,
@@ -12817,7 +12058,12 @@
         ],
         "processingLevel": "",
         "areas": [
-            "Baltic Sea"
+            "Baltic Sea",
+            "Black Sea",
+            "Mediterranean Sea",
+            "Atlantic: Iberia-Biscay-Ireland",
+            "Atlantic: North",
+            "Atlantic: NW European Shelf"
         ],
         "geoResolution": null,
         "vertLevels": null,
@@ -12971,7 +12217,7 @@
         ],
         "processingLevel": "",
         "areas": [
-            "Baltic Sea"
+            "Mediterranean Sea"
         ],
         "geoResolution": null,
         "vertLevels": null,
@@ -13007,7 +12253,8 @@
         ],
         "processingLevel": "",
         "areas": [
-            "Baltic Sea"
+            "Atlantic: NW European Shelf",
+            "Atlantic: North"
         ],
         "geoResolution": null,
         "vertLevels": null,
@@ -13036,8 +12283,114 @@
     },
     {
         "catalogue": "CMEMS",
+        "title": "Arctic Sea and Sea Ice Surface Temperature anomaly based on reprocessed observations",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_ARCTIC_anomaly.png",
+        "sources": [
+            "Satellite observations"
+        ],
+        "processingLevel": "Level 4",
+        "areas": [
+            "Arctic Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1982-01-01",
+        "tempResolutions": [
+            "Yearly"
+        ],
+        "stacOrCswBbox": [
+            -179.9750061035,
+            58,
+            179.9750061035,
+            89.9499969482
+        ],
+        "stacOrCswTbox": [
+            "1982-01-01T00:00:00.000Z",
+            "2025-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [
+            "Temperature"
+        ],
+        "_isViewableOmi": true,
+        "numLayers": 1,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2025-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_ARCTIC_anomaly-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Arctic Sea and Sea Ice Surface Temperature anomaly time series based on reprocessed observations",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_ARCTIC_area_averaged_anomalies.png",
+        "sources": [
+            "Satellite observations"
+        ],
+        "processingLevel": "Level 4",
+        "areas": [
+            "Arctic Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1982-01-01",
+        "tempResolutions": [
+            "Monthly"
+        ],
+        "stacOrCswBbox": [
+            -180,
+            58,
+            180,
+            90
+        ],
+        "stacOrCswTbox": [
+            "1982-01-01T00:00:00.000Z",
+            "2025-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [],
+        "_isViewableOmi": false,
+        "numLayers": 1,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2025-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_ARCTIC_area_averaged_anomalies-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Arctic Sea and Sea Ice Surface Temperature 2D trend from climatology based on reprocessed observations",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_ARCTIC_trend.png",
+        "sources": [
+            "Satellite observations"
+        ],
+        "processingLevel": "Level 4",
+        "areas": [
+            "Arctic Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1982-01-01",
+        "tempResolutions": [
+            "Yearly"
+        ],
+        "stacOrCswBbox": [
+            -179.9750061035,
+            58,
+            179.9750061035,
+            89.9499969482
+        ],
+        "stacOrCswTbox": [
+            "1982-01-01T00:00:00.000Z",
+            "2025-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [
+            "Temperature"
+        ],
+        "_isViewableOmi": true,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2025-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_ARCTIC_trend-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
         "title": "Baltic Sea Surface Temperature anomaly time series and trend from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_BAL_area_averaged_anomalies.png",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_BALTIC_area_averaged_anomalies.png",
         "sources": [
             "Satellite observations"
         ],
@@ -13068,12 +12421,12 @@
         "numLayers": 1,
         "thumbnailMeta": null,
         "tempExtentEnd": "",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_BAL_area_averaged_anomalies-hq.png"
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_BALTIC_area_averaged_anomalies-hq.png"
     },
     {
         "catalogue": "CMEMS",
-        "title": "Baltic Sea Surface Temperature cumulative trend map from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_BAL_trend.png",
+        "title": "Baltic Sea Surface Temperature trend map from Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_BALTIC_trend.png",
         "sources": [
             "Satellite observations"
         ],
@@ -13110,10 +12463,170 @@
             "Temperature"
         ],
         "_isViewableOmi": true,
-        "numLayers": 1,
+        "numLayers": 2,
         "thumbnailMeta": null,
         "tempExtentEnd": "",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_BAL_trend-hq.png"
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_BALTIC_trend-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Black Sea Surface Temperature time series and trend from Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_BLKSEA_area_averaged_anomalies.png",
+        "sources": [
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Black Sea"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1982-01-01",
+        "tempResolutions": [
+            "Monthly"
+        ],
+        "stacOrCswBbox": [
+            26.38,
+            38.73,
+            42.38,
+            48.78
+        ],
+        "stacOrCswTbox": [
+            "1982-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [
+            "Temperature"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": null,
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_BLKSEA_area_averaged_anomalies-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Black Sea Surface Temperature trend map from Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_BLKSEA_trend.png",
+        "sources": [
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Black Sea"
+        ],
+        "geoResolution": {
+            "row": {
+                "magnitude": 0.05,
+                "units": "degree"
+            },
+            "column": {
+                "magnitude": 0.05,
+                "units": "degree"
+            }
+        },
+        "vertLevels": null,
+        "tempExtentBegin": "1982-01-01",
+        "tempResolutions": [
+            "Yearly"
+        ],
+        "stacOrCswBbox": [
+            26.375,
+            38.7249984741,
+            42.375,
+            48.7750015259
+        ],
+        "stacOrCswTbox": [
+            "1982-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [
+            "Temperature"
+        ],
+        "_isViewableOmi": true,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": null,
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_BLKSEA_trend-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Global Ocean Sea Surface Temperature time series and trend from Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_GLOBAL_area_averaged_anomalies.png",
+        "sources": [
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1982-01-01",
+        "tempResolutions": [
+            "Monthly"
+        ],
+        "stacOrCswBbox": [
+            -180,
+            -90,
+            180,
+            90
+        ],
+        "stacOrCswTbox": [
+            "1982-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [
+            "Temperature"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": null,
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_GLOBAL_area_averaged_anomalies-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Global Ocean Sea Surface Temperature trend map from Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_GLOBAL_trend.png",
+        "sources": [
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": {
+            "row": {
+                "magnitude": 0.05,
+                "units": "degree"
+            },
+            "column": {
+                "magnitude": 0.05,
+                "units": "degree"
+            }
+        },
+        "vertLevels": null,
+        "tempExtentBegin": "1982-01-01",
+        "tempResolutions": [],
+        "stacOrCswBbox": [
+            -179.9750061035,
+            -89.9749984741,
+            179.9750061035,
+            89.9750061035
+        ],
+        "stacOrCswTbox": [
+            "1982-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [
+            "Temperature"
+        ],
+        "_isViewableOmi": true,
+        "numLayers": 1,
+        "thumbnailMeta": null,
+        "tempExtentEnd": null,
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_GLOBAL_trend-hq.png"
     },
     {
         "catalogue": "CMEMS",
@@ -13147,7 +12660,7 @@
             "Temperature"
         ],
         "_isViewableOmi": false,
-        "numLayers": 3,
+        "numLayers": 2,
         "thumbnailMeta": null,
         "tempExtentEnd": null,
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_IBI_area_averaged_anomalies-hq.png"
@@ -13169,10 +12682,10 @@
         "tempExtentBegin": "1982-01-01",
         "tempResolutions": [],
         "stacOrCswBbox": [
-            -18.9750003815,
-            26.0249996185,
-            4.9749999046,
-            55.9749984741
+            -19,
+            26,
+            5,
+            56
         ],
         "stacOrCswTbox": [
             "1982-01-01T00:00:00.000Z",
@@ -13181,7 +12694,7 @@
         "mainVariables": [
             "Temperature"
         ],
-        "_isViewableOmi": true,
+        "_isViewableOmi": false,
         "numLayers": 1,
         "thumbnailMeta": null,
         "tempExtentEnd": null,
@@ -13189,50 +12702,14 @@
     },
     {
         "catalogue": "CMEMS",
-        "title": "Arctic Sea and Sea Ice Surface Temperature anomaly based on reprocessed observations",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_IST_ARCTIC_anomaly.png",
+        "title": "Mediterranean Sea Surface Temperature time series and trend from Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_MEDSEA_area_averaged_anomalies.png",
         "sources": [
             "Satellite observations"
         ],
-        "processingLevel": "Level 4",
+        "processingLevel": "",
         "areas": [
-            "Arctic Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "1982-01-01",
-        "tempResolutions": [
-            "Yearly"
-        ],
-        "stacOrCswBbox": [
-            -179.9750061035,
-            58,
-            179.9750061035,
-            89.9499969482
-        ],
-        "stacOrCswTbox": [
-            "1982-01-01T00:00:00.000Z",
-            "2024-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Temperature"
-        ],
-        "_isViewableOmi": true,
-        "numLayers": 1,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2024-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_IST_ARCTIC_anomaly-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Arctic Sea and Sea Ice Surface Temperature anomaly time series based on reprocessed observations",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_IST_ARCTIC_area_averaged_anomalies.png",
-        "sources": [
-            "Satellite observations"
-        ],
-        "processingLevel": "Level 4",
-        "areas": [
-            "Arctic Ocean"
+            "Mediterranean Sea"
         ],
         "geoResolution": null,
         "vertLevels": null,
@@ -13241,59 +12718,66 @@
             "Monthly"
         ],
         "stacOrCswBbox": [
-            -180,
-            58,
-            180,
-            90
+            5.56,
+            30.13,
+            36.33,
+            46.03
         ],
         "stacOrCswTbox": [
             "1982-01-01T00:00:00.000Z",
-            "2024-12-31T00:00:00.000Z"
+            null
         ],
         "mainVariables": [
             "Temperature"
         ],
         "_isViewableOmi": false,
-        "numLayers": 1,
+        "numLayers": 2,
         "thumbnailMeta": null,
-        "tempExtentEnd": "2024-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_IST_ARCTIC_area_averaged_anomalies-hq.png"
+        "tempExtentEnd": null,
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_MEDSEA_area_averaged_anomalies-hq.png"
     },
     {
         "catalogue": "CMEMS",
-        "title": "Arctic Sea and Sea Ice Surface Temperature 2D trend from climatology based on reprocessed observations",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_IST_ARCTIC_trend.png",
+        "title": "Mediterranean Sea Surface Temperature trend map from Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_MEDSEA_trend.png",
         "sources": [
             "Satellite observations"
         ],
-        "processingLevel": "Level 4",
+        "processingLevel": "",
         "areas": [
-            "Arctic Ocean"
+            "Mediterranean Sea"
         ],
-        "geoResolution": null,
+        "geoResolution": {
+            "row": {
+                "magnitude": 0.05,
+                "units": "degree"
+            },
+            "column": {
+                "magnitude": 0.05,
+                "units": "degree"
+            }
+        },
         "vertLevels": null,
         "tempExtentBegin": "1982-01-01",
         "tempResolutions": [
             "Yearly"
         ],
         "stacOrCswBbox": [
-            -179.9750061035,
-            58,
-            179.9750061035,
-            89.9499969482
+            -5.5634651184,
+            30.125,
+            36.3250007629,
+            46.0250015259
         ],
         "stacOrCswTbox": [
             "1982-01-01T00:00:00.000Z",
-            "2024-12-31T00:00:00.000Z"
+            null
         ],
-        "mainVariables": [
-            "Temperature"
-        ],
+        "mainVariables": [],
         "_isViewableOmi": true,
-        "numLayers": 1,
+        "numLayers": 2,
         "thumbnailMeta": null,
-        "tempExtentEnd": "2024-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_IST_ARCTIC_trend-hq.png"
+        "tempExtentEnd": null,
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_MEDSEA_trend-hq.png"
     },
     {
         "catalogue": "CMEMS",
@@ -13327,7 +12811,7 @@
             "Temperature"
         ],
         "_isViewableOmi": false,
-        "numLayers": 3,
+        "numLayers": 2,
         "thumbnailMeta": null,
         "tempExtentEnd": null,
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_SST_NORTHWESTSHELF_area_averaged_anomalies-hq.png"
@@ -13351,10 +12835,10 @@
             "Monthly"
         ],
         "stacOrCswBbox": [
-            -17.9750003815,
-            48.0250015259,
-            12.9750003815,
-            61.9749984741
+            -18,
+            48,
+            13,
+            62
         ],
         "stacOrCswTbox": [
             "1982-01-01T00:00:00.000Z",
@@ -13363,7 +12847,7 @@
         "mainVariables": [
             "Temperature"
         ],
-        "_isViewableOmi": true,
+        "_isViewableOmi": false,
         "numLayers": 1,
         "thumbnailMeta": null,
         "tempExtentEnd": null,
@@ -13394,13 +12878,15 @@
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            "2024-12-31T00:00:00.000Z"
+            "2025-12-31T00:00:00.000Z"
         ],
-        "mainVariables": [],
+        "mainVariables": [
+            "Salinity"
+        ],
         "_isViewableOmi": false,
         "numLayers": 3,
         "thumbnailMeta": null,
-        "tempExtentEnd": "2024-12-31",
+        "tempExtentEnd": "2025-12-31",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_TEMPSAL_BALTIC_Stz_trend-hq.png"
     },
     {
@@ -13428,13 +12914,15 @@
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            "2024-12-31T00:00:00.000Z"
+            "2025-12-31T00:00:00.000Z"
         ],
-        "mainVariables": [],
+        "mainVariables": [
+            "Temperature"
+        ],
         "_isViewableOmi": false,
         "numLayers": 3,
         "thumbnailMeta": null,
-        "tempExtentEnd": "2024-12-31",
+        "tempExtentEnd": "2025-12-31",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_TEMPSAL_BALTIC_Ttz_trend-hq.png"
     },
     {
@@ -13465,26 +12953,28 @@
             "Yearly"
         ],
         "stacOrCswBbox": [
-            -19,
-            26,
-            4.9999990463,
-            56
+            -18.9995059967,
+            26.1653575897,
+            4.9734525681,
+            55.9996070862
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            "2023-12-31T00:00:00.000Z"
+            "2025-12-31T00:00:00.000Z"
         ],
-        "mainVariables": [],
+        "mainVariables": [
+            "Temperature"
+        ],
         "_isViewableOmi": true,
         "numLayers": 2,
         "thumbnailMeta": null,
-        "tempExtentEnd": "2023-12-31",
+        "tempExtentEnd": "2025-12-31",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_TEMPSAL_IBI_extreme_var_mean_and_anomaly-hq.png"
     },
     {
         "catalogue": "CMEMS",
-        "title": "Global Ocean Thermosteric Sea Level anomaly (0-2000m) time series and trend from Reanalysis & Multi-Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_THSL_GLOBAL_area_averaged_anomalies_0_2000.png",
+        "title": "Global Ocean Thermosteric Sea Level anomaly time series and trend from Reanalysis & Multi-Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_THSL_GLOBAL_area_averaged_anomalies.png",
         "sources": [
             "In-situ observations",
             "Numerical models",
@@ -13514,48 +13004,10 @@
             "Sea surface height"
         ],
         "_isViewableOmi": false,
-        "numLayers": 11,
+        "numLayers": 20,
         "thumbnailMeta": null,
         "tempExtentEnd": "2023-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_THSL_GLOBAL_area_averaged_anomalies_0_2000-hq.png"
-    },
-    {
-        "catalogue": "CMEMS",
-        "title": "Global Ocean Thermosteric Sea Level anomaly (0-700m) time series and trend from Reanalysis & Multi-Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_THSL_GLOBAL_area_averaged_anomalies_0_700.png",
-        "sources": [
-            "In-situ observations",
-            "Numerical models",
-            "Satellite observations"
-        ],
-        "processingLevel": "",
-        "areas": [
-            "Global Ocean"
-        ],
-        "geoResolution": null,
-        "vertLevels": null,
-        "tempExtentBegin": "2005-01-01",
-        "tempResolutions": [
-            "Yearly"
-        ],
-        "stacOrCswBbox": [
-            -180,
-            -60,
-            180,
-            60
-        ],
-        "stacOrCswTbox": [
-            "2005-01-01T00:00:00.000Z",
-            "2023-12-31T00:00:00.000Z"
-        ],
-        "mainVariables": [
-            "Sea surface height"
-        ],
-        "_isViewableOmi": false,
-        "numLayers": 11,
-        "thumbnailMeta": null,
-        "tempExtentEnd": "2023-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_THSL_GLOBAL_area_averaged_anomalies_0_700-hq.png"
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_THSL_GLOBAL_area_averaged_anomalies-hq.png"
     },
     {
         "catalogue": "CMEMS",
@@ -13593,14 +13045,88 @@
         ],
         "stacOrCswTbox": [
             "2005-01-01T00:00:00.000Z",
+            "2024-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [
+            "Sea surface height"
+        ],
+        "_isViewableOmi": true,
+        "numLayers": 9,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2024-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_THSL_GLOBAL_trend-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Nino 3.4 Temporal Evolution of Vertical Profile of Temperature from Reanalysis",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_EXTREME_CLIMVAR_PACIFIC_enso_Tzt_anomaly.png",
+        "sources": [
+            "Numerical models"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1993-01-01",
+        "tempResolutions": [
+            "Monthly"
+        ],
+        "stacOrCswBbox": [
+            -170,
+            -5,
+            -120,
+            5
+        ],
+        "stacOrCswTbox": [
+            "1993-01-01T00:00:00.000Z",
             "2023-12-31T00:00:00.000Z"
         ],
-        "mainVariables": [],
-        "_isViewableOmi": true,
-        "numLayers": 7,
+        "mainVariables": [
+            "Temperature"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 10,
         "thumbnailMeta": null,
         "tempExtentEnd": "2023-12-31",
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_CLIMATE_THSL_GLOBAL_trend-hq.png"
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_EXTREME_CLIMVAR_PACIFIC_enso_Tzt_anomaly-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Nino 3.4 Sea Surface Temperature time series from Reanalysis",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_EXTREME_CLIMVAR_PACIFIC_enso_sst_area_averaged_anomalies.png",
+        "sources": [
+            "Numerical models"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1993-01-01",
+        "tempResolutions": [
+            "Monthly"
+        ],
+        "stacOrCswBbox": [
+            -170,
+            -5,
+            -120,
+            5
+        ],
+        "stacOrCswTbox": [
+            "1993-01-01T00:00:00.000Z",
+            "2023-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [
+            "Temperature"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 5,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2023-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_EXTREME_CLIMVAR_PACIFIC_enso_sst_area_averaged_anomalies-hq.png"
     },
     {
         "catalogue": "CMEMS",
@@ -13974,6 +13500,52 @@
     },
     {
         "catalogue": "CMEMS",
+        "title": "Iberia Biscay Ireland Strong Wave Incidence index from Reanalysis",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_EXTREME_STORM_IBI_swi.png",
+        "sources": [
+            "Numerical models"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Atlantic: Iberia-Biscay-Ireland",
+            "Atlantic: North"
+        ],
+        "geoResolution": {
+            "row": {
+                "magnitude": 0.01,
+                "units": "degree"
+            },
+            "column": {
+                "magnitude": 0.01,
+                "units": "degree"
+            }
+        },
+        "vertLevels": null,
+        "tempExtentBegin": "1980-01-01",
+        "tempResolutions": [
+            "Monthly"
+        ],
+        "stacOrCswBbox": [
+            -19,
+            26,
+            5.0007362366,
+            56.000919342
+        ],
+        "stacOrCswTbox": [
+            "1980-01-01T00:00:00.000Z",
+            "2025-04-30T00:00:00.000Z"
+        ],
+        "mainVariables": [
+            "Wave"
+        ],
+        "_isViewableOmi": true,
+        "numLayers": 9,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2025-04-30",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/IBI_OMI_SEASTATE_swi-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
         "title": "Baltic Sea significant wave height extreme variability mean and anomaly (observations)",
         "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_EXTREME_WAVE_BALTIC_swh_mean_and_anomaly_obs.png",
         "sources": [
@@ -14076,6 +13648,52 @@
     },
     {
         "catalogue": "CMEMS",
+        "title": "Iberia Biscay Ireland Significant Wave Height extreme from Reanalysis",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_EXTREME_WAVE_IBI_extreme_var_swh_mean_and_anomaly.png",
+        "sources": [
+            "Numerical models"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Atlantic: Iberia-Biscay-Ireland",
+            "Atlantic: North"
+        ],
+        "geoResolution": {
+            "row": {
+                "magnitude": 0.01,
+                "units": "degree"
+            },
+            "column": {
+                "magnitude": 0.01,
+                "units": "degree"
+            }
+        },
+        "vertLevels": null,
+        "tempExtentBegin": "1980-01-01",
+        "tempResolutions": [
+            "Yearly"
+        ],
+        "stacOrCswBbox": [
+            -19,
+            26,
+            5.0007362366,
+            56.000919342
+        ],
+        "stacOrCswTbox": [
+            "1980-01-01T00:00:00.000Z",
+            "2024-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [
+            "Wave"
+        ],
+        "_isViewableOmi": true,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2024-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_EXTREME_WAVE_IBI_extreme_var_swh_mean_and_anomaly-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
         "title": "Iberia Biscay Ireland significant wave height extreme variability mean and anomaly (observations)",
         "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_EXTREME_WAVE_IBI_swh_mean_and_anomaly_obs.png",
         "sources": [
@@ -14142,6 +13760,50 @@
         "thumbnailMeta": null,
         "tempExtentEnd": "2023-12-31",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_EXTREME_WAVE_MEDSEA_swh_mean_and_anomaly_obs-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "European North West Shelf extreme wave events",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_EXTREME_WAVE_NORTHWESTSHELF_recent_changes.png",
+        "sources": [
+            "Numerical models"
+        ],
+        "processingLevel": "Level 4",
+        "areas": [
+            "Atlantic: NW European Shelf",
+            "Atlantic: North"
+        ],
+        "geoResolution": {
+            "row": {
+                "magnitude": 0.0135,
+                "units": "degree"
+            },
+            "column": {
+                "magnitude": 0.0303,
+                "units": "degree"
+            }
+        },
+        "vertLevels": null,
+        "tempExtentBegin": "1980-01-01",
+        "tempResolutions": [
+            "Multi-yearly"
+        ],
+        "stacOrCswBbox": [
+            -16,
+            46,
+            12.9999713898,
+            62.7438468933
+        ],
+        "stacOrCswTbox": [
+            "1980-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [],
+        "_isViewableOmi": true,
+        "numLayers": 3,
+        "thumbnailMeta": null,
+        "tempExtentEnd": null,
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_EXTREME_WAVE_NORTHWESTSHELF_recent_changes-hq.png"
     },
     {
         "catalogue": "CMEMS",
@@ -14226,9 +13888,11 @@
         "geoResolution": null,
         "vertLevels": null,
         "tempExtentBegin": "1998-06-01",
-        "tempResolutions": [],
+        "tempResolutions": [
+            "Multi-yearly"
+        ],
         "stacOrCswBbox": [
-            9.25,
+            13,
             53.25,
             30.25,
             65.85
@@ -14534,7 +14198,7 @@
     {
         "catalogue": "CMEMS",
         "title": "North Atlantic Gyre Area Chlorophyll-a time series and trend from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_OCEANCOLOUR_oligo_nag_area_mean.png",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_oligo_nag_area_mean.png",
         "sources": [
             "Satellite observations"
         ],
@@ -14563,12 +14227,12 @@
         "numLayers": 1,
         "thumbnailMeta": null,
         "tempExtentEnd": null,
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_OCEANCOLOUR_oligo_nag_area_mean-hq.png"
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_oligo_nag_area_mean-hq.png"
     },
     {
         "catalogue": "CMEMS",
         "title": "North Pacific Gyre Area Chlorophyll-a time series and trend from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_OCEANCOLOUR_oligo_npg_area_mean.png",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_oligo_npg_area_mean.png",
         "sources": [
             "Satellite observations"
         ],
@@ -14581,9 +14245,9 @@
         "tempExtentBegin": "1997-09-04",
         "tempResolutions": [],
         "stacOrCswBbox": [
-            120,
+            -100,
             5,
-            260,
+            120,
             45
         ],
         "stacOrCswTbox": [
@@ -14597,12 +14261,12 @@
         "numLayers": 1,
         "thumbnailMeta": null,
         "tempExtentEnd": null,
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_OCEANCOLOUR_oligo_npg_area_mean-hq.png"
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_oligo_npg_area_mean-hq.png"
     },
     {
         "catalogue": "CMEMS",
         "title": "South Atlantic Gyre Area Chlorophyll-a time series and trend from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_OCEANCOLOUR_oligo_sag_area_mean.png",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_oligo_sag_area_mean.png",
         "sources": [
             "Satellite observations"
         ],
@@ -14631,12 +14295,12 @@
         "numLayers": 1,
         "thumbnailMeta": null,
         "tempExtentEnd": null,
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_OCEANCOLOUR_oligo_sag_area_mean-hq.png"
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_oligo_sag_area_mean-hq.png"
     },
     {
         "catalogue": "CMEMS",
         "title": "South Pacific Gyre Area Chlorophyll-a time series and trend from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_OCEANCOLOUR_oligo_spg_area_mean.png",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_oligo_spg_area_mean.png",
         "sources": [
             "Satellite observations"
         ],
@@ -14649,9 +14313,9 @@
         "tempExtentBegin": "1997-09-04",
         "tempResolutions": [],
         "stacOrCswBbox": [
-            148.5,
+            -70,
             -45,
-            290,
+            148.5,
             -5
         ],
         "stacOrCswTbox": [
@@ -14665,12 +14329,12 @@
         "numLayers": 1,
         "thumbnailMeta": null,
         "tempExtentEnd": null,
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_OCEANCOLOUR_oligo_spg_area_mean-hq.png"
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_oligo_spg_area_mean-hq.png"
     },
     {
         "catalogue": "CMEMS",
         "title": "Global Ocean Chlorophyll-a trend map from Observations Reprocessing",
-        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_OCEANCOLOUR_trend.png",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_trend.png",
         "sources": [
             "Satellite observations"
         ],
@@ -14692,10 +14356,10 @@
         "tempExtentBegin": "1997-09-04",
         "tempResolutions": [],
         "stacOrCswBbox": [
-            -179.9791717529,
-            -89.9791641235,
-            179.9791717529,
-            89.9791641235
+            -179.9791666667,
+            -89.9791666667,
+            179.9791666667,
+            89.9791666667
         ],
         "stacOrCswTbox": [
             "1997-09-04T00:00:00.000Z",
@@ -14708,7 +14372,7 @@
         "numLayers": 1,
         "thumbnailMeta": null,
         "tempExtentEnd": null,
-        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_OCEANCOLOUR_trend-hq.png"
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_CHL_GLOBAL_trend-hq.png"
     },
     {
         "catalogue": "CMEMS",
@@ -14789,6 +14453,435 @@
     },
     {
         "catalogue": "CMEMS",
+        "title": "Ocean acidification - mean sea water hydrogren ion concentration time series over the North-East Atlantic from Multi-Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_HYDROGENION_ATLANTIC_area_averaged_mean.png",
+        "sources": [
+            "In-situ observations",
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1985-01-01",
+        "tempResolutions": [
+            "Multi-yearly"
+        ],
+        "stacOrCswBbox": [
+            -45,
+            35,
+            70,
+            89.875
+        ],
+        "stacOrCswTbox": [
+            "1985-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [],
+        "_isViewableOmi": false,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_HYDROGENION_ATLANTIC_area_averaged_mean-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Global Ocean acidification - mean sea water hydrogren ion concentration time series over the globe from Multi-Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_HYDROGENION_GLOBAL_area_averaged_mean.png",
+        "sources": [
+            "In-situ observations",
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1985-01-01",
+        "tempResolutions": [
+            "Multi-yearly"
+        ],
+        "stacOrCswBbox": [
+            -179.875,
+            -89.875,
+            179.875,
+            89.875
+        ],
+        "stacOrCswTbox": [
+            "1985-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [],
+        "_isViewableOmi": false,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_HYDROGENION_GLOBAL_area_averaged_mean-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Ocean acidification - mean sea water hydrogren ion concentration time series over the Mediterranean from Multi-Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_HYDROGENION_MEDSEA_area_averaged_mean.png",
+        "sources": [
+            "In-situ observations",
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Mediterranean Sea"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1985-01-01",
+        "tempResolutions": [
+            "Multi-yearly"
+        ],
+        "stacOrCswBbox": [
+            -6,
+            30,
+            42,
+            47
+        ],
+        "stacOrCswTbox": [
+            "1985-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [],
+        "_isViewableOmi": false,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_HYDROGENION_MEDSEA_area_averaged_mean-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Ocean acidification - mean sea water hydrogren ion concentration time series over the Northern Atlantic from Multi-Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_HYDROGENION_NORTHERN_area_averaged_mean.png",
+        "sources": [
+            "In-situ observations",
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1985-01-01",
+        "tempResolutions": [
+            "Multi-yearly"
+        ],
+        "stacOrCswBbox": [
+            -45,
+            25,
+            70,
+            89.875
+        ],
+        "stacOrCswTbox": [
+            "1985-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [],
+        "_isViewableOmi": false,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_HYDROGENION_NORTHERN_area_averaged_mean-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Black Sea bottom hypoxia index",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_OXYGEN_BLKSEA_hypoxia_index.png",
+        "sources": [
+            "Numerical models"
+        ],
+        "processingLevel": "Level 4",
+        "areas": [
+            "Black Sea"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1950-01-01",
+        "tempResolutions": [
+            "Yearly"
+        ],
+        "stacOrCswBbox": [
+            28.5,
+            43.5,
+            33.75,
+            46.75
+        ],
+        "stacOrCswTbox": [
+            "1950-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [],
+        "_isViewableOmi": false,
+        "numLayers": 1,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_OXYGEN_BLKSEA_hypoxia_index-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Black Sea Oxygen Trend from Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/BLKSEA_OMI_HEALTH_oxygen_trend.png",
+        "sources": [
+            "In-situ observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Black Sea"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1955-01-01",
+        "tempResolutions": [
+            "Monthly"
+        ],
+        "stacOrCswBbox": [
+            27.25,
+            40.5,
+            41.1,
+            47
+        ],
+        "stacOrCswTbox": [
+            "1955-01-01T00:00:00.000Z",
+            "2021-12-31T00:00:00.000Z"
+        ],
+        "mainVariables": [
+            "Oxygen"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 12,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "2021-12-31",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/BLKSEA_OMI_HEALTH_oxygen_trend-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Ocean acidification - mean sea water pH time series over the North-East Atlantic from Multi-Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_PH_ATLANTIC_carbon_ph_area_averaged_mean.png",
+        "sources": [
+            "In-situ observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1985-01-01",
+        "tempResolutions": [
+            "Multi-yearly"
+        ],
+        "stacOrCswBbox": [
+            -45,
+            35,
+            70,
+            89.875
+        ],
+        "stacOrCswTbox": [
+            "1985-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [
+            "Carbonate system"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_PH_ATLANTIC_carbon_ph_area_averaged_mean-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Global Ocean acidification - mean sea water pH time series and trend from Multi-Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_PH_GLOBAL_carbon_ph_area_averaged_mean.png",
+        "sources": [
+            "In-situ observations",
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1985-01-01",
+        "tempResolutions": [
+            "Yearly"
+        ],
+        "stacOrCswBbox": [
+            -179.875,
+            -89.875,
+            179.875,
+            89.875
+        ],
+        "stacOrCswTbox": [
+            "1985-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [
+            "Carbonate system"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_PH_GLOBAL_carbon_ph_area_averaged_mean-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Global ocean acidification - mean sea water pH trend map from Multi-Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_PH_GLOBAL_carbon_ph_trend.png",
+        "sources": [
+            "In-situ observations",
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1985-01-01",
+        "tempResolutions": [
+            "Multi-yearly"
+        ],
+        "stacOrCswBbox": [
+            -179.875,
+            -89.875,
+            179.875,
+            89.875
+        ],
+        "stacOrCswTbox": [
+            "1985-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [
+            "Carbonate system"
+        ],
+        "_isViewableOmi": true,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_PH_GLOBAL_carbon_ph_trend-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Ocean acidification - mean sea water pH time series over the Mediterranean from Multi-Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_PH_MEDSEA_carbon_ph_area_averaged_mean.png",
+        "sources": [
+            "In-situ observations",
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Mediterranean Sea"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1985-01-01",
+        "tempResolutions": [
+            "Multi-yearly"
+        ],
+        "stacOrCswBbox": [
+            -6,
+            30,
+            36,
+            46
+        ],
+        "stacOrCswTbox": [
+            "1985-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [
+            "Carbonate system"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_PH_MEDSEA_carbon_ph_area_averaged_mean-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Global Ocean acidification - mean sea water pH time series over the Northern Atlantic from Multi-Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_PH_NORTHERN_carbon_ph_area_averaged_mean.png",
+        "sources": [
+            "In-situ observations",
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1985-01-01",
+        "tempResolutions": [
+            "Multi-yearly"
+        ],
+        "stacOrCswBbox": [
+            -45,
+            25,
+            70,
+            89.875
+        ],
+        "stacOrCswTbox": [
+            "1985-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [
+            "Carbonate system"
+        ],
+        "_isViewableOmi": false,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_PH_NORTHERN_carbon_ph_area_averaged_mean-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
+        "title": "Global Ocean Yearly CO2 Sink from Multi-Observations Reprocessing",
+        "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_SPCO2_GLOBAL_carbon_co2_flux_integrated.png",
+        "sources": [
+            "In-situ observations",
+            "Satellite observations"
+        ],
+        "processingLevel": "",
+        "areas": [
+            "Global Ocean"
+        ],
+        "geoResolution": null,
+        "vertLevels": null,
+        "tempExtentBegin": "1985-01-01",
+        "tempResolutions": [
+            "Yearly"
+        ],
+        "stacOrCswBbox": [
+            -179.875,
+            -89.875,
+            179.875,
+            89.875
+        ],
+        "stacOrCswTbox": [
+            "1985-01-01T00:00:00.000Z",
+            null
+        ],
+        "mainVariables": [],
+        "_isViewableOmi": false,
+        "numLayers": 2,
+        "thumbnailMeta": null,
+        "tempExtentEnd": "",
+        "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_SPCO2_GLOBAL_carbon_co2_flux_integrated-hq.png"
+    },
+    {
+        "catalogue": "CMEMS",
         "title": "Baltic Sea Cod Reproductive Volume from Reanalysis",
         "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/BALTIC_OMI_HEALTH_codt_volume.png.",
         "sources": [
@@ -14812,13 +14905,13 @@
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            null
+            "2025-12-31T00:00:00.000Z"
         ],
         "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 1,
         "thumbnailMeta": null,
-        "tempExtentEnd": "",
+        "tempExtentEnd": "2025-12-31",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_TEMPSALOXY_BALTIC_cod_volume-hq.png"
     },
     {
@@ -14826,9 +14919,7 @@
         "title": "Baltic Sea Major Baltic Inflow: bottom salinity from Reanalysis",
         "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/BALTIC_OMI_WMHE_mbi_bottom_salinity_arkona_bornholm.png",
         "sources": [
-            "In-situ observations",
-            "Numerical models",
-            "Satellite observations"
+            "Numerical models"
         ],
         "processingLevel": "",
         "areas": [
@@ -14848,13 +14939,13 @@
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            null
+            "2025-12-31T00:00:00.000Z"
         ],
         "mainVariables": [],
         "_isViewableOmi": false,
         "numLayers": 2,
         "thumbnailMeta": null,
-        "tempExtentEnd": "",
+        "tempExtentEnd": "2025-12-31",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_TEMPSALOXY_BALTIC_mbi_bottom_salinity_arkona_bornholm-hq.png"
     },
     {
@@ -14862,9 +14953,7 @@
         "title": "Baltic Sea Major Baltic Inflow: time/depth evolution S,T,O2 from Observations Reprocessing",
         "thumbnailUrl": "https://documentation.marine.copernicus.eu/IMG/BALTIC_OMI_WMHE_mbi_sto2tz_gotland.png",
         "sources": [
-            "In-situ observations",
-            "Numerical models",
-            "Satellite observations"
+            "Numerical models"
         ],
         "processingLevel": "",
         "areas": [
@@ -14884,7 +14973,7 @@
         ],
         "stacOrCswTbox": [
             "1993-01-01T00:00:00.000Z",
-            "2023-12-31T00:00:00.000Z"
+            "2025-12-31T00:00:00.000Z"
         ],
         "mainVariables": [
             "Temperature",
@@ -14894,7 +14983,7 @@
         "_isViewableOmi": false,
         "numLayers": 3,
         "thumbnailMeta": null,
-        "tempExtentEnd": "2023-12-31",
+        "tempExtentEnd": "2025-12-31",
         "omiFigureUrl": "https://documentation.marine.copernicus.eu/IMG/OMI_HEALTH_TEMPSALOXY_BALTIC_mbi_sto2tz_gotland-hq.png"
     }
 ]

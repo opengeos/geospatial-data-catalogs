@@ -35,7 +35,7 @@
                 "interval": [
                     [
                         "2024-03-01T00:00:00Z",
-                        "2026-11-21T00:00:00Z"
+                        "2026-11-28T00:00:00Z"
                     ]
                 ]
             }
@@ -68,12 +68,12 @@
             }
         },
         "published": "2024-10-21T00:00:00Z",
-        "updated": "2026-11-22T00:00:00Z",
+        "updated": "2026-11-29T00:00:00Z",
         "sci:doi": "10.24381/93910310",
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:21:32.797589+00:00"
+            "timestamp": "2026-11-29T03:37:15.735041+00:00"
         },
         "cads:fair": 92,
         "cads:message": null,
@@ -153,7 +153,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:26:01.543701+00:00"
+            "timestamp": "2026-11-29T03:40:39.462839+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -234,7 +234,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:26:59.315219+00:00"
+            "timestamp": "2026-11-29T03:41:30.345259+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -314,7 +314,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:28:05.259050+00:00"
+            "timestamp": "2026-11-29T03:43:41.673763+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -359,7 +359,7 @@
                 "interval": [
                     [
                         "2024-01-17T00:00:00Z",
-                        "2026-11-21T00:00:00Z"
+                        "2026-11-28T00:00:00Z"
                     ]
                 ]
             }
@@ -397,7 +397,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:30:08.356854+00:00"
+            "timestamp": "2026-11-29T03:45:35.569201+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -478,7 +478,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:31:20.077547+00:00"
+            "timestamp": "2026-11-29T03:45:58.480063+00:00"
         },
         "cads:fair": 92,
         "cads:message": null,
@@ -521,7 +521,7 @@
                 "interval": [
                     [
                         "2003-01-01T00:00:00Z",
-                        "2026-11-21T00:00:00Z"
+                        "2026-11-28T00:00:00Z"
                     ]
                 ]
             }
@@ -559,7 +559,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:30:37.302920+00:00"
+            "timestamp": "2026-11-29T03:45:52.239666+00:00"
         },
         "cads:fair": 88,
         "cads:message": {
@@ -649,7 +649,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:38:23.155797+00:00"
+            "timestamp": "2026-11-29T03:46:25.579323+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -729,7 +729,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:38:23.609592+00:00"
+            "timestamp": "2026-11-29T03:46:25.550754+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -775,7 +775,7 @@
                 "interval": [
                     [
                         "2015-01-01T00:00:00Z",
-                        "2026-11-21T00:00:00Z"
+                        "2026-11-28T00:00:00Z"
                     ]
                 ]
             }
@@ -813,87 +813,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:38:33.205817+00:00"
-        },
-        "cads:fair": 88,
-        "cads:message": null,
-        "cads:update_frequency": null
-    },
-    {
-        "type": "Collection",
-        "id": "cams-global-radiative-forcing-auxilliary-variables",
-        "stac_version": "1.1.0",
-        "title": "CAMS global radiative forcing - auxilliary variables",
-        "description": "This dataset provides aerosol optical depths and aerosol-radiation radiative effects for four different aerosol origins: anthropogenic, mineral dust, marine, and land-based fine-mode natural aerosol. The latter mostly consists of biogenic aerosols. \nThe data are a necessary complement to the \"CAMS global radiative forcings\" dataset (see \"Related Data\"). The calculation of aerosol radiative forcing requires a discrimination between aerosol of anthropogenic and natural origin. However, the CAMS reanalysis, which is used to provide the aerosol concentrations, does not make this distinction. The anthropogenic fraction was therefore derived by a method which uses aerosol size as a proxy for aerosol origin.",
-        "summaries": "{}",
-        "providers": [
-            {
-                "name": "ECMWF"
-            }
-        ],
-        "keywords": [
-            "Temporal coverage: Past",
-            "Spatial coverage: Global",
-            "Parameter family: Radiation",
-            "Spatial coverage: Satellite image area",
-            "Product type: Analysis",
-            "Variable domain: Solar radiation"
-        ],
-        "license": "CC-BY-4.0",
-        "extent": {
-            "spatial": {
-                "bbox": [
-                    [
-                        -180,
-                        -90,
-                        180,
-                        90
-                    ]
-                ]
-            },
-            "temporal": {
-                "interval": [
-                    [
-                        "2003-01-01T00:00:00Z",
-                        "2017-12-31T00:00:00Z"
-                    ]
-                ]
-            }
-        },
-        "links": [
-            {
-                "rel": "self",
-                "type": "application/json",
-                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/collections/cams-global-radiative-forcing-auxilliary-variables"
-            },
-            {
-                "rel": "parent",
-                "type": "application/json",
-                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
-            },
-            {
-                "rel": "root",
-                "type": "application/json",
-                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
-            }
-        ],
-        "assets": {
-            "thumbnail": {
-                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cams-global-radiative-forcing-auxilliary-variables/overview_f9fb14508ff797a23b9b8e88df38d174307ef27015c6145805b74544a47a04d3.png",
-                "type": "image/jpg",
-                "roles": [
-                    "thumbnail"
-                ],
-                "thumborHref": "https://ads.atmosphere.copernicus.eu/thumbnails/CNKAGtzlYJJjcu9eVS-pqCwf-kI=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cams-global-radiative-forcing-auxilliary-variables/overview_f9fb14508ff797a23b9b8e88df38d174307ef27015c6145805b74544a47a04d3.png"
-            }
-        },
-        "published": "2021-02-17T00:00:00Z",
-        "updated": "2021-02-17T00:00:00Z",
-        "sci:doi": "10.24381/a75a8824",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-11-22T03:31:01.813797+00:00"
+            "timestamp": "2026-11-29T03:47:01.338912+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -976,7 +896,87 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:31:14.472953+00:00"
+            "timestamp": "2026-11-29T03:46:25.721009+00:00"
+        },
+        "cads:fair": 88,
+        "cads:message": null,
+        "cads:update_frequency": null
+    },
+    {
+        "type": "Collection",
+        "id": "cams-global-radiative-forcing-auxilliary-variables",
+        "stac_version": "1.1.0",
+        "title": "CAMS global radiative forcing - auxilliary variables",
+        "description": "This dataset provides aerosol optical depths and aerosol-radiation radiative effects for four different aerosol origins: anthropogenic, mineral dust, marine, and land-based fine-mode natural aerosol. The latter mostly consists of biogenic aerosols. \nThe data are a necessary complement to the \"CAMS global radiative forcings\" dataset (see \"Related Data\"). The calculation of aerosol radiative forcing requires a discrimination between aerosol of anthropogenic and natural origin. However, the CAMS reanalysis, which is used to provide the aerosol concentrations, does not make this distinction. The anthropogenic fraction was therefore derived by a method which uses aerosol size as a proxy for aerosol origin.",
+        "summaries": "{}",
+        "providers": [
+            {
+                "name": "ECMWF"
+            }
+        ],
+        "keywords": [
+            "Temporal coverage: Past",
+            "Spatial coverage: Global",
+            "Parameter family: Radiation",
+            "Spatial coverage: Satellite image area",
+            "Product type: Analysis",
+            "Variable domain: Solar radiation"
+        ],
+        "license": "CC-BY-4.0",
+        "extent": {
+            "spatial": {
+                "bbox": [
+                    [
+                        -180,
+                        -90,
+                        180,
+                        90
+                    ]
+                ]
+            },
+            "temporal": {
+                "interval": [
+                    [
+                        "2003-01-01T00:00:00Z",
+                        "2017-12-31T00:00:00Z"
+                    ]
+                ]
+            }
+        },
+        "links": [
+            {
+                "rel": "self",
+                "type": "application/json",
+                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/collections/cams-global-radiative-forcing-auxilliary-variables"
+            },
+            {
+                "rel": "parent",
+                "type": "application/json",
+                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
+            },
+            {
+                "rel": "root",
+                "type": "application/json",
+                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
+            }
+        ],
+        "assets": {
+            "thumbnail": {
+                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cams-global-radiative-forcing-auxilliary-variables/overview_f9fb14508ff797a23b9b8e88df38d174307ef27015c6145805b74544a47a04d3.png",
+                "type": "image/jpg",
+                "roles": [
+                    "thumbnail"
+                ],
+                "thumborHref": "https://ads.atmosphere.copernicus.eu/thumbnails/CNKAGtzlYJJjcu9eVS-pqCwf-kI=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cams-global-radiative-forcing-auxilliary-variables/overview_f9fb14508ff797a23b9b8e88df38d174307ef27015c6145805b74544a47a04d3.png"
+            }
+        },
+        "published": "2021-02-17T00:00:00Z",
+        "updated": "2021-02-17T00:00:00Z",
+        "sci:doi": "10.24381/a75a8824",
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-11-29T03:46:37.876537+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -1056,7 +1056,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:31:37.690091+00:00"
+            "timestamp": "2026-11-29T03:47:01.725722+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -1137,90 +1137,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:34:13.483350+00:00"
-        },
-        "cads:fair": 88,
-        "cads:message": null,
-        "cads:update_frequency": null
-    },
-    {
-        "type": "Collection",
-        "id": "cams-europe-air-quality-forecasts",
-        "stac_version": "1.1.0",
-        "title": "CAMS European air quality forecasts",
-        "description": "This dataset provides daily air quality analyses and forecasts for Europe. \nCAMS produces specific daily air quality analyses and forecasts for the European\ndomain at significantly higher spatial resolution (0.1 degrees, approx. 10km)\nthan is available from the global analyses and forecasts. The production is\nbased on an ensemble of eleven air quality forecasting systems across Europe. A\nmedian ensemble is calculated from individual outputs, since ensemble products\nyield on average better performance than the individual model products. The\nspread between the eleven models are used to provide an estimate of the forecast\nuncertainty. The analysis combines model data with observations provided by the\nEuropean Environment Agency (EEA) into a complete and consistent dataset using\nvarious data assimilation techniques depending upon the air-quality forecasting\nsystem used. In parallel, air quality forecasts are produced once a day for the\nnext four days. Both the analysis and the forecast are available at hourly time\nsteps and multiple height levels.\nNote that only nitrogen monoxide, nitrogen dioxide, sulphur dioxide, ozone,\nPM2.5, PM10 and dust are regularly validated against in situ observations, and\ntherefore forecasts of all other variables are unvalidated and should be\nconsidered experimental.",
-        "summaries": "{}",
-        "providers": [
-            {
-                "name": "ECMWF"
-            }
-        ],
-        "keywords": [
-            "Temporal coverage: Past",
-            "Variable domain: Atmosphere (composition)",
-            "Spatial coverage: Europe",
-            "Parameter family: Aerosol",
-            "Parameter family: Reactive gas",
-            "Product type: Analysis",
-            "Temporal coverage: Present",
-            "Temporal coverage: Future",
-            "Product type: Forecast"
-        ],
-        "license": "CC-BY-4.0",
-        "extent": {
-            "spatial": {
-                "bbox": [
-                    [
-                        -25,
-                        30,
-                        45,
-                        72
-                    ]
-                ]
-            },
-            "temporal": {
-                "interval": [
-                    [
-                        "2023-11-16T00:00:00Z",
-                        "2026-11-22T00:00:00Z"
-                    ]
-                ]
-            }
-        },
-        "links": [
-            {
-                "rel": "self",
-                "type": "application/json",
-                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/collections/cams-europe-air-quality-forecasts"
-            },
-            {
-                "rel": "parent",
-                "type": "application/json",
-                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
-            },
-            {
-                "rel": "root",
-                "type": "application/json",
-                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
-            }
-        ],
-        "assets": {
-            "thumbnail": {
-                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cams-europe-air-quality-forecasts/overview_4e21f3b83980b68134ee3b2b792f5f0fdb3132d8c545becbba8cd3d801f66411.png",
-                "type": "image/jpg",
-                "roles": [
-                    "thumbnail"
-                ],
-                "thumborHref": "https://ads.atmosphere.copernicus.eu/thumbnails/XTaSBGAN5Qd-Pfwkss9EG1I76pA=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cams-europe-air-quality-forecasts/overview_4e21f3b83980b68134ee3b2b792f5f0fdb3132d8c545becbba8cd3d801f66411.png"
-            }
-        },
-        "published": "2020-02-06T00:00:00Z",
-        "updated": "2020-02-06T00:00:00Z",
-        "sci:doi": "10.24381/a4005cee",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-11-22T03:34:21.634975+00:00"
+            "timestamp": "2026-11-29T03:47:00.687191+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -1262,7 +1179,7 @@
                 "interval": [
                     [
                         "2004-01-01T00:00:00Z",
-                        "2026-11-21T00:00:00Z"
+                        "2026-11-28T00:00:00Z"
                     ]
                 ]
             }
@@ -1300,9 +1217,92 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-22T03:31:41.885800+00:00"
+            "timestamp": "2026-11-29T03:47:19.383818+00:00"
         },
         "cads:fair": 92,
+        "cads:message": null,
+        "cads:update_frequency": null
+    },
+    {
+        "type": "Collection",
+        "id": "cams-europe-air-quality-forecasts",
+        "stac_version": "1.1.0",
+        "title": "CAMS European air quality forecasts",
+        "description": "This dataset provides daily air quality analyses and forecasts for Europe. \nCAMS produces specific daily air quality analyses and forecasts for the European\ndomain at significantly higher spatial resolution (0.1 degrees, approx. 10km)\nthan is available from the global analyses and forecasts. The production is\nbased on an ensemble of eleven air quality forecasting systems across Europe. A\nmedian ensemble is calculated from individual outputs, since ensemble products\nyield on average better performance than the individual model products. The\nspread between the eleven models are used to provide an estimate of the forecast\nuncertainty. The analysis combines model data with observations provided by the\nEuropean Environment Agency (EEA) into a complete and consistent dataset using\nvarious data assimilation techniques depending upon the air-quality forecasting\nsystem used. In parallel, air quality forecasts are produced once a day for the\nnext four days. Both the analysis and the forecast are available at hourly time\nsteps and multiple height levels.\nNote that only nitrogen monoxide, nitrogen dioxide, sulphur dioxide, ozone,\nPM2.5, PM10 and dust are regularly validated against in situ observations, and\ntherefore forecasts of all other variables are unvalidated and should be\nconsidered experimental.",
+        "summaries": "{}",
+        "providers": [
+            {
+                "name": "ECMWF"
+            }
+        ],
+        "keywords": [
+            "Temporal coverage: Past",
+            "Variable domain: Atmosphere (composition)",
+            "Spatial coverage: Europe",
+            "Parameter family: Aerosol",
+            "Parameter family: Reactive gas",
+            "Product type: Analysis",
+            "Temporal coverage: Present",
+            "Temporal coverage: Future",
+            "Product type: Forecast"
+        ],
+        "license": "CC-BY-4.0",
+        "extent": {
+            "spatial": {
+                "bbox": [
+                    [
+                        -25,
+                        30,
+                        45,
+                        72
+                    ]
+                ]
+            },
+            "temporal": {
+                "interval": [
+                    [
+                        "2023-11-23T00:00:00Z",
+                        "2026-11-29T00:00:00Z"
+                    ]
+                ]
+            }
+        },
+        "links": [
+            {
+                "rel": "self",
+                "type": "application/json",
+                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/collections/cams-europe-air-quality-forecasts"
+            },
+            {
+                "rel": "parent",
+                "type": "application/json",
+                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
+            },
+            {
+                "rel": "root",
+                "type": "application/json",
+                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
+            }
+        ],
+        "assets": {
+            "thumbnail": {
+                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cams-europe-air-quality-forecasts/overview_4e21f3b83980b68134ee3b2b792f5f0fdb3132d8c545becbba8cd3d801f66411.png",
+                "type": "image/jpg",
+                "roles": [
+                    "thumbnail"
+                ],
+                "thumborHref": "https://ads.atmosphere.copernicus.eu/thumbnails/XTaSBGAN5Qd-Pfwkss9EG1I76pA=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cams-europe-air-quality-forecasts/overview_4e21f3b83980b68134ee3b2b792f5f0fdb3132d8c545becbba8cd3d801f66411.png"
+            }
+        },
+        "published": "2020-02-06T00:00:00Z",
+        "updated": "2020-02-06T00:00:00Z",
+        "sci:doi": "10.24381/a4005cee",
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-11-29T03:47:38.569871+00:00"
+        },
+        "cads:fair": 88,
         "cads:message": null,
         "cads:update_frequency": null
     }
