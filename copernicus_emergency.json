@@ -1,6 +1,94 @@
 [
     {
         "type": "Collection",
+        "id": "cems-glofas-forecast",
+        "stac_version": "1.1.0",
+        "title": "River discharge and related forecasted data by the Global Flood Awareness System",
+        "description": "This dataset provides an ensemble of forecast time series of gridded hydrological data. The data set is a product of the Global Flood Awareness System (GloFAS) and offers a consistent representation of key hydrological variables across the global domain including:\n\nRiver discharge\nSoil wetness index (root zone)\nSnow water equivalent\nRunoff water equivalent (surface plus subsurface)\n\nAlso provided are two ancillary files for interpretation, one containing upstream area data and the other containing elevation data (see the table of related variables and the associated link in the documentation).\nThis dataset was produced by forcing the open-source LISFLOOD hydrological model with input from the European Centre for Medium-range Weather Forecasts (ECMWF) ensemble forecast combined with the ECMWF extended-range ensemble forecast up to 30 days.\nCompanion datasets, also available through the EWDS, are historical simulations which can be used to derive the hydrological climatology and for verification; reforecasts for research, local skill assessment and post-processing; and seasonal forecasts and reforecasts for users looking for longer leadtime forecasts. For users looking specifically for European hydrological data, we refer to the European Flood Awareness System (EFAS) forecasts and historical simulations.\nAll the GloFAS and EFAS datasets are part of the operational flood forecasting within the Copernicus Emergency Management Service (CEMS), which is managed, technically implemented and developed by the European Commission\u2019s Joint Research Centre.",
+        "summaries": "{}",
+        "providers": [
+            {
+                "name": "ECMWF"
+            }
+        ],
+        "keywords": [
+            "Temporal coverage: Past",
+            "Spatial coverage: Global",
+            "Provider: Copernicus CEMS",
+            "Variable domain: Land (hydrology)",
+            "Product type: Forecasts"
+        ],
+        "license": "other",
+        "extent": {
+            "spatial": {
+                "bbox": [
+                    [
+                        0,
+                        -70,
+                        360,
+                        70
+                    ]
+                ]
+            },
+            "temporal": {
+                "interval": [
+                    [
+                        "2019-11-05T00:00:00Z",
+                        "2026-12-05T00:00:00Z"
+                    ]
+                ]
+            }
+        },
+        "links": [
+            {
+                "rel": "self",
+                "type": "application/json",
+                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/collections/cems-glofas-forecast"
+            },
+            {
+                "rel": "parent",
+                "type": "application/json",
+                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
+            },
+            {
+                "rel": "root",
+                "type": "application/json",
+                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
+            }
+        ],
+        "assets": {
+            "thumbnail": {
+                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cems-glofas-forecast/overview_36fc7b601512e3619bc5ba70ae0488b911d9d74e203400f9a321f5745768f6a5.png",
+                "type": "image/jpg",
+                "roles": [
+                    "thumbnail"
+                ],
+                "thumborHref": "https://ewds.climate.copernicus.eu/thumbnails/5Ei37SA8oZby9C0Xvw2VoF6dWag=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cems-glofas-forecast/overview_36fc7b601512e3619bc5ba70ae0488b911d9d74e203400f9a321f5745768f6a5.png"
+            }
+        },
+        "published": "2020-05-19T00:00:00Z",
+        "updated": "2026-12-05T00:00:00Z",
+        "sci:doi": "10.24381/cds.ff1aef77",
+        "cads:message": {
+            "id": "contents/cems/2026-11-26-warning-cems-glofas-forecast.md",
+            "date": "2026-11-26T00:00:00Z",
+            "summary": null,
+            "url": null,
+            "severity": "warning",
+            "content": "On 10 December 2026, with the release of GloFAS v5, this dataset will be updated and the download form will change, including new options (e.g. \"Timespan\"), renamed variables (e.g. \"River discharge in the last 24 hours\" becomes \"Average river discharge in the last 24 hours\"), GloFAS v5 availability alongside v4, a new forcing key (`ecmwf-ifs` or `ecmwf-aifs`) and a new product type (\"AIFS single forecast\").\n\n**API requests written for the current form may stop working after this date.** Please check your requests against the updated form after 10 December. More information: [GloFAS v5 release](https://confluence.ecmwf.int/spaces/CEMS/pages/554157279/Pre-operational+GloFAS+release+v5).",
+            "live": true,
+            "show_date": true
+        },
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-12-06T04:16:02.664879+00:00"
+        },
+        "cads:update_frequency": "Daily",
+        "cads:fair": 84
+    },
+    {
+        "type": "Collection",
         "id": "efas-historical",
         "stac_version": "1.1.0",
         "title": "River discharge and related historical data from the European Flood Awareness System",
@@ -34,7 +122,7 @@
                 "interval": [
                     [
                         "1991-01-01T00:00:00Z",
-                        "2026-11-25T00:00:00Z"
+                        "2026-12-02T00:00:00Z"
                     ]
                 ]
             }
@@ -67,16 +155,16 @@
             }
         },
         "published": "2019-05-09T00:00:00Z",
-        "updated": "2026-11-28T00:00:00Z",
+        "updated": "2026-12-05T00:00:00Z",
         "sci:doi": "10.24381/cds.e3458969",
+        "cads:message": null,
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-29T03:36:30.754023+00:00"
+            "timestamp": "2026-12-06T04:15:47.056892+00:00"
         },
         "cads:update_frequency": "Daily",
-        "cads:fair": 84,
-        "cads:message": null
+        "cads:fair": 84
     },
     {
         "type": "Collection",
@@ -113,7 +201,7 @@
                 "interval": [
                     [
                         "1979-01-01T00:00:00Z",
-                        "2026-11-25T00:00:00Z"
+                        "2026-12-02T00:00:00Z"
                     ]
                 ]
             }
@@ -146,104 +234,16 @@
             }
         },
         "published": "2019-11-05T00:00:00Z",
-        "updated": "2026-11-28T00:00:00Z",
+        "updated": "2026-12-05T00:00:00Z",
         "sci:doi": "10.24381/cds.a4fdd6b9",
+        "cads:message": null,
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-29T03:36:46.933922+00:00"
+            "timestamp": "2026-12-06T04:16:27.445804+00:00"
         },
         "cads:update_frequency": "Daily",
-        "cads:fair": 84,
-        "cads:message": null
-    },
-    {
-        "type": "Collection",
-        "id": "cems-glofas-forecast",
-        "stac_version": "1.1.0",
-        "title": "River discharge and related forecasted data by the Global Flood Awareness System",
-        "description": "This dataset provides an ensemble of forecast time series of gridded hydrological data. The data set is a product of the Global Flood Awareness System (GloFAS) and offers a consistent representation of key hydrological variables across the global domain including:\n\nRiver discharge\nSoil wetness index (root zone)\nSnow water equivalent\nRunoff water equivalent (surface plus subsurface)\n\nAlso provided are two ancillary files for interpretation, one containing upstream area data and the other containing elevation data (see the table of related variables and the associated link in the documentation).\nThis dataset was produced by forcing the open-source LISFLOOD hydrological model with input from the European Centre for Medium-range Weather Forecasts (ECMWF) ensemble forecast combined with the ECMWF extended-range ensemble forecast up to 30 days.\nCompanion datasets, also available through the EWDS, are historical simulations which can be used to derive the hydrological climatology and for verification; reforecasts for research, local skill assessment and post-processing; and seasonal forecasts and reforecasts for users looking for longer leadtime forecasts. For users looking specifically for European hydrological data, we refer to the European Flood Awareness System (EFAS) forecasts and historical simulations.\nAll the GloFAS and EFAS datasets are part of the operational flood forecasting within the Copernicus Emergency Management Service (CEMS), which is managed, technically implemented and developed by the European Commission\u2019s Joint Research Centre.",
-        "summaries": "{}",
-        "providers": [
-            {
-                "name": "ECMWF"
-            }
-        ],
-        "keywords": [
-            "Temporal coverage: Past",
-            "Spatial coverage: Global",
-            "Provider: Copernicus CEMS",
-            "Variable domain: Land (hydrology)",
-            "Product type: Forecasts"
-        ],
-        "license": "other",
-        "extent": {
-            "spatial": {
-                "bbox": [
-                    [
-                        0,
-                        -70,
-                        360,
-                        70
-                    ]
-                ]
-            },
-            "temporal": {
-                "interval": [
-                    [
-                        "2019-11-05T00:00:00Z",
-                        "2026-11-28T00:00:00Z"
-                    ]
-                ]
-            }
-        },
-        "links": [
-            {
-                "rel": "self",
-                "type": "application/json",
-                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/collections/cems-glofas-forecast"
-            },
-            {
-                "rel": "parent",
-                "type": "application/json",
-                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
-            },
-            {
-                "rel": "root",
-                "type": "application/json",
-                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
-            }
-        ],
-        "assets": {
-            "thumbnail": {
-                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cems-glofas-forecast/overview_36fc7b601512e3619bc5ba70ae0488b911d9d74e203400f9a321f5745768f6a5.png",
-                "type": "image/jpg",
-                "roles": [
-                    "thumbnail"
-                ],
-                "thumborHref": "https://ewds.climate.copernicus.eu/thumbnails/5Ei37SA8oZby9C0Xvw2VoF6dWag=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cems-glofas-forecast/overview_36fc7b601512e3619bc5ba70ae0488b911d9d74e203400f9a321f5745768f6a5.png"
-            }
-        },
-        "published": "2020-05-19T00:00:00Z",
-        "updated": "2026-11-28T00:00:00Z",
-        "sci:doi": "10.24381/cds.ff1aef77",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-11-29T03:37:21.865845+00:00"
-        },
-        "cads:update_frequency": "Daily",
-        "cads:fair": 84,
-        "cads:message": {
-            "id": "contents/cems/2026-11-26-warning-cems-glofas-forecast.md",
-            "date": "2026-11-26T00:00:00Z",
-            "summary": null,
-            "url": null,
-            "severity": "warning",
-            "content": "On 10 December 2026, with the release of GloFAS v5, this dataset will be updated and the download form will change, including new options (e.g. \"Timespan\"), renamed variables (e.g. \"River discharge in the last 24 hours\" becomes \"Average river discharge in the last 24 hours\"), GloFAS v5 availability alongside v4, a new forcing key (`ecmwf-ifs` or `ecmwf-aifs`) and a new product type (\"AIFS single forecast\").\n\n**API requests written for the current form may stop working after this date.** Please check your requests against the updated form after 10 December. More information: [GloFAS v5 release](https://confluence.ecmwf.int/spaces/CEMS/pages/554157279/Pre-operational+GloFAS+release+v5).",
-            "live": true,
-            "show_date": true
-        }
+        "cads:fair": 84
     },
     {
         "type": "Collection",
@@ -280,7 +280,7 @@
                 "interval": [
                     [
                         "2018-10-11T00:00:00Z",
-                        "2026-10-26T00:00:00Z"
+                        "2026-11-02T00:00:00Z"
                     ]
                 ]
             }
@@ -313,16 +313,16 @@
             }
         },
         "published": "2019-05-09T00:00:00Z",
-        "updated": "2026-11-25T00:00:00Z",
+        "updated": "2026-12-02T00:00:00Z",
         "sci:doi": "10.24381/cds.9f696a7a",
+        "cads:message": null,
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-29T03:38:05.477218+00:00"
+            "timestamp": "2026-12-06T04:15:53.716479+00:00"
         },
         "cads:update_frequency": "Weekly",
-        "cads:fair": 84,
-        "cads:message": null
+        "cads:fair": 84
     },
     {
         "type": "Collection",
@@ -394,13 +394,6 @@
         "published": "2019-09-30T00:00:00Z",
         "updated": "2026-11-16T00:00:00Z",
         "sci:doi": "10.24381/cds.0e89c522",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-11-29T03:37:57.952084+00:00"
-        },
-        "cads:update_frequency": "Daily",
-        "cads:fair": 92,
         "cads:message": {
             "id": "contents/cems/2026-11-12-warning-cems-fire.md",
             "date": "2026-11-12T00:00:00Z",
@@ -410,7 +403,14 @@
             "content": "On Monday, 16th November 2026, updates to this dataset will cease until further notice. A new mars configuration is required to support this dataset into the future.\nPlease see [this page](https://confluence.ecmwf.int/spaces/CEMS/pages/738062330/Upgrade+of+the+Global+Wildfire+Mars+structure) for further details.",
             "live": true,
             "show_date": true
-        }
+        },
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-12-06T04:16:06.210123+00:00"
+        },
+        "cads:update_frequency": "Daily",
+        "cads:fair": 92
     },
     {
         "type": "Collection",
@@ -482,13 +482,6 @@
         "published": "2020-12-09T00:00:00Z",
         "updated": "2026-11-10T00:00:00Z",
         "sci:doi": "10.24381/cds.00b6c4fb",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-11-29T03:40:57.308135+00:00"
-        },
-        "cads:update_frequency": "Monthly",
-        "cads:fair": 84,
         "cads:message": {
             "id": "contents/cems/2026-11-26-warning-cems-glofas-seasonal.md",
             "date": "2026-11-26T00:00:00Z",
@@ -498,7 +491,14 @@
             "content": "On 10 December 2026, with the release of GloFAS v5, this dataset will be updated and the download form will change, including new options (e.g. \"Timespan\"), renamed variables (e.g. \"River discharge in the last 24 hours\" becomes \"Average river discharge in the last 24 hours\"), and the availability of both system versions (GloFAS v4 and v5). The seasonal reforecast will be merged into this dataset, which will then cover the full period from 1981 up to real time for both versions.\n\n**API requests written for the current form may stop working after this date.** Please check your requests against the updated form after 10 December. More information: [GloFAS v5 release](https://confluence.ecmwf.int/spaces/CEMS/pages/554157279/Pre-operational+GloFAS+release+v5).",
             "live": true,
             "show_date": true
-        }
+        },
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-12-06T04:19:55.835749+00:00"
+        },
+        "cads:update_frequency": "Monthly",
+        "cads:fair": 84
     },
     {
         "type": "Collection",
@@ -570,14 +570,14 @@
         "published": "2020-11-12T00:00:00Z",
         "updated": "2026-11-10T00:00:00Z",
         "sci:doi": "10.24381/cds.eb224b0e",
+        "cads:message": null,
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-29T03:38:43.466914+00:00"
+            "timestamp": "2026-12-06T04:17:36.590604+00:00"
         },
         "cads:update_frequency": "Monthly",
-        "cads:fair": 84,
-        "cads:message": null
+        "cads:fair": 84
     },
     {
         "type": "Collection",
@@ -649,13 +649,6 @@
         "published": "2023-10-17T00:00:00Z",
         "updated": "2026-11-05T00:00:00Z",
         "sci:doi": "10.24381/cds.b9c753f1",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-11-29T03:40:11.805549+00:00"
-        },
-        "cads:update_frequency": "Monthly",
-        "cads:fair": 92,
         "cads:message": {
             "id": "contents/cems/2026-11-12-warning-cems-fire.md",
             "date": "2026-11-12T00:00:00Z",
@@ -665,7 +658,14 @@
             "content": "On Monday, 16th November 2026, updates to this dataset will cease until further notice. A new mars configuration is required to support this dataset into the future.\nPlease see [this page](https://confluence.ecmwf.int/spaces/CEMS/pages/738062330/Upgrade+of+the+Global+Wildfire+Mars+structure) for further details.",
             "live": true,
             "show_date": true
-        }
+        },
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-12-06T04:17:57.555279+00:00"
+        },
+        "cads:update_frequency": "Monthly",
+        "cads:fair": 92
     },
     {
         "type": "Collection",
@@ -737,13 +737,6 @@
         "published": "2020-12-09T00:00:00Z",
         "updated": "2025-04-02T00:00:00Z",
         "sci:doi": "10.24381/cds.2d78664e",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-11-29T03:45:30.139647+00:00"
-        },
-        "cads:update_frequency": "Weekly",
-        "cads:fair": 84,
         "cads:message": {
             "id": "contents/cems/2026-11-26-warning-cems-glofas-reforecast.md",
             "date": "2026-11-26T00:00:00Z",
@@ -753,7 +746,14 @@
             "content": "On 10 December 2026, with the release of GloFAS v5, this dataset will be updated and the download form will change, including new options (e.g. \"Timespan\"), renamed variables (e.g. \"River discharge in the last 24 hours\" becomes \"Average river discharge in the last 24 hours\"), GloFAS v5 availability alongside v4, and two date options: the reference date and the hindcast date (up to 20 years in the past).\n\n**API requests written for the current form may stop working after this date.** Please check your requests against the updated form after 10 December. More information: [GloFAS v5 release](https://confluence.ecmwf.int/spaces/CEMS/pages/554157279/Pre-operational+GloFAS+release+v5).",
             "live": true,
             "show_date": true
-        }
+        },
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-12-06T04:19:14.957599+00:00"
+        },
+        "cads:update_frequency": "Weekly",
+        "cads:fair": 84
     },
     {
         "type": "Collection",
@@ -825,13 +825,6 @@
         "published": "2020-12-09T00:00:00Z",
         "updated": "2025-04-02T00:00:00Z",
         "sci:doi": "10.24381/cds.0aa9b9dd",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-11-29T03:44:42.682668+00:00"
-        },
-        "cads:update_frequency": "Monthly",
-        "cads:fair": 84,
         "cads:message": {
             "id": "contents/cems/2026-11-26-warning-cems-glofas-seasonal-reforecast.md",
             "date": "2026-11-26T00:00:00Z",
@@ -841,7 +834,14 @@
             "content": "On 10 December 2026, with the release of GloFAS v5, this dataset will be retired and its data will be available from [GloFAS seasonal forecasting](https://ewds.climate.copernicus.eu/datasets/cems-glofas-seasonal), which will cover the full period from 1981 up to real time for both GloFAS v4 and v5.\n\n**API requests to this dataset will stop working after this date.** Please rewrite your requests for the GloFAS seasonal forecasting dataset. More information: [GloFAS v5 release](https://confluence.ecmwf.int/spaces/CEMS/pages/554157279/Pre-operational+GloFAS+release+v5).",
             "live": true,
             "show_date": true
-        }
+        },
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-12-06T04:19:13.653488+00:00"
+        },
+        "cads:update_frequency": "Monthly",
+        "cads:fair": 84
     },
     {
         "type": "Collection",
@@ -913,14 +913,14 @@
         "published": "2020-11-12T00:00:00Z",
         "updated": "2020-11-12T00:00:00Z",
         "sci:doi": "10.24381/cds.768eefc2",
+        "cads:message": null,
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-29T03:47:14.174732+00:00"
+            "timestamp": "2026-12-06T04:19:34.352483+00:00"
         },
         "cads:update_frequency": "Monthly",
-        "cads:fair": 84,
-        "cads:message": null
+        "cads:fair": 84
     },
     {
         "type": "Collection",
@@ -992,13 +992,13 @@
         "published": "2019-05-09T00:00:00Z",
         "updated": "2019-05-09T00:00:00Z",
         "sci:doi": "10.24381/cds.c83f560f",
+        "cads:message": null,
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-11-29T03:47:07.284070+00:00"
+            "timestamp": "2026-12-06T04:19:39.183843+00:00"
         },
         "cads:update_frequency": "Weekly",
-        "cads:fair": 84,
-        "cads:message": null
+        "cads:fair": 84
     }
 ]
