@@ -35,7 +35,7 @@
                 "interval": [
                     [
                         "2024-03-01T00:00:00Z",
-                        "2026-12-05T00:00:00Z"
+                        "2026-12-12T00:00:00Z"
                     ]
                 ]
             }
@@ -68,12 +68,12 @@
             }
         },
         "published": "2024-10-21T00:00:00Z",
-        "updated": "2026-12-06T00:00:00Z",
+        "updated": "2026-12-13T00:00:00Z",
         "sci:doi": "10.24381/93910310",
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:16:04.048591+00:00"
+            "timestamp": "2026-12-13T10:15:45.534550+00:00"
         },
         "cads:fair": 92,
         "cads:message": null,
@@ -153,7 +153,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:18:09.970180+00:00"
+            "timestamp": "2026-12-13T10:21:00.481846+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -234,7 +234,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:19:09.418884+00:00"
+            "timestamp": "2026-12-13T10:21:27.126843+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -314,7 +314,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:18:39.651428+00:00"
+            "timestamp": "2026-12-13T10:22:11.703233+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -359,7 +359,7 @@
                 "interval": [
                     [
                         "2024-01-17T00:00:00Z",
-                        "2026-12-05T00:00:00Z"
+                        "2026-12-13T00:00:00Z"
                     ]
                 ]
             }
@@ -397,7 +397,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:19:11.688089+00:00"
+            "timestamp": "2026-12-13T10:24:25.156054+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -478,7 +478,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:19:28.013487+00:00"
+            "timestamp": "2026-12-13T10:25:01.918267+00:00"
         },
         "cads:fair": 92,
         "cads:message": null,
@@ -521,7 +521,7 @@
                 "interval": [
                     [
                         "2003-01-01T00:00:00Z",
-                        "2026-12-05T00:00:00Z"
+                        "2026-12-13T00:00:00Z"
                     ]
                 ]
             }
@@ -559,7 +559,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:19:25.957206+00:00"
+            "timestamp": "2026-12-13T10:24:46.660706+00:00"
         },
         "cads:fair": 88,
         "cads:message": {
@@ -649,7 +649,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:19:57.198709+00:00"
+            "timestamp": "2026-12-13T10:25:13.518359+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -729,7 +729,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:19:29.612216+00:00"
+            "timestamp": "2026-12-13T10:25:02.832677+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -775,7 +775,7 @@
                 "interval": [
                     [
                         "2015-01-01T00:00:00Z",
-                        "2026-12-05T00:00:00Z"
+                        "2026-12-13T00:00:00Z"
                     ]
                 ]
             }
@@ -813,7 +813,87 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:20:44.363986+00:00"
+            "timestamp": "2026-12-13T10:25:38.269099+00:00"
+        },
+        "cads:fair": 88,
+        "cads:message": null,
+        "cads:update_frequency": null
+    },
+    {
+        "type": "Collection",
+        "id": "cams-global-radiative-forcing-auxilliary-variables",
+        "stac_version": "1.1.0",
+        "title": "CAMS global radiative forcing - auxilliary variables",
+        "description": "This dataset provides aerosol optical depths and aerosol-radiation radiative effects for four different aerosol origins: anthropogenic, mineral dust, marine, and land-based fine-mode natural aerosol. The latter mostly consists of biogenic aerosols. \nThe data are a necessary complement to the \"CAMS global radiative forcings\" dataset (see \"Related Data\"). The calculation of aerosol radiative forcing requires a discrimination between aerosol of anthropogenic and natural origin. However, the CAMS reanalysis, which is used to provide the aerosol concentrations, does not make this distinction. The anthropogenic fraction was therefore derived by a method which uses aerosol size as a proxy for aerosol origin.",
+        "summaries": "{}",
+        "providers": [
+            {
+                "name": "ECMWF"
+            }
+        ],
+        "keywords": [
+            "Temporal coverage: Past",
+            "Spatial coverage: Global",
+            "Parameter family: Radiation",
+            "Spatial coverage: Satellite image area",
+            "Product type: Analysis",
+            "Variable domain: Solar radiation"
+        ],
+        "license": "CC-BY-4.0",
+        "extent": {
+            "spatial": {
+                "bbox": [
+                    [
+                        -180,
+                        -90,
+                        180,
+                        90
+                    ]
+                ]
+            },
+            "temporal": {
+                "interval": [
+                    [
+                        "2003-01-01T00:00:00Z",
+                        "2017-12-31T00:00:00Z"
+                    ]
+                ]
+            }
+        },
+        "links": [
+            {
+                "rel": "self",
+                "type": "application/json",
+                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/collections/cams-global-radiative-forcing-auxilliary-variables"
+            },
+            {
+                "rel": "parent",
+                "type": "application/json",
+                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
+            },
+            {
+                "rel": "root",
+                "type": "application/json",
+                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
+            }
+        ],
+        "assets": {
+            "thumbnail": {
+                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cams-global-radiative-forcing-auxilliary-variables/overview_f9fb14508ff797a23b9b8e88df38d174307ef27015c6145805b74544a47a04d3.png",
+                "type": "image/jpg",
+                "roles": [
+                    "thumbnail"
+                ],
+                "thumborHref": "https://ads.atmosphere.copernicus.eu/thumbnails/CNKAGtzlYJJjcu9eVS-pqCwf-kI=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cams-global-radiative-forcing-auxilliary-variables/overview_f9fb14508ff797a23b9b8e88df38d174307ef27015c6145805b74544a47a04d3.png"
+            }
+        },
+        "published": "2021-02-17T00:00:00Z",
+        "updated": "2021-02-17T00:00:00Z",
+        "sci:doi": "10.24381/a75a8824",
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-12-13T10:25:03.420990+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -896,87 +976,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:19:20.658676+00:00"
-        },
-        "cads:fair": 88,
-        "cads:message": null,
-        "cads:update_frequency": null
-    },
-    {
-        "type": "Collection",
-        "id": "cams-global-radiative-forcing-auxilliary-variables",
-        "stac_version": "1.1.0",
-        "title": "CAMS global radiative forcing - auxilliary variables",
-        "description": "This dataset provides aerosol optical depths and aerosol-radiation radiative effects for four different aerosol origins: anthropogenic, mineral dust, marine, and land-based fine-mode natural aerosol. The latter mostly consists of biogenic aerosols. \nThe data are a necessary complement to the \"CAMS global radiative forcings\" dataset (see \"Related Data\"). The calculation of aerosol radiative forcing requires a discrimination between aerosol of anthropogenic and natural origin. However, the CAMS reanalysis, which is used to provide the aerosol concentrations, does not make this distinction. The anthropogenic fraction was therefore derived by a method which uses aerosol size as a proxy for aerosol origin.",
-        "summaries": "{}",
-        "providers": [
-            {
-                "name": "ECMWF"
-            }
-        ],
-        "keywords": [
-            "Temporal coverage: Past",
-            "Spatial coverage: Global",
-            "Parameter family: Radiation",
-            "Spatial coverage: Satellite image area",
-            "Product type: Analysis",
-            "Variable domain: Solar radiation"
-        ],
-        "license": "CC-BY-4.0",
-        "extent": {
-            "spatial": {
-                "bbox": [
-                    [
-                        -180,
-                        -90,
-                        180,
-                        90
-                    ]
-                ]
-            },
-            "temporal": {
-                "interval": [
-                    [
-                        "2003-01-01T00:00:00Z",
-                        "2017-12-31T00:00:00Z"
-                    ]
-                ]
-            }
-        },
-        "links": [
-            {
-                "rel": "self",
-                "type": "application/json",
-                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/collections/cams-global-radiative-forcing-auxilliary-variables"
-            },
-            {
-                "rel": "parent",
-                "type": "application/json",
-                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
-            },
-            {
-                "rel": "root",
-                "type": "application/json",
-                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
-            }
-        ],
-        "assets": {
-            "thumbnail": {
-                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cams-global-radiative-forcing-auxilliary-variables/overview_f9fb14508ff797a23b9b8e88df38d174307ef27015c6145805b74544a47a04d3.png",
-                "type": "image/jpg",
-                "roles": [
-                    "thumbnail"
-                ],
-                "thumborHref": "https://ads.atmosphere.copernicus.eu/thumbnails/CNKAGtzlYJJjcu9eVS-pqCwf-kI=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cams-global-radiative-forcing-auxilliary-variables/overview_f9fb14508ff797a23b9b8e88df38d174307ef27015c6145805b74544a47a04d3.png"
-            }
-        },
-        "published": "2021-02-17T00:00:00Z",
-        "updated": "2021-02-17T00:00:00Z",
-        "sci:doi": "10.24381/a75a8824",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-12-06T04:19:37.500853+00:00"
+            "timestamp": "2026-12-13T10:25:44.727859+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
@@ -1056,9 +1056,89 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:19:43.482809+00:00"
+            "timestamp": "2026-12-13T10:26:04.691861+00:00"
         },
         "cads:fair": 88,
+        "cads:message": null,
+        "cads:update_frequency": null
+    },
+    {
+        "type": "Collection",
+        "id": "cams-solar-radiation-timeseries",
+        "stac_version": "1.1.0",
+        "title": "CAMS solar radiation time-series",
+        "description": "The CAMS solar radiation services provide historical values (2004 to present) of global (GHI), direct (BHI) and diffuse (DHI) solar irradiation, as well as direct normal irradiation (BNI). The aim is to fulfil the needs of European and national policy development and the requirements of both commercial and public downstream services, e.g. for planning, monitoring, efficiency improvements and the integration of solar energy systems into energy supply grids.\nFor clear-sky conditions, an irradiation time series is provided for any location in the world using information on aerosol, ozone and water vapour from the CAMS global forecasting system. Other properties, such as ground albedo and ground elevation, are also taken into account. Similar time series are available for cloudy (or \u201call sky\u201d) conditions but, since the high-resolution cloud information is directly inferred from satellite observations, these are currently only available inside the field-of-view of the Meteosat Second Generation (MSG) and the Himawari satellites, which is roughly Europe, Africa, part of South America, the Atlantic Ocean, the Middle East, part of Asia, and Australia.\nData is offered in both ASCII and netCDF format. Additionally, an ASCII \"expert mode\" format can be selected which contains in addition to the irradiation, all the input data used in their calculation (aerosol optical properties, water vapour concentration, etc). This additional information is only meaningful in the time frame at which the calculation is performed and so is only available at 1-minute time steps in universal time (UT).",
+        "summaries": "{}",
+        "providers": [
+            {
+                "name": "ECMWF"
+            }
+        ],
+        "keywords": [
+            "Temporal coverage: Past",
+            "Spatial coverage: Global",
+            "Parameter family: Radiation",
+            "Spatial coverage: Satellite image area",
+            "Product type: Analysis",
+            "Variable domain: Solar radiation"
+        ],
+        "license": "CC-BY-4.0",
+        "extent": {
+            "spatial": {
+                "bbox": [
+                    [
+                        0,
+                        -89,
+                        360,
+                        89
+                    ]
+                ]
+            },
+            "temporal": {
+                "interval": [
+                    [
+                        "2004-01-01T00:00:00Z",
+                        "2026-12-12T00:00:00Z"
+                    ]
+                ]
+            }
+        },
+        "links": [
+            {
+                "rel": "self",
+                "type": "application/json",
+                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/collections/cams-solar-radiation-timeseries"
+            },
+            {
+                "rel": "parent",
+                "type": "application/json",
+                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
+            },
+            {
+                "rel": "root",
+                "type": "application/json",
+                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
+            }
+        ],
+        "assets": {
+            "thumbnail": {
+                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cams-solar-radiation-timeseries/overview_51b05dc9c04479bfe717483ad887ef69461fc77410257222a19775cf68790cce.png",
+                "type": "image/jpg",
+                "roles": [
+                    "thumbnail"
+                ],
+                "thumborHref": "https://ads.atmosphere.copernicus.eu/thumbnails/fmEhVM3duj-r5aYGrd_mRQto8FU=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cams-solar-radiation-timeseries/overview_51b05dc9c04479bfe717483ad887ef69461fc77410257222a19775cf68790cce.png"
+            }
+        },
+        "published": "2020-02-06T00:00:00Z",
+        "updated": "2020-02-06T00:00:00Z",
+        "sci:doi": "10.24381/5cab0912",
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-12-13T10:26:35.080718+00:00"
+        },
+        "cads:fair": 92,
         "cads:message": null,
         "cads:update_frequency": null
     },
@@ -1137,89 +1217,9 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:19:43.521670+00:00"
+            "timestamp": "2026-12-13T10:25:50.378692+00:00"
         },
         "cads:fair": 88,
-        "cads:message": null,
-        "cads:update_frequency": null
-    },
-    {
-        "type": "Collection",
-        "id": "cams-solar-radiation-timeseries",
-        "stac_version": "1.1.0",
-        "title": "CAMS solar radiation time-series",
-        "description": "The CAMS solar radiation services provide historical values (2004 to present) of global (GHI), direct (BHI) and diffuse (DHI) solar irradiation, as well as direct normal irradiation (BNI). The aim is to fulfil the needs of European and national policy development and the requirements of both commercial and public downstream services, e.g. for planning, monitoring, efficiency improvements and the integration of solar energy systems into energy supply grids.\nFor clear-sky conditions, an irradiation time series is provided for any location in the world using information on aerosol, ozone and water vapour from the CAMS global forecasting system. Other properties, such as ground albedo and ground elevation, are also taken into account. Similar time series are available for cloudy (or \u201call sky\u201d) conditions but, since the high-resolution cloud information is directly inferred from satellite observations, these are currently only available inside the field-of-view of the Meteosat Second Generation (MSG) and the Himawari satellites, which is roughly Europe, Africa, part of South America, the Atlantic Ocean, the Middle East, part of Asia, and Australia.\nData is offered in both ASCII and netCDF format. Additionally, an ASCII \"expert mode\" format can be selected which contains in addition to the irradiation, all the input data used in their calculation (aerosol optical properties, water vapour concentration, etc). This additional information is only meaningful in the time frame at which the calculation is performed and so is only available at 1-minute time steps in universal time (UT).",
-        "summaries": "{}",
-        "providers": [
-            {
-                "name": "ECMWF"
-            }
-        ],
-        "keywords": [
-            "Temporal coverage: Past",
-            "Spatial coverage: Global",
-            "Parameter family: Radiation",
-            "Spatial coverage: Satellite image area",
-            "Product type: Analysis",
-            "Variable domain: Solar radiation"
-        ],
-        "license": "CC-BY-4.0",
-        "extent": {
-            "spatial": {
-                "bbox": [
-                    [
-                        0,
-                        -89,
-                        360,
-                        89
-                    ]
-                ]
-            },
-            "temporal": {
-                "interval": [
-                    [
-                        "2004-01-01T00:00:00Z",
-                        "2026-12-05T00:00:00Z"
-                    ]
-                ]
-            }
-        },
-        "links": [
-            {
-                "rel": "self",
-                "type": "application/json",
-                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/collections/cams-solar-radiation-timeseries"
-            },
-            {
-                "rel": "parent",
-                "type": "application/json",
-                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
-            },
-            {
-                "rel": "root",
-                "type": "application/json",
-                "href": "https://ads.atmosphere.copernicus.eu/api/catalogue/v1/"
-            }
-        ],
-        "assets": {
-            "thumbnail": {
-                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cams-solar-radiation-timeseries/overview_51b05dc9c04479bfe717483ad887ef69461fc77410257222a19775cf68790cce.png",
-                "type": "image/jpg",
-                "roles": [
-                    "thumbnail"
-                ],
-                "thumborHref": "https://ads.atmosphere.copernicus.eu/thumbnails/fmEhVM3duj-r5aYGrd_mRQto8FU=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cams-solar-radiation-timeseries/overview_51b05dc9c04479bfe717483ad887ef69461fc77410257222a19775cf68790cce.png"
-            }
-        },
-        "published": "2020-02-06T00:00:00Z",
-        "updated": "2020-02-06T00:00:00Z",
-        "sci:doi": "10.24381/5cab0912",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-12-06T04:21:43.869839+00:00"
-        },
-        "cads:fair": 92,
         "cads:message": null,
         "cads:update_frequency": null
     },
@@ -1261,8 +1261,8 @@
             "temporal": {
                 "interval": [
                     [
-                        "2023-11-30T00:00:00Z",
-                        "2026-12-06T00:00:00Z"
+                        "2023-12-08T00:00:00Z",
+                        "2026-12-13T00:00:00Z"
                     ]
                 ]
             }
@@ -1300,7 +1300,7 @@
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-06T04:21:02.997768+00:00"
+            "timestamp": "2026-12-13T10:25:43.167645+00:00"
         },
         "cads:fair": 88,
         "cads:message": null,
