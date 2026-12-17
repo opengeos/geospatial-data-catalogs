@@ -14991,8 +14991,7 @@
             "cog"
         ],
         "Explore": [
-            "[STAC V1.0.0 endpoint](https://explorer.digitalearth.africa/products/s3_olci_l2_wfr)",
-            "[Browse Bucket](https://awslabs.github.io/aws-js-s3-explorer/?region=af-south-1&bucket=deafrica-sentinel-3-olci-l2-water&prefix=Sentinel-3/OLCI/OL_2_WFR/)"
+            "[STAC V1.0.0 endpoint](https://explorer.digitalearth.africa/products/s3_olci_l2_wfr)"
         ],
         "RequesterPays": false,
         "ControlledAccess": null,
@@ -15105,8 +15104,7 @@
             "cog"
         ],
         "Explore": [
-            "[STAC V1.0.0 endpoint](https://explorer.digitalearth.africa/stac/collections/s3_slstr_l2_lst)",
-            "[Browse Bucket](https://awslabs.github.io/aws-js-s3-explorer/?region=af-south-1&bucket=deafrica-sentinel-3-slstr-l2-lst&prefix=Sentinel-3/SLSTR/SL_2_LST/)"
+            "[STAC V1.0.0 endpoint](https://explorer.digitalearth.africa/stac/collections/s3_slstr_l2_lst)"
         ],
         "RequesterPays": false,
         "ControlledAccess": null,
@@ -204685,8 +204683,8 @@
     },
     {
         "Name": "NASA tes Project",
-        "Description": "NmIDCS1H v1 - The Nimbus Image Dissector Camera System Visible Imagery L1, HDF5 (NmIDCS1H) data set consists of black-and-white images captured by the Image Dissector Camera Systems (IDCSs) onboard the Nimbus 3 and Nimbus 4 satellites Data are provided as HDF5-formatted files",
-        "ARN": "arn:aws:s3:::nsidc-cumulus-prod-protected/NIMBUS/NmIDCS1H/1",
+        "Description": "SWOT_SIMULATED_NA_CONTINENT_L2_HR_PIXC_V1 v10 - This dataset includes simulated water surface elevations that resemble the Ka-band Interferometer (KaRIn) measurements by the Surface Water and Ocean Topography (SWOT) mission SWOT will provide a global coverage but this simulated subset focuses on the North America continent",
+        "ARN": "arn:aws:s3:::podaac-ops-cumulus-protected/SWOT_SIMULATED_NA_CONTINENT_L2_HR_PIXC_V1",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://nsidc.org/data/aq2_sm/versions/5",
@@ -204715,7 +204713,7 @@
         ],
         "Explore": null,
         "RequesterPays": false,
-        "ControlledAccess": "https://data.nsidc.earthdatacloud.nasa.gov/s3credentials",
+        "ControlledAccess": "https://archive.podaac.earthdata.nasa.gov/s3credentials",
         "AccountRequired": null,
         "Host": null
     },
@@ -204757,8 +204755,8 @@
     },
     {
         "Name": "NASA tes Project",
-        "Description": "SWOT_SIMULATED_NA_CONTINENT_L2_HR_PIXC_V1 v10 - This dataset includes simulated water surface elevations that resemble the Ka-band Interferometer (KaRIn) measurements by the Surface Water and Ocean Topography (SWOT) mission SWOT will provide a global coverage but this simulated subset focuses on the North America continent",
-        "ARN": "arn:aws:s3:::podaac-ops-cumulus-protected/SWOT_SIMULATED_NA_CONTINENT_L2_HR_PIXC_V1",
+        "Description": "NmIDCS1H v1 - The Nimbus Image Dissector Camera System Visible Imagery L1, HDF5 (NmIDCS1H) data set consists of black-and-white images captured by the Image Dissector Camera Systems (IDCSs) onboard the Nimbus 3 and Nimbus 4 satellites Data are provided as HDF5-formatted files",
+        "ARN": "arn:aws:s3:::nsidc-cumulus-prod-protected/NIMBUS/NmIDCS1H/1",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://nsidc.org/data/aq2_sm/versions/5",
@@ -204787,7 +204785,7 @@
         ],
         "Explore": null,
         "RequesterPays": false,
-        "ControlledAccess": "https://archive.podaac.earthdata.nasa.gov/s3credentials",
+        "ControlledAccess": "https://data.nsidc.earthdatacloud.nasa.gov/s3credentials",
         "AccountRequired": null,
         "Host": null
     },
@@ -214401,6 +214399,31 @@
     },
     {
         "Name": "NREL Wind Integration National Dataset",
+        "Description": "Bias Corrected NOAA HRRR Wind Resource Data for Grid Integration Applications",
+        "ARN": "arn:aws:s3:::nrel-pds-wtk/bchrrr/",
+        "Region": "us-west-2",
+        "Type": "S3 Bucket",
+        "Documentation": "https://www.nrel.gov/grid/wind-toolkit.html",
+        "Contact": "wind-toolkit@nrel.gov",
+        "ManagedBy": "[National Laboratory of the Rockies](https://www.nrel.gov/)",
+        "UpdateFrequency": "As Needed",
+        "License": "Creative Commons Attribution 3.0 United States License",
+        "Tags": [
+            "aws-pds",
+            "environmental",
+            "geospatial",
+            "meteorological"
+        ],
+        "Explore": [
+            "[Browse Dataset](https://data.openei.org/s3_viewer?bucket=nrel-pds-wtk&prefix=bchrrr%2F)"
+        ],
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "NREL Wind Integration National Dataset",
         "Description": "Bias corrected Indonesia wind resource",
         "ARN": "arn:aws:s3:::nrel-pds-wtk/indonesia/",
         "Region": "us-west-2",
@@ -214425,25 +214448,31 @@
         "Host": null
     },
     {
-        "Name": "NREL Wind Integration National Dataset",
-        "Description": "Bias Corrected NOAA HRRR Wind Resource Data for Grid Integration Applications",
-        "ARN": "arn:aws:s3:::nrel-pds-wtk/bchrrr/",
+        "Name": "NSF NCAR Curated ECMWF Reanalysis 5 (ERA5)",
+        "Description": "Notifications for the NSF NCAR ERA5 bucket",
+        "ARN": "arn:aws:sns:us-west-2:891377163634:nsf-ncar-era5-object_created",
         "Region": "us-west-2",
-        "Type": "S3 Bucket",
-        "Documentation": "https://www.nrel.gov/grid/wind-toolkit.html",
-        "Contact": "wind-toolkit@nrel.gov",
-        "ManagedBy": "[National Laboratory of the Rockies](https://www.nrel.gov/)",
-        "UpdateFrequency": "As Needed",
-        "License": "Creative Commons Attribution 3.0 United States License",
+        "Type": "SNS Topic",
+        "Documentation": "https://doi.org/10.5065/BH6N-5N20",
+        "Contact": "rdahelp@ucar.edu",
+        "ManagedBy": "[NSF National Center for Atmospheric Research](https://ncar.ucar.edu/)",
+        "UpdateFrequency": "Monthly, with a 3-4 month lag from realtime",
+        "License": "https://www.ucar.edu/terms-of-use/data",
         "Tags": [
-            "aws-pds",
-            "environmental",
+            "climate",
+            "model",
+            "atmosphere",
+            "land",
+            "data assimilation",
+            "forecast",
+            "meteorological",
+            "weather",
+            "geoscience",
             "geospatial",
-            "meteorological"
+            "aws-pds",
+            "netcdf"
         ],
-        "Explore": [
-            "[Browse Dataset](https://data.openei.org/s3_viewer?bucket=nrel-pds-wtk&prefix=bchrrr%2F)"
-        ],
+        "Explore": null,
         "RequesterPays": null,
         "ControlledAccess": null,
         "AccountRequired": null,
@@ -214483,42 +214512,11 @@
         "Host": null
     },
     {
-        "Name": "NSF NCAR Curated ECMWF Reanalysis 5 (ERA5)",
-        "Description": "Notifications for the NSF NCAR ERA5 bucket",
-        "ARN": "arn:aws:sns:us-west-2:891377163634:nsf-ncar-era5-object_created",
-        "Region": "us-west-2",
-        "Type": "SNS Topic",
-        "Documentation": "https://doi.org/10.5065/BH6N-5N20",
-        "Contact": "rdahelp@ucar.edu",
-        "ManagedBy": "[NSF National Center for Atmospheric Research](https://ncar.ucar.edu/)",
-        "UpdateFrequency": "Monthly, with a 3-4 month lag from realtime",
-        "License": "https://www.ucar.edu/terms-of-use/data",
-        "Tags": [
-            "climate",
-            "model",
-            "atmosphere",
-            "land",
-            "data assimilation",
-            "forecast",
-            "meteorological",
-            "weather",
-            "geoscience",
-            "geospatial",
-            "aws-pds",
-            "netcdf"
-        ],
-        "Explore": null,
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
         "Name": "NUVIEW - Multi-State Geospatial Data",
-        "Description": "New data notifications",
-        "ARN": "arn:aws:sns:us-west-2:830737158982:nuview-state-opendata-object_created",
+        "Description": "Imagery",
+        "ARN": "arn:aws:s3:::nuview-state-opendata",
         "Region": "us-west-2",
-        "Type": "SNS Topic",
+        "Type": "S3 Bucket",
         "Documentation": "Documentation is available for this data at the [s22s/nuview-state-opendata GitHub repository](https://github.com/s22s/nuview-state-opendata) maintained by NUVIEW.",
         "Contact": "support@nuview.space",
         "ManagedBy": "[NUVIEW](https://nuview.space/)",
@@ -214542,10 +214540,10 @@
     },
     {
         "Name": "NUVIEW - Multi-State Geospatial Data",
-        "Description": "Imagery",
-        "ARN": "arn:aws:s3:::nuview-state-opendata",
+        "Description": "New data notifications",
+        "ARN": "arn:aws:sns:us-west-2:830737158982:nuview-state-opendata-object_created",
         "Region": "us-west-2",
-        "Type": "S3 Bucket",
+        "Type": "SNS Topic",
         "Documentation": "Documentation is available for this data at the [s22s/nuview-state-opendata GitHub repository](https://github.com/s22s/nuview-state-opendata) maintained by NUVIEW.",
         "Contact": "support@nuview.space",
         "ManagedBy": "[NUVIEW](https://nuview.space/)",
@@ -214847,8 +214845,8 @@
     },
     {
         "Name": "National Climate Database (NCDB)",
-        "Description": "National Climate Database (NCDB)",
-        "ARN": "arn:aws:s3:::nrel-pds-ncdb/",
+        "Description": "HSDS NCDB Domains",
+        "ARN": "arn:aws:s3:::nrel-pds-hsds/nrel/ncdb/",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://nsrdb.nrel.gov/",
@@ -214868,7 +214866,7 @@
             "CMIP6"
         ],
         "Explore": [
-            "[Browse Dataset](https://data.openei.org/s3_viewer?bucket=nrel-pds-ncdb)"
+            "[Browse Dataset](https://data.openei.org/s3_viewer?bucket=nrel-pds-hsds&prefix=nrel%2Fncdb%2F)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -214907,8 +214905,8 @@
     },
     {
         "Name": "National Climate Database (NCDB)",
-        "Description": "HSDS NCDB Domains",
-        "ARN": "arn:aws:s3:::nrel-pds-hsds/nrel/ncdb/",
+        "Description": "National Climate Database (NCDB)",
+        "ARN": "arn:aws:s3:::nrel-pds-ncdb/",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://nsrdb.nrel.gov/",
@@ -214928,7 +214926,7 @@
             "CMIP6"
         ],
         "Explore": [
-            "[Browse Dataset](https://data.openei.org/s3_viewer?bucket=nrel-pds-hsds&prefix=nrel%2Fncdb%2F)"
+            "[Browse Dataset](https://data.openei.org/s3_viewer?bucket=nrel-pds-ncdb)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -215514,6 +215512,56 @@
     },
     {
         "Name": "ONS Open Data Portal",
+        "Description": "Daily affluent natural energy per equivalent energy reservoir (PT-BR Energia Natural Afluente (ENA) di\u00e1rio por REE - reservatorio equivalente de energia)",
+        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
+        "Region": "sa-east-1",
+        "Type": "S3 Bucket",
+        "Documentation": "https://dados.ons.org.br/dataset/",
+        "Contact": "dadosabertos@ons.org.br",
+        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
+        "UpdateFrequency": "diary",
+        "License": "CC-BY 4.0",
+        "Tags": [
+            "aws-pds",
+            "electricity",
+            "hydrography",
+            "energy"
+        ],
+        "Explore": [
+            "[Browse Dataset](https://dados.ons.org.br/dataset/ena-diario-por-ree-reservatorio-equivalente-de-energia)"
+        ],
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "ONS Open Data Portal",
+        "Description": "Daily affluent natural energy per basin (PT-BR Energia Natural Afluente (ENA) di\u00e1rio por bacia)",
+        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
+        "Region": "sa-east-1",
+        "Type": "S3 Bucket",
+        "Documentation": "https://dados.ons.org.br/dataset/",
+        "Contact": "dadosabertos@ons.org.br",
+        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
+        "UpdateFrequency": "diary",
+        "License": "CC-BY 4.0",
+        "Tags": [
+            "aws-pds",
+            "electricity",
+            "hydrography",
+            "energy"
+        ],
+        "Explore": [
+            "[Browse Dataset](https://dados.ons.org.br/dataset/ena-diario-por-bacia)"
+        ],
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "ONS Open Data Portal",
         "Description": "Daily stored energy per subsystem (PT-BR Energia Armazenada (EAR) di\u00e1rio por subsistema)",
         "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
         "Region": "sa-east-1",
@@ -215531,6 +215579,31 @@
         ],
         "Explore": [
             "[Browse Dataset](https://dados.ons.org.br/dataset/ear-diario-por-subsistema)"
+        ],
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "ONS Open Data Portal",
+        "Description": "Daily affluent natural energy per subsystem (PT-BR Energia Natural Afluente (ENA) di\u00e1rio por subsistema)",
+        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
+        "Region": "sa-east-1",
+        "Type": "S3 Bucket",
+        "Documentation": "https://dados.ons.org.br/dataset/",
+        "Contact": "dadosabertos@ons.org.br",
+        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
+        "UpdateFrequency": "diary",
+        "License": "CC-BY 4.0",
+        "Tags": [
+            "aws-pds",
+            "electricity",
+            "hydrography",
+            "energy"
+        ],
+        "Explore": [
+            "[Browse Dataset](https://dados.ons.org.br/dataset/ena-diario-por-subsistema)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -215564,7 +215637,7 @@
     },
     {
         "Name": "ONS Open Data Portal",
-        "Description": "Daily affluent natural energy per equivalent energy reservoir (PT-BR Energia Natural Afluente (ENA) di\u00e1rio por REE - reservatorio equivalente de energia)",
+        "Description": "Daily stored energy per reservoir (PT-BR Energia Armazenada (EAR) di\u00e1rio por reservat\u00f3rio)",
         "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
         "Region": "sa-east-1",
         "Type": "S3 Bucket",
@@ -215580,57 +215653,7 @@
             "energy"
         ],
         "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/ena-diario-por-ree-reservatorio-equivalente-de-energia)"
-        ],
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "ONS Open Data Portal",
-        "Description": "Daily affluent natural energy per reservoir (PT-BR Energia Natural Afluente (ENA) di\u00e1rio por reservat\u00f3rio)",
-        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
-        "Region": "sa-east-1",
-        "Type": "S3 Bucket",
-        "Documentation": "https://dados.ons.org.br/dataset/",
-        "Contact": "dadosabertos@ons.org.br",
-        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
-        "UpdateFrequency": "diary",
-        "License": "CC-BY 4.0",
-        "Tags": [
-            "aws-pds",
-            "electricity",
-            "hydrography",
-            "energy"
-        ],
-        "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/ena-diario-por-reservatorio)"
-        ],
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "ONS Open Data Portal",
-        "Description": "Daily affluent natural energy per subsystem (PT-BR Energia Natural Afluente (ENA) di\u00e1rio por subsistema)",
-        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
-        "Region": "sa-east-1",
-        "Type": "S3 Bucket",
-        "Documentation": "https://dados.ons.org.br/dataset/",
-        "Contact": "dadosabertos@ons.org.br",
-        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
-        "UpdateFrequency": "diary",
-        "License": "CC-BY 4.0",
-        "Tags": [
-            "aws-pds",
-            "electricity",
-            "hydrography",
-            "energy"
-        ],
-        "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/ena-diario-por-subsistema)"
+            "[Browse Dataset](https://dados.ons.org.br/dataset/ear-diario-por-reservatorio)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -215689,6 +215712,31 @@
     },
     {
         "Name": "ONS Open Data Portal",
+        "Description": "Commercial generation for international export (PT-BR Gera\u00e7\u00e3o Comercial Para Exporta\u00e7\u00e3o Internacional)",
+        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
+        "Region": "sa-east-1",
+        "Type": "S3 Bucket",
+        "Documentation": "https://dados.ons.org.br/dataset/",
+        "Contact": "dadosabertos@ons.org.br",
+        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
+        "UpdateFrequency": "diary",
+        "License": "CC-BY 4.0",
+        "Tags": [
+            "aws-pds",
+            "electricity",
+            "hydrography",
+            "energy"
+        ],
+        "Explore": [
+            "[Browse Dataset](https://dados.ons.org.br/dataset/geracao-exportacao-internacional)"
+        ],
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "ONS Open Data Portal",
         "Description": "Thermal generation due to dispatch (PT-BR Gera\u00e7\u00e3o t\u00e9rmica por motivo de despacho)",
         "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
         "Region": "sa-east-1",
@@ -215714,7 +215762,7 @@
     },
     {
         "Name": "ONS Open Data Portal",
-        "Description": "Generation per power plant on an hourly basis (PT-BR Gera\u00e7\u00e3o por usina em base hor\u00e1ria)",
+        "Description": "Daily affluent natural energy per reservoir (PT-BR Energia Natural Afluente (ENA) di\u00e1rio por reservat\u00f3rio)",
         "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
         "Region": "sa-east-1",
         "Type": "S3 Bucket",
@@ -215730,7 +215778,7 @@
             "energy"
         ],
         "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/geracao-usina-2)"
+            "[Browse Dataset](https://dados.ons.org.br/dataset/ena-diario-por-reservatorio)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -215739,7 +215787,7 @@
     },
     {
         "Name": "ONS Open Data Portal",
-        "Description": "Daily affluent natural energy per basin (PT-BR Energia Natural Afluente (ENA) di\u00e1rio por bacia)",
+        "Description": "Daily stored energy per equivalent energy reservoir (PT-BR Energia Armazenada (EAR) di\u00e1rio por REE - reservat\u00f3rio equivalente de energia)",
         "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
         "Region": "sa-east-1",
         "Type": "S3 Bucket",
@@ -215755,7 +215803,7 @@
             "energy"
         ],
         "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/ena-diario-por-bacia)"
+            "[Browse Dataset](https://dados.ons.org.br/dataset/ear-diario-por-ree-reservatorio-equivalente-de-energia)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -215764,7 +215812,7 @@
     },
     {
         "Name": "ONS Open Data Portal",
-        "Description": "Daily stored energy per reservoir (PT-BR Energia Armazenada (EAR) di\u00e1rio por reservat\u00f3rio)",
+        "Description": "Semi-hourly marginal cost of operation (PT-BR Custo Marginal de Opera\u00e7\u00e3o (CMO) Semi-Hor\u00e1rio)",
         "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
         "Region": "sa-east-1",
         "Type": "S3 Bucket",
@@ -215780,32 +215828,7 @@
             "energy"
         ],
         "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/ear-diario-por-reservatorio)"
-        ],
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "ONS Open Data Portal",
-        "Description": "Reservoir hydrological data - Daily Basis (PT-BR Dados hidrol\u00f3gicos de reservat\u00f3rio - Base Di\u00e1ria)",
-        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
-        "Region": "sa-east-1",
-        "Type": "S3 Bucket",
-        "Documentation": "https://dados.ons.org.br/dataset/",
-        "Contact": "dadosabertos@ons.org.br",
-        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
-        "UpdateFrequency": "diary",
-        "License": "CC-BY 4.0",
-        "Tags": [
-            "aws-pds",
-            "electricity",
-            "hydrography",
-            "energy"
-        ],
-        "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/dados-hidrologicos-res)"
+            "[Browse Dataset](https://dados.ons.org.br/dataset/cmo-semi-horario)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -216064,7 +216087,7 @@
     },
     {
         "Name": "ONS Open Data Portal",
-        "Description": "Fluviometric data (PT-BR Grandezas fluviom\u00e9tricas)",
+        "Description": "Contour of watersheds (PT-BR Contorno das Bacias Hidrogr\u00e1ficas)",
         "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
         "Region": "sa-east-1",
         "Type": "S3 Bucket",
@@ -216080,32 +216103,7 @@
             "energy"
         ],
         "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/grandezas_fluviometricas)"
-        ],
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "ONS Open Data Portal",
-        "Description": "Hourly charge curve (PT-BR Curva de carga hor\u00e1ria)",
-        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
-        "Region": "sa-east-1",
-        "Type": "S3 Bucket",
-        "Documentation": "https://dados.ons.org.br/dataset/",
-        "Contact": "dadosabertos@ons.org.br",
-        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
-        "UpdateFrequency": "diary",
-        "License": "CC-BY 4.0",
-        "Tags": [
-            "aws-pds",
-            "electricity",
-            "hydrography",
-            "energy"
-        ],
-        "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/curva-carga)"
+            "[Browse Dataset](https://dados.ons.org.br/dataset/bacia_contorno)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -216131,6 +216129,31 @@
         ],
         "Explore": [
             "[Browse Dataset](https://dados.ons.org.br/dataset/cvu-usitermica)"
+        ],
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "ONS Open Data Portal",
+        "Description": "Reservoir hydrological data - Daily Basis (PT-BR Dados hidrol\u00f3gicos de reservat\u00f3rio - Base Di\u00e1ria)",
+        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
+        "Region": "sa-east-1",
+        "Type": "S3 Bucket",
+        "Documentation": "https://dados.ons.org.br/dataset/",
+        "Contact": "dadosabertos@ons.org.br",
+        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
+        "UpdateFrequency": "diary",
+        "License": "CC-BY 4.0",
+        "Tags": [
+            "aws-pds",
+            "electricity",
+            "hydrography",
+            "energy"
+        ],
+        "Explore": [
+            "[Browse Dataset](https://dados.ons.org.br/dataset/dados-hidrologicos-res)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -216289,7 +216312,7 @@
     },
     {
         "Name": "ONS Open Data Portal",
-        "Description": "Contour of watersheds (PT-BR Contorno das Bacias Hidrogr\u00e1ficas)",
+        "Description": "Hourly charge curve (PT-BR Curva de carga hor\u00e1ria)",
         "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
         "Region": "sa-east-1",
         "Type": "S3 Bucket",
@@ -216305,7 +216328,7 @@
             "energy"
         ],
         "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/bacia_contorno)"
+            "[Browse Dataset](https://dados.ons.org.br/dataset/curva-carga)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -216314,7 +216337,7 @@
     },
     {
         "Name": "ONS Open Data Portal",
-        "Description": "Semi-hourly marginal cost of operation (PT-BR Custo Marginal de Opera\u00e7\u00e3o (CMO) Semi-Hor\u00e1rio)",
+        "Description": "Generation per power plant on an hourly basis (PT-BR Gera\u00e7\u00e3o por usina em base hor\u00e1ria)",
         "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
         "Region": "sa-east-1",
         "Type": "S3 Bucket",
@@ -216330,7 +216353,7 @@
             "energy"
         ],
         "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/cmo-semi-horario)"
+            "[Browse Dataset](https://dados.ons.org.br/dataset/geracao-usina-2)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -216339,7 +216362,7 @@
     },
     {
         "Name": "ONS Open Data Portal",
-        "Description": "Daily stored energy per equivalent energy reservoir (PT-BR Energia Armazenada (EAR) di\u00e1rio por REE - reservat\u00f3rio equivalente de energia)",
+        "Description": "Basic Network Reliability indicator - DREQ, FREQ (PT-BR Indicador de Confiabilidade da Rede B\u00e1sica: DREQ, FREQ)",
         "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
         "Region": "sa-east-1",
         "Type": "S3 Bucket",
@@ -216355,32 +216378,7 @@
             "energy"
         ],
         "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/ear-diario-por-ree-reservatorio-equivalente-de-energia)"
-        ],
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "ONS Open Data Portal",
-        "Description": "Basic Network Reliability indicator - Electric charge interrupted by disturbances (PT-BR Indicador de Confiabilidade da Rede B\u00e1sica: CIPER - Carga Interrompida por Perturba\u00e7\u00f5es)",
-        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
-        "Region": "sa-east-1",
-        "Type": "S3 Bucket",
-        "Documentation": "https://dados.ons.org.br/dataset/",
-        "Contact": "dadosabertos@ons.org.br",
-        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
-        "UpdateFrequency": "diary",
-        "License": "CC-BY 4.0",
-        "Tags": [
-            "aws-pds",
-            "electricity",
-            "hydrography",
-            "energy"
-        ],
-        "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/ind_confiarb_ciper)"
+            "[Browse Dataset](https://dados.ons.org.br/dataset/ind_confiarb_dreq_freq)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -216439,6 +216437,31 @@
     },
     {
         "Name": "ONS Open Data Portal",
+        "Description": "Fluviometric data (PT-BR Grandezas fluviom\u00e9tricas)",
+        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
+        "Region": "sa-east-1",
+        "Type": "S3 Bucket",
+        "Documentation": "https://dados.ons.org.br/dataset/",
+        "Contact": "dadosabertos@ons.org.br",
+        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
+        "UpdateFrequency": "diary",
+        "License": "CC-BY 4.0",
+        "Tags": [
+            "aws-pds",
+            "electricity",
+            "hydrography",
+            "energy"
+        ],
+        "Explore": [
+            "[Browse Dataset](https://dados.ons.org.br/dataset/grandezas_fluviometricas)"
+        ],
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "ONS Open Data Portal",
         "Description": "Reservoirs (PT-BR Reservat\u00f3rios)",
         "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
         "Region": "sa-east-1",
@@ -216481,31 +216504,6 @@
         ],
         "Explore": [
             "[Browse Dataset](https://dados.ons.org.br/dataset/ofertapreco-importacao)"
-        ],
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "ONS Open Data Portal",
-        "Description": "Power Plant Mode of Operation (PT-BR Modalidade de Opera\u00e7\u00e3o da Usina)",
-        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
-        "Region": "sa-east-1",
-        "Type": "S3 Bucket",
-        "Documentation": "https://dados.ons.org.br/dataset/",
-        "Contact": "dadosabertos@ons.org.br",
-        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
-        "UpdateFrequency": "diary",
-        "License": "CC-BY 4.0",
-        "Tags": [
-            "aws-pds",
-            "electricity",
-            "hydrography",
-            "energy"
-        ],
-        "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/modalidade-usina)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -216664,7 +216662,7 @@
     },
     {
         "Name": "ONS Open Data Portal",
-        "Description": "Commercial generation for international export (PT-BR Gera\u00e7\u00e3o Comercial Para Exporta\u00e7\u00e3o Internacional)",
+        "Description": "Power Plant Mode of Operation (PT-BR Modalidade de Opera\u00e7\u00e3o da Usina)",
         "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
         "Region": "sa-east-1",
         "Type": "S3 Bucket",
@@ -216680,7 +216678,7 @@
             "energy"
         ],
         "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/geracao-exportacao-internacional)"
+            "[Browse Dataset](https://dados.ons.org.br/dataset/modalidade-usina)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -216789,6 +216787,31 @@
     },
     {
         "Name": "ONS Open Data Portal",
+        "Description": "Basic Network Reliability indicator - Electric charge interrupted by disturbances (PT-BR Indicador de Confiabilidade da Rede B\u00e1sica: CIPER - Carga Interrompida por Perturba\u00e7\u00f5es)",
+        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
+        "Region": "sa-east-1",
+        "Type": "S3 Bucket",
+        "Documentation": "https://dados.ons.org.br/dataset/",
+        "Contact": "dadosabertos@ons.org.br",
+        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
+        "UpdateFrequency": "diary",
+        "License": "CC-BY 4.0",
+        "Tags": [
+            "aws-pds",
+            "electricity",
+            "hydrography",
+            "energy"
+        ],
+        "Explore": [
+            "[Browse Dataset](https://dados.ons.org.br/dataset/ind_confiarb_ciper)"
+        ],
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "ONS Open Data Portal",
         "Description": "Transmission function availability indicator - transmission lines and transformers (PT-BR Indicador de disponibilidade de fun\u00e7\u00e3o transmiss\u00e3o - linhas de transmiss\u00e3o e transformadores)",
         "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
         "Region": "sa-east-1",
@@ -216807,58 +216830,6 @@
         "Explore": [
             "[Browse Dataset](https://dados.ons.org.br/dataset/ind_disponibilidade_ft_trlt)"
         ],
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "ONS Open Data Portal",
-        "Description": "Basic Network Reliability indicator - DREQ, FREQ (PT-BR Indicador de Confiabilidade da Rede B\u00e1sica: DREQ, FREQ)",
-        "ARN": "arn:aws:s3:::ons-aws-prod-opendata",
-        "Region": "sa-east-1",
-        "Type": "S3 Bucket",
-        "Documentation": "https://dados.ons.org.br/dataset/",
-        "Contact": "dadosabertos@ons.org.br",
-        "ManagedBy": "[ONS - National Electric System Operator](https://www.ons.org.br/)",
-        "UpdateFrequency": "diary",
-        "License": "CC-BY 4.0",
-        "Tags": [
-            "aws-pds",
-            "electricity",
-            "hydrography",
-            "energy"
-        ],
-        "Explore": [
-            "[Browse Dataset](https://dados.ons.org.br/dataset/ind_confiarb_dreq_freq)"
-        ],
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "ONT Methylation Benchmarking Datasets",
-        "Description": "Notifications for object created",
-        "ARN": "arn:aws:sns:ap-south-1:767415906609:ont-basemod-benchmark-data-object_created",
-        "Region": "ap-south-1",
-        "Type": "SNS Topic",
-        "Documentation": "https://github.com/SowpatiLab/ont-basemod-benchmark-data/blob/main/documentation.md",
-        "Contact": "onkar.ccmb@csir.res.in; tej.ccmb@csir.res.in",
-        "ManagedBy": "[CSIR-Centre for Cellular and Molecular Biology](https://www.ccmb.res.in/)",
-        "UpdateFrequency": "Datasets will be updated periodically as additional data is generated.",
-        "License": "[MIT License](https://opensource.org/license/mit)",
-        "Tags": [
-            "aws-pds",
-            "life sciences",
-            "genomic",
-            "long read sequencing",
-            "bioinformatics",
-            "epigenomics",
-            "benchmark",
-            "bam"
-        ],
-        "Explore": null,
         "RequesterPays": null,
         "ControlledAccess": null,
         "AccountRequired": null,
@@ -216888,6 +216859,33 @@
         "Explore": [
             "[Browse Bucket](https://ont-basemod-benchmark-data.s3.amazonaws.com/index.html)"
         ],
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "ONT Methylation Benchmarking Datasets",
+        "Description": "Notifications for object created",
+        "ARN": "arn:aws:sns:ap-south-1:767415906609:ont-basemod-benchmark-data-object_created",
+        "Region": "ap-south-1",
+        "Type": "SNS Topic",
+        "Documentation": "https://github.com/SowpatiLab/ont-basemod-benchmark-data/blob/main/documentation.md",
+        "Contact": "onkar.ccmb@csir.res.in; tej.ccmb@csir.res.in",
+        "ManagedBy": "[CSIR-Centre for Cellular and Molecular Biology](https://www.ccmb.res.in/)",
+        "UpdateFrequency": "Datasets will be updated periodically as additional data is generated.",
+        "License": "[MIT License](https://opensource.org/license/mit)",
+        "Tags": [
+            "aws-pds",
+            "life sciences",
+            "genomic",
+            "long read sequencing",
+            "bioinformatics",
+            "epigenomics",
+            "benchmark",
+            "bam"
+        ],
+        "Explore": null,
         "RequesterPays": null,
         "ControlledAccess": null,
         "AccountRequired": null,
@@ -217332,36 +217330,6 @@
     },
     {
         "Name": "Ocean Biodiversity Information System (OBIS) species distribution models",
-        "Description": "Notifications for new Marine species distribution models, with predictions for the current and future period (2050 and 2100) across five Shared Socioeconomic Pathways Scenarios (SSP) stored as cloud-optimized GeoTIFFs (COG) data",
-        "ARN": "arn:aws:sns:us-east-1:686255951379:map_created",
-        "Region": "us-east-1",
-        "Type": "SNS Topic",
-        "Documentation": "Documentation for this dataset is available at https://github.com/iobis/mpaeu_sdm and https://iobis.github.io/mpaeu_docs. An application to explore the species distribution models is available at https://shiny.obis.org/distmaps/. SDMs have uncertainties and limitations, and users are advised to review the documentation before using the data.",
-        "Contact": "helpdesk@obis.org",
-        "ManagedBy": "The Ocean Biodiversity Information System (OBIS)",
-        "UpdateFrequency": "Annually",
-        "License": "https://creativecommons.org/licenses/by-nc/4.0/",
-        "Tags": [
-            "aws-pds",
-            "biodiversity",
-            "coastal",
-            "oceans",
-            "conservation",
-            "ecosystems",
-            "environmental",
-            "geospatial",
-            "water",
-            "life sciences",
-            "climate"
-        ],
-        "Explore": null,
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "Ocean Biodiversity Information System (OBIS) species distribution models",
         "Description": "Marine species distribution models, with predictions for the current and future period (2050 and 2100) across five Shared Socioeconomic Pathways Scenarios (SSP) stored as cloud-optimized GeoTIFFs (COG)",
         "ARN": "arn:aws:s3:::obis-maps",
         "Region": "us-east-1",
@@ -217387,6 +217355,36 @@
         "Explore": [
             "[Browse bucket](https://obis-maps.s3.amazonaws.com/index.html)"
         ],
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "Ocean Biodiversity Information System (OBIS) species distribution models",
+        "Description": "Notifications for new Marine species distribution models, with predictions for the current and future period (2050 and 2100) across five Shared Socioeconomic Pathways Scenarios (SSP) stored as cloud-optimized GeoTIFFs (COG) data",
+        "ARN": "arn:aws:sns:us-east-1:686255951379:map_created",
+        "Region": "us-east-1",
+        "Type": "SNS Topic",
+        "Documentation": "Documentation for this dataset is available at https://github.com/iobis/mpaeu_sdm and https://iobis.github.io/mpaeu_docs. An application to explore the species distribution models is available at https://shiny.obis.org/distmaps/. SDMs have uncertainties and limitations, and users are advised to review the documentation before using the data.",
+        "Contact": "helpdesk@obis.org",
+        "ManagedBy": "The Ocean Biodiversity Information System (OBIS)",
+        "UpdateFrequency": "Annually",
+        "License": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "Tags": [
+            "aws-pds",
+            "biodiversity",
+            "coastal",
+            "oceans",
+            "conservation",
+            "ecosystems",
+            "environmental",
+            "geospatial",
+            "water",
+            "life sciences",
+            "climate"
+        ],
+        "Explore": null,
         "RequesterPays": null,
         "ControlledAccess": null,
         "AccountRequired": null,
@@ -217893,6 +217891,34 @@
         "Host": null
     },
     {
+        "Name": "OncoGenerator-Endo",
+        "Description": "OncoGenerator-Endo v110 synthetic cohorts, ground truth files, manifest and data dictionary",
+        "ARN": "arn:aws:s3:::oncogenerator-endo",
+        "Region": "us-west-2",
+        "Type": "S3 Bucket",
+        "Documentation": "https://github.com/NehaAr/OncoGenerator",
+        "Contact": "neha10@uon.edu.au",
+        "ManagedBy": "[Neha Arora](https://github.com/NehaAr)",
+        "UpdateFrequency": "Updated with new versions of the generator, as needed.",
+        "License": "Data are released under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Code is released under the MIT licence.",
+        "Tags": [
+            "cancer",
+            "life sciences",
+            "bioinformatics",
+            "machine learning",
+            "protein",
+            "synthetic data",
+            "aws-pds"
+        ],
+        "Explore": [
+            "[Browse the bucket](https://oncogenerator-endo.s3.us-west-2.amazonaws.com/index.html)"
+        ],
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
         "Name": "Open Access Dataset and Toolbox of High-Density Surface Electromyogram Recordings",
         "Description": "https://doiorg/1013026/hxan-pe94",
         "ARN": "arn:aws:s3:::physionet-open/hd-semg/",
@@ -218016,10 +218042,10 @@
     },
     {
         "Name": "Open Human Genome Library",
-        "Description": "Notifications for OpenHGL updates",
-        "ARN": "arn:aws:sns:us-east-1:104240442756:openhgl-object_created",
+        "Description": "This bucket contains genomic sequences in the AGC format and the corresponding FM-index in the ropebwt3 format",
+        "ARN": "arn:aws:s3:::openhgl",
         "Region": "us-east-1",
-        "Type": "SNS Topic",
+        "Type": "S3 Bucket",
         "Documentation": "https://lh3.github.io/OpenHGL/",
         "Contact": "https://github.com/lh3/OpenHGL/issues",
         "ManagedBy": "Heng Li lab at Dana-Farber Cancer Institute and Harvard Medical School",
@@ -218040,10 +218066,10 @@
     },
     {
         "Name": "Open Human Genome Library",
-        "Description": "This bucket contains genomic sequences in the AGC format and the corresponding FM-index in the ropebwt3 format",
-        "ARN": "arn:aws:s3:::openhgl",
+        "Description": "Notifications for OpenHGL updates",
+        "ARN": "arn:aws:sns:us-east-1:104240442756:openhgl-object_created",
         "Region": "us-east-1",
-        "Type": "S3 Bucket",
+        "Type": "SNS Topic",
         "Documentation": "https://lh3.github.io/OpenHGL/",
         "Contact": "https://github.com/lh3/OpenHGL/issues",
         "ManagedBy": "Heng Li lab at Dana-Farber Cancer Institute and Harvard Medical School",
@@ -218093,9 +218119,9 @@
     },
     {
         "Name": "Open Observatory of Network Interference (OONI)",
-        "Description": "Old S3 bucket with cans for older measurements",
-        "ARN": "arn:aws:s3:::ooni-data",
-        "Region": "us-east-1",
+        "Description": "New S3 bucket with JSONL files",
+        "ARN": "arn:aws:s3:::ooni-data-eu-fra",
+        "Region": "eu-central-1",
         "Type": "S3 Bucket",
         "Documentation": "https://ooni.org/data/",
         "Contact": "https://ooni.org/get-involved/",
@@ -218114,9 +218140,9 @@
     },
     {
         "Name": "Open Observatory of Network Interference (OONI)",
-        "Description": "New S3 bucket with JSONL files",
-        "ARN": "arn:aws:s3:::ooni-data-eu-fra",
-        "Region": "eu-central-1",
+        "Description": "Old S3 bucket with cans for older measurements",
+        "ARN": "arn:aws:s3:::ooni-data",
+        "Region": "us-east-1",
         "Type": "S3 Bucket",
         "Documentation": "https://ooni.org/data/",
         "Contact": "https://ooni.org/get-involved/",
@@ -218606,10 +218632,34 @@
     },
     {
         "Name": "OpenStreetMap on AWS",
-        "Description": "SNS topic for OSMF-managed S3 event notifications (us-west-2 bucket)",
-        "ARN": "arn:aws:sns:us-west-2:630658470130:osm-planet-us-west-2-notifications",
-        "Region": "us-west-2",
+        "Description": "SNS topic for cloud-native data notifications",
+        "ARN": "arn:aws:sns:us-east-1:800218804198:New_File",
+        "Region": "us-east-1",
         "Type": "SNS Topic",
+        "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/osm-pds",
+        "Contact": "https://planet.osm.org (OSMF-managed data), https://github.com/mojodna/osm-pds-pipelines/issues (cloud-native versions)",
+        "ManagedBy": "OpenStreetMap Foundation (OSMF) and Pacific Atlas",
+        "UpdateFrequency": "Data is updated minutely/hourly/daily (changes) and weekly (snapshots)",
+        "License": "https://www.openstreetmap.org/copyright",
+        "Tags": [
+            "aws-pds",
+            "geospatial",
+            "mapping",
+            "osm",
+            "disaster response"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "OpenStreetMap on AWS",
+        "Description": "OSMF-managed planet and history PBFs, changeset and discussion XML, and OsmChange (XML) replication files (primary)",
+        "ARN": "arn:aws:s3:::osm-planet-eu-central-1",
+        "Region": "eu-central-1",
+        "Type": "S3 Bucket",
         "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/osm-pds",
         "Contact": "https://planet.osm.org (OSMF-managed data), https://github.com/mojodna/osm-pds-pipelines/issues (cloud-native versions)",
         "ManagedBy": "OpenStreetMap Foundation (OSMF) and Pacific Atlas",
@@ -218634,6 +218684,30 @@
         "ARN": "arn:aws:s3:::osm-pds",
         "Region": "us-east-1",
         "Type": "S3 Bucket",
+        "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/osm-pds",
+        "Contact": "https://planet.osm.org (OSMF-managed data), https://github.com/mojodna/osm-pds-pipelines/issues (cloud-native versions)",
+        "ManagedBy": "OpenStreetMap Foundation (OSMF) and Pacific Atlas",
+        "UpdateFrequency": "Data is updated minutely/hourly/daily (changes) and weekly (snapshots)",
+        "License": "https://www.openstreetmap.org/copyright",
+        "Tags": [
+            "aws-pds",
+            "geospatial",
+            "mapping",
+            "osm",
+            "disaster response"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "OpenStreetMap on AWS",
+        "Description": "SNS topic for OSMF-managed S3 event notifications (us-west-2 bucket)",
+        "ARN": "arn:aws:sns:us-west-2:630658470130:osm-planet-us-west-2-notifications",
+        "Region": "us-west-2",
+        "Type": "SNS Topic",
         "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/osm-pds",
         "Contact": "https://planet.osm.org (OSMF-managed data), https://github.com/mojodna/osm-pds-pipelines/issues (cloud-native versions)",
         "ManagedBy": "OpenStreetMap Foundation (OSMF) and Pacific Atlas",
@@ -218682,54 +218756,6 @@
         "ARN": "arn:aws:s3:::osm-planet-us-west-2",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
-        "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/osm-pds",
-        "Contact": "https://planet.osm.org (OSMF-managed data), https://github.com/mojodna/osm-pds-pipelines/issues (cloud-native versions)",
-        "ManagedBy": "OpenStreetMap Foundation (OSMF) and Pacific Atlas",
-        "UpdateFrequency": "Data is updated minutely/hourly/daily (changes) and weekly (snapshots)",
-        "License": "https://www.openstreetmap.org/copyright",
-        "Tags": [
-            "aws-pds",
-            "geospatial",
-            "mapping",
-            "osm",
-            "disaster response"
-        ],
-        "Explore": null,
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "OpenStreetMap on AWS",
-        "Description": "OSMF-managed planet and history PBFs, changeset and discussion XML, and OsmChange (XML) replication files (primary)",
-        "ARN": "arn:aws:s3:::osm-planet-eu-central-1",
-        "Region": "eu-central-1",
-        "Type": "S3 Bucket",
-        "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/osm-pds",
-        "Contact": "https://planet.osm.org (OSMF-managed data), https://github.com/mojodna/osm-pds-pipelines/issues (cloud-native versions)",
-        "ManagedBy": "OpenStreetMap Foundation (OSMF) and Pacific Atlas",
-        "UpdateFrequency": "Data is updated minutely/hourly/daily (changes) and weekly (snapshots)",
-        "License": "https://www.openstreetmap.org/copyright",
-        "Tags": [
-            "aws-pds",
-            "geospatial",
-            "mapping",
-            "osm",
-            "disaster response"
-        ],
-        "Explore": null,
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "OpenStreetMap on AWS",
-        "Description": "SNS topic for cloud-native data notifications",
-        "ARN": "arn:aws:sns:us-east-1:800218804198:New_File",
-        "Region": "us-east-1",
-        "Type": "SNS Topic",
         "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/osm-pds",
         "Contact": "https://planet.osm.org (OSMF-managed data), https://github.com/mojodna/osm-pds-pipelines/issues (cloud-native versions)",
         "ManagedBy": "OpenStreetMap Foundation (OSMF) and Pacific Atlas",
@@ -218878,6 +218904,41 @@
     },
     {
         "Name": "Orcasound - bioacoustic data for marine conservation",
+        "Description": "Labeled audio data for ML model development",
+        "ARN": "arn:aws:s3:::acoustic-sandbox",
+        "Region": "us-west-2",
+        "Type": "S3 Bucket",
+        "Documentation": "https://github.com/orcasound/orcadata/wiki",
+        "Contact": "info@orcasound.net",
+        "ManagedBy": "Orcasound",
+        "UpdateFrequency": "Typical latency is 10-120 seconds",
+        "License": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "Tags": [
+            "aws-pds",
+            "biodiversity",
+            "biology",
+            "coastal",
+            "conservation",
+            "deep learning",
+            "ecosystems",
+            "environmental",
+            "geospatial",
+            "labeled",
+            "machine learning",
+            "mapping",
+            "oceans",
+            "open source software",
+            "signal processing",
+            "life sciences"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "Orcasound - bioacoustic data for marine conservation",
         "Description": "Archived lossless orca audio data (FLAC)",
         "ARN": "arn:aws:s3:::archive-orcasound-net",
         "Region": "us-west-2",
@@ -218947,41 +219008,6 @@
         "Host": null
     },
     {
-        "Name": "Orcasound - bioacoustic data for marine conservation",
-        "Description": "Labeled audio data for ML model development",
-        "ARN": "arn:aws:s3:::acoustic-sandbox",
-        "Region": "us-west-2",
-        "Type": "S3 Bucket",
-        "Documentation": "https://github.com/orcasound/orcadata/wiki",
-        "Contact": "info@orcasound.net",
-        "ManagedBy": "Orcasound",
-        "UpdateFrequency": "Typical latency is 10-120 seconds",
-        "License": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-        "Tags": [
-            "aws-pds",
-            "biodiversity",
-            "biology",
-            "coastal",
-            "conservation",
-            "deep learning",
-            "ecosystems",
-            "environmental",
-            "geospatial",
-            "labeled",
-            "machine learning",
-            "mapping",
-            "oceans",
-            "open source software",
-            "signal processing",
-            "life sciences"
-        ],
-        "Explore": null,
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
         "Name": "Oregon Health & Science University Chronic Neutrophilic Leukemia Dataset",
         "Description": "RNA-Seq Gene Expression Quantification",
         "ARN": "arn:aws:s3:::gdc-ohsu-cnl-phs001799-2-open",
@@ -218997,32 +219023,6 @@
             "cancer",
             "genomic",
             "life sciences"
-        ],
-        "Explore": null,
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "Overture Maps Foundation Open Map Data",
-        "Description": "Overture Maps Foundation Data (GeoParquet)",
-        "ARN": "arn:aws:s3:::overturemaps-us-west-2/release/",
-        "Region": "us-west-2",
-        "Type": "S3 Bucket",
-        "Documentation": "Documentation is available at [docs.overturemaps.org](https://docs.overturemaps.org/)",
-        "Contact": "info@overturemaps.org",
-        "ManagedBy": "[Overture Maps Foundation](https://overturemaps.org)",
-        "UpdateFrequency": "Monthly",
-        "License": "Overture data is licensed under the Community Database License Agreement Permissive v2 (CDLA) unless derived from a source that requires publishing under a different license, such as data derived from OpenStreetMap, that constitutes a 'Derivative Database' (as defined under ODbL v1.0), which will be licensed under ODbL v1.0.",
-        "Tags": [
-            "aws-pds",
-            "geospatial",
-            "global",
-            "mapping",
-            "osm",
-            "parquet",
-            "transportation"
         ],
         "Explore": null,
         "RequesterPays": null,
@@ -219057,9 +219057,35 @@
         "Host": null
     },
     {
+        "Name": "Overture Maps Foundation Open Map Data",
+        "Description": "Overture Maps Foundation Data (GeoParquet)",
+        "ARN": "arn:aws:s3:::overturemaps-us-west-2/release/",
+        "Region": "us-west-2",
+        "Type": "S3 Bucket",
+        "Documentation": "Documentation is available at [docs.overturemaps.org](https://docs.overturemaps.org/)",
+        "Contact": "info@overturemaps.org",
+        "ManagedBy": "[Overture Maps Foundation](https://overturemaps.org)",
+        "UpdateFrequency": "Monthly",
+        "License": "Overture data is licensed under the Community Database License Agreement Permissive v2 (CDLA) unless derived from a source that requires publishing under a different license, such as data derived from OpenStreetMap, that constitutes a 'Derivative Database' (as defined under ODbL v1.0), which will be licensed under ODbL v1.0.",
+        "Tags": [
+            "aws-pds",
+            "geospatial",
+            "global",
+            "mapping",
+            "osm",
+            "parquet",
+            "transportation"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
         "Name": "Oxford Nanopore Technologies Benchmark Datasets",
-        "Description": "Oxford Nanopore Open Datasets",
-        "ARN": "arn:aws:s3:::ont-open-data",
+        "Description": "Nanopore sequencing data of the Genome in a Bottle samples NA24385, NA24149, and NA24143 (HG002-HG004) using the LSK114 sequencing chemistry       The direct sequencer output is included, raw signal data stored in  fast5 files and basecalled data in fastq file Additional secondary analyses are included, notably alignments of sequence data to the  reference genome and variant calls are provided along with statistics derived from theseThe following cell lines/DNA samples were obtained from the NIGMS Human Genetic Cell Repository at the Coriell Institute for Medical Research: NA24385, NA24149, and NA24143",
+        "ARN": "arn:aws:s3:::ont-open-data/giab_lsk114_2022.12",
         "Region": "eu-west-1",
         "Type": "S3 Bucket",
         "Documentation": "https://labs.epi2me.io/dataindex/",
@@ -219086,8 +219112,8 @@
     },
     {
         "Name": "Oxford Nanopore Technologies Benchmark Datasets",
-        "Description": "Nanopore sequencing data of the Genome in a Bottle samples NA24385, NA24149, and NA24143 (HG002-HG004) using the LSK114 sequencing chemistry       The direct sequencer output is included, raw signal data stored in  fast5 files and basecalled data in fastq file Additional secondary analyses are included, notably alignments of sequence data to the  reference genome and variant calls are provided along with statistics derived from theseThe following cell lines/DNA samples were obtained from the NIGMS Human Genetic Cell Repository at the Coriell Institute for Medical Research: NA24385, NA24149, and NA24143",
-        "ARN": "arn:aws:s3:::ont-open-data/giab_lsk114_2022.12",
+        "Description": "Oxford Nanopore Open Datasets",
+        "ARN": "arn:aws:s3:::ont-open-data",
         "Region": "eu-west-1",
         "Type": "S3 Bucket",
         "Documentation": "https://labs.epi2me.io/dataindex/",
@@ -219528,8 +219554,168 @@
     },
     {
         "Name": "Pacific Ocean Sound Recordings",
-        "Description": "machine learning models",
-        "ARN": "arn:aws:s3:::pacific-sound-models",
+        "Description": "original 256 kHz audio recordings year 2015",
+        "ARN": "arn:aws:s3:::pacific-sound-256khz-2015",
+        "Region": "us-west-2",
+        "Type": "S3 Bucket",
+        "Documentation": "https://docs.mbari.org/pacific-sound/",
+        "Contact": "dcline@mbari.org",
+        "ManagedBy": "[Monterey Bay Aquarium Research Institute](https://www.mbari.org/)",
+        "UpdateFrequency": "daily",
+        "License": "CC-BY 4.0",
+        "Tags": [
+            "aws-pds",
+            "acoustics",
+            "biodiversity",
+            "ecosystems",
+            "biology",
+            "marine mammals",
+            "oceans",
+            "climate",
+            "coastal",
+            "deep learning",
+            "machine learning",
+            "environmental",
+            "open source software"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "Pacific Ocean Sound Recordings",
+        "Description": "original 256 kHz audio recordings year 2016",
+        "ARN": "arn:aws:s3:::pacific-sound-256khz-2016",
+        "Region": "us-west-2",
+        "Type": "S3 Bucket",
+        "Documentation": "https://docs.mbari.org/pacific-sound/",
+        "Contact": "dcline@mbari.org",
+        "ManagedBy": "[Monterey Bay Aquarium Research Institute](https://www.mbari.org/)",
+        "UpdateFrequency": "daily",
+        "License": "CC-BY 4.0",
+        "Tags": [
+            "aws-pds",
+            "acoustics",
+            "biodiversity",
+            "ecosystems",
+            "biology",
+            "marine mammals",
+            "oceans",
+            "climate",
+            "coastal",
+            "deep learning",
+            "machine learning",
+            "environmental",
+            "open source software"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "Pacific Ocean Sound Recordings",
+        "Description": "original 256 kHz audio recordings year 2017",
+        "ARN": "arn:aws:s3:::pacific-sound-256khz-2017",
+        "Region": "us-west-2",
+        "Type": "S3 Bucket",
+        "Documentation": "https://docs.mbari.org/pacific-sound/",
+        "Contact": "dcline@mbari.org",
+        "ManagedBy": "[Monterey Bay Aquarium Research Institute](https://www.mbari.org/)",
+        "UpdateFrequency": "daily",
+        "License": "CC-BY 4.0",
+        "Tags": [
+            "aws-pds",
+            "acoustics",
+            "biodiversity",
+            "ecosystems",
+            "biology",
+            "marine mammals",
+            "oceans",
+            "climate",
+            "coastal",
+            "deep learning",
+            "machine learning",
+            "environmental",
+            "open source software"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "Pacific Ocean Sound Recordings",
+        "Description": "original 256 kHz audio recordings year 2018",
+        "ARN": "arn:aws:s3:::pacific-sound-256khz-2018",
+        "Region": "us-west-2",
+        "Type": "S3 Bucket",
+        "Documentation": "https://docs.mbari.org/pacific-sound/",
+        "Contact": "dcline@mbari.org",
+        "ManagedBy": "[Monterey Bay Aquarium Research Institute](https://www.mbari.org/)",
+        "UpdateFrequency": "daily",
+        "License": "CC-BY 4.0",
+        "Tags": [
+            "aws-pds",
+            "acoustics",
+            "biodiversity",
+            "ecosystems",
+            "biology",
+            "marine mammals",
+            "oceans",
+            "climate",
+            "coastal",
+            "deep learning",
+            "machine learning",
+            "environmental",
+            "open source software"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "Pacific Ocean Sound Recordings",
+        "Description": "original 256 kHz audio recordings year 2020",
+        "ARN": "arn:aws:s3:::pacific-sound-256khz-2020",
+        "Region": "us-west-2",
+        "Type": "S3 Bucket",
+        "Documentation": "https://docs.mbari.org/pacific-sound/",
+        "Contact": "dcline@mbari.org",
+        "ManagedBy": "[Monterey Bay Aquarium Research Institute](https://www.mbari.org/)",
+        "UpdateFrequency": "daily",
+        "License": "CC-BY 4.0",
+        "Tags": [
+            "aws-pds",
+            "acoustics",
+            "biodiversity",
+            "ecosystems",
+            "biology",
+            "marine mammals",
+            "oceans",
+            "climate",
+            "coastal",
+            "deep learning",
+            "machine learning",
+            "environmental",
+            "open source software"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "Pacific Ocean Sound Recordings",
+        "Description": "original 256 kHz audio recordings year 2019",
+        "ARN": "arn:aws:s3:::pacific-sound-256khz-2019",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://docs.mbari.org/pacific-sound/",
@@ -219624,8 +219810,8 @@
     },
     {
         "Name": "Pacific Ocean Sound Recordings",
-        "Description": "decimated 16 kHz audio recordings",
-        "ARN": "arn:aws:s3:::pacific-sound-16khz",
+        "Description": "original 256 kHz audio recordings year 2024",
+        "ARN": "arn:aws:s3:::pacific-sound-256khz-2024",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://docs.mbari.org/pacific-sound/",
@@ -219752,8 +219938,8 @@
     },
     {
         "Name": "Pacific Ocean Sound Recordings",
-        "Description": "original 256 kHz audio recordings year 2020",
-        "ARN": "arn:aws:s3:::pacific-sound-256khz-2020",
+        "Description": "decimated 16 kHz audio recordings",
+        "ARN": "arn:aws:s3:::pacific-sound-16khz",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://docs.mbari.org/pacific-sound/",
@@ -219784,168 +219970,8 @@
     },
     {
         "Name": "Pacific Ocean Sound Recordings",
-        "Description": "original 256 kHz audio recordings year 2019",
-        "ARN": "arn:aws:s3:::pacific-sound-256khz-2019",
-        "Region": "us-west-2",
-        "Type": "S3 Bucket",
-        "Documentation": "https://docs.mbari.org/pacific-sound/",
-        "Contact": "dcline@mbari.org",
-        "ManagedBy": "[Monterey Bay Aquarium Research Institute](https://www.mbari.org/)",
-        "UpdateFrequency": "daily",
-        "License": "CC-BY 4.0",
-        "Tags": [
-            "aws-pds",
-            "acoustics",
-            "biodiversity",
-            "ecosystems",
-            "biology",
-            "marine mammals",
-            "oceans",
-            "climate",
-            "coastal",
-            "deep learning",
-            "machine learning",
-            "environmental",
-            "open source software"
-        ],
-        "Explore": null,
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "Pacific Ocean Sound Recordings",
-        "Description": "original 256 kHz audio recordings year 2018",
-        "ARN": "arn:aws:s3:::pacific-sound-256khz-2018",
-        "Region": "us-west-2",
-        "Type": "S3 Bucket",
-        "Documentation": "https://docs.mbari.org/pacific-sound/",
-        "Contact": "dcline@mbari.org",
-        "ManagedBy": "[Monterey Bay Aquarium Research Institute](https://www.mbari.org/)",
-        "UpdateFrequency": "daily",
-        "License": "CC-BY 4.0",
-        "Tags": [
-            "aws-pds",
-            "acoustics",
-            "biodiversity",
-            "ecosystems",
-            "biology",
-            "marine mammals",
-            "oceans",
-            "climate",
-            "coastal",
-            "deep learning",
-            "machine learning",
-            "environmental",
-            "open source software"
-        ],
-        "Explore": null,
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "Pacific Ocean Sound Recordings",
-        "Description": "original 256 kHz audio recordings year 2017",
-        "ARN": "arn:aws:s3:::pacific-sound-256khz-2017",
-        "Region": "us-west-2",
-        "Type": "S3 Bucket",
-        "Documentation": "https://docs.mbari.org/pacific-sound/",
-        "Contact": "dcline@mbari.org",
-        "ManagedBy": "[Monterey Bay Aquarium Research Institute](https://www.mbari.org/)",
-        "UpdateFrequency": "daily",
-        "License": "CC-BY 4.0",
-        "Tags": [
-            "aws-pds",
-            "acoustics",
-            "biodiversity",
-            "ecosystems",
-            "biology",
-            "marine mammals",
-            "oceans",
-            "climate",
-            "coastal",
-            "deep learning",
-            "machine learning",
-            "environmental",
-            "open source software"
-        ],
-        "Explore": null,
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "Pacific Ocean Sound Recordings",
-        "Description": "original 256 kHz audio recordings year 2015",
-        "ARN": "arn:aws:s3:::pacific-sound-256khz-2015",
-        "Region": "us-west-2",
-        "Type": "S3 Bucket",
-        "Documentation": "https://docs.mbari.org/pacific-sound/",
-        "Contact": "dcline@mbari.org",
-        "ManagedBy": "[Monterey Bay Aquarium Research Institute](https://www.mbari.org/)",
-        "UpdateFrequency": "daily",
-        "License": "CC-BY 4.0",
-        "Tags": [
-            "aws-pds",
-            "acoustics",
-            "biodiversity",
-            "ecosystems",
-            "biology",
-            "marine mammals",
-            "oceans",
-            "climate",
-            "coastal",
-            "deep learning",
-            "machine learning",
-            "environmental",
-            "open source software"
-        ],
-        "Explore": null,
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "Pacific Ocean Sound Recordings",
-        "Description": "original 256 kHz audio recordings year 2024",
-        "ARN": "arn:aws:s3:::pacific-sound-256khz-2024",
-        "Region": "us-west-2",
-        "Type": "S3 Bucket",
-        "Documentation": "https://docs.mbari.org/pacific-sound/",
-        "Contact": "dcline@mbari.org",
-        "ManagedBy": "[Monterey Bay Aquarium Research Institute](https://www.mbari.org/)",
-        "UpdateFrequency": "daily",
-        "License": "CC-BY 4.0",
-        "Tags": [
-            "aws-pds",
-            "acoustics",
-            "biodiversity",
-            "ecosystems",
-            "biology",
-            "marine mammals",
-            "oceans",
-            "climate",
-            "coastal",
-            "deep learning",
-            "machine learning",
-            "environmental",
-            "open source software"
-        ],
-        "Explore": null,
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "Pacific Ocean Sound Recordings",
-        "Description": "original 256 kHz audio recordings year 2016",
-        "ARN": "arn:aws:s3:::pacific-sound-256khz-2016",
+        "Description": "machine learning models",
+        "ARN": "arn:aws:s3:::pacific-sound-models",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://docs.mbari.org/pacific-sound/",
@@ -220486,8 +220512,8 @@
     },
     {
         "Name": "PoroTomo",
-        "Description": "PoroTomo Nodal Seismometer Sweep Data",
-        "ARN": "arn:aws:s3:::nrel-pds-porotomo/Nodal/nodal_sac_sweep/",
+        "Description": "PoroTomo Horizontal Distributed Acoustic Sensing (DASH) Data in SEG-Y format",
+        "ARN": "arn:aws:s3:::nrel-pds-porotomo/DAS/SEG-Y/DASH/",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://github.com/openEDI/documentation/blob/master/PoroTomo/PoroTomo.md",
@@ -220503,7 +220529,7 @@
             "geospatial"
         ],
         "Explore": [
-            "[Browse Dataset](https://data.openei.org/s3_viewer?bucket=nrel-pds-porotomo&prefix=Nodal%2Fnodal_sac_sweep%2F)"
+            "[Browse Dataset](https://data.openei.org/s3_viewer?bucket=nrel-pds-porotomo&prefix=DAS%2FSEG-Y%2FDASH%2F)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -220642,32 +220668,6 @@
     },
     {
         "Name": "PoroTomo",
-        "Description": "PoroTomo Vertical Distributed Acoustic Sensing (DASV) Data in SEG-Y format",
-        "ARN": "arn:aws:s3:::nrel-pds-porotomo/DAS/SEG-Y/DASV/",
-        "Region": "us-west-2",
-        "Type": "S3 Bucket",
-        "Documentation": "https://github.com/openEDI/documentation/blob/master/PoroTomo/PoroTomo.md",
-        "Contact": "Thomas Coleman (thomas.coleman@silixa.com)",
-        "ManagedBy": "[National Laboratory of the Rockies](https://www.nrel.gov/)",
-        "UpdateFrequency": "As needed",
-        "License": "Creative Commons Attribution 3.0 United States License",
-        "Tags": [
-            "aws-pds",
-            "geothermal",
-            "seismology",
-            "image processing",
-            "geospatial"
-        ],
-        "Explore": [
-            "[Browse Dataset](https://data.openei.org/s3_viewer?bucket=nrel-pds-porotomo&prefix=DAS%2FSEG-Y%2FDASV%2F)"
-        ],
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "PoroTomo",
         "Description": "PoroTomo Datasets",
         "ARN": "arn:aws:s3:::nrel-pds-porotomo/",
         "Region": "us-west-2",
@@ -220694,8 +220694,8 @@
     },
     {
         "Name": "PoroTomo",
-        "Description": "PoroTomo Horizontal Distributed Acoustic Sensing (DASH) Data in SEG-Y format",
-        "ARN": "arn:aws:s3:::nrel-pds-porotomo/DAS/SEG-Y/DASH/",
+        "Description": "PoroTomo Nodal Seismometer Sweep Data",
+        "ARN": "arn:aws:s3:::nrel-pds-porotomo/Nodal/nodal_sac_sweep/",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://github.com/openEDI/documentation/blob/master/PoroTomo/PoroTomo.md",
@@ -220711,7 +220711,33 @@
             "geospatial"
         ],
         "Explore": [
-            "[Browse Dataset](https://data.openei.org/s3_viewer?bucket=nrel-pds-porotomo&prefix=DAS%2FSEG-Y%2FDASH%2F)"
+            "[Browse Dataset](https://data.openei.org/s3_viewer?bucket=nrel-pds-porotomo&prefix=Nodal%2Fnodal_sac_sweep%2F)"
+        ],
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "PoroTomo",
+        "Description": "PoroTomo Vertical Distributed Acoustic Sensing (DASV) Data in SEG-Y format",
+        "ARN": "arn:aws:s3:::nrel-pds-porotomo/DAS/SEG-Y/DASV/",
+        "Region": "us-west-2",
+        "Type": "S3 Bucket",
+        "Documentation": "https://github.com/openEDI/documentation/blob/master/PoroTomo/PoroTomo.md",
+        "Contact": "Thomas Coleman (thomas.coleman@silixa.com)",
+        "ManagedBy": "[National Laboratory of the Rockies](https://www.nrel.gov/)",
+        "UpdateFrequency": "As needed",
+        "License": "Creative Commons Attribution 3.0 United States License",
+        "Tags": [
+            "aws-pds",
+            "geothermal",
+            "seismology",
+            "image processing",
+            "geospatial"
+        ],
+        "Explore": [
+            "[Browse Dataset](https://data.openei.org/s3_viewer?bucket=nrel-pds-porotomo&prefix=DAS%2FSEG-Y%2FDASV%2F)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
