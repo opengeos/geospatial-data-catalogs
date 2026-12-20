@@ -2303,7 +2303,7 @@
         "Region": "us-west-2",
         "Type": "SNS Topic",
         "Documentation": "https://kietzmannlab.uni-osnabrueck.de/avs/",
-        "Contact": "Philip Sulewski (phsulewski@gmail.com)",
+        "Contact": "Carmen Amme (carmenamme@outlook.de), Philip Sulewski (phsulewski@gmail.com)",
         "ManagedBy": "[Kietzmann Lab](https://kietzmannlab.uni-osnabrueck.de) at Universit\u00e4t Osnabr\u00fcck",
         "UpdateFrequency": "Initial release as a single batch, including caption-to-object matching tables and scene-sampling metadata. No fixed update schedule.",
         "License": "[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)",
@@ -2332,7 +2332,7 @@
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://kietzmannlab.uni-osnabrueck.de/avs/",
-        "Contact": "Philip Sulewski (phsulewski@gmail.com)",
+        "Contact": "Carmen Amme (carmenamme@outlook.de), Philip Sulewski (phsulewski@gmail.com)",
         "ManagedBy": "[Kietzmann Lab](https://kietzmannlab.uni-osnabrueck.de) at Universit\u00e4t Osnabr\u00fcck",
         "UpdateFrequency": "Initial release as a single batch, including caption-to-object matching tables and scene-sampling metadata. No fixed update schedule.",
         "License": "[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)",
@@ -24041,8 +24041,8 @@
     },
     {
         "Name": "HIRLAM Weather Model",
-        "Description": "Pressure GRIB files",
-        "ARN": "arn:aws:s3:::fmi-opendata-rcrhirlam-pressure-grib",
+        "Description": "Surface GRIB files",
+        "ARN": "arn:aws:s3:::fmi-opendata-rcrhirlam-surface-grib",
         "Region": "eu-west-1",
         "Type": "S3 Bucket",
         "Documentation": "http://en.ilmatieteenlaitos.fi/open-data-on-aws-s3",
@@ -24059,7 +24059,7 @@
             "meteorological"
         ],
         "Explore": [
-            "[Browse Bucket](https://fmi-opendata-rcrhirlam-pressure-grib.s3.amazonaws.com/index.html)"
+            "[Browse Bucket](https://fmi-opendata-rcrhirlam-surface-grib.s3.amazonaws.com/index.html)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -24118,8 +24118,8 @@
     },
     {
         "Name": "HIRLAM Weather Model",
-        "Description": "Surface GRIB files",
-        "ARN": "arn:aws:s3:::fmi-opendata-rcrhirlam-surface-grib",
+        "Description": "Pressure GRIB files",
+        "ARN": "arn:aws:s3:::fmi-opendata-rcrhirlam-pressure-grib",
         "Region": "eu-west-1",
         "Type": "S3 Bucket",
         "Documentation": "http://en.ilmatieteenlaitos.fi/open-data-on-aws-s3",
@@ -24136,7 +24136,7 @@
             "meteorological"
         ],
         "Explore": [
-            "[Browse Bucket](https://fmi-opendata-rcrhirlam-surface-grib.s3.amazonaws.com/index.html)"
+            "[Browse Bucket](https://fmi-opendata-rcrhirlam-pressure-grib.s3.amazonaws.com/index.html)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -24498,6 +24498,36 @@
     },
     {
         "Name": "High Resolution Canopy Height Maps by WRI and Meta",
+        "Description": "Sub Saharan Africa Height maps GeoTIFF files and Geojson files with observation date",
+        "ARN": "arn:aws:s3:::dataforgood-fb-data/forests/v1/subsaharan_africa/",
+        "Region": "us-east-1",
+        "Type": "S3 Bucket",
+        "Documentation": "https://github.com/facebookresearch/HighResCanopyHeight",
+        "Contact": "dataforgood@meta.com",
+        "ManagedBy": "[Meta](https://dataforgood.fb.com/)",
+        "UpdateFrequency": "TBD",
+        "License": "https://creativecommons.org/licenses/by/4.0/",
+        "Tags": [
+            "aws-pds",
+            "cog",
+            "earth observation",
+            "climate",
+            "land cover",
+            "agriculture",
+            "machine learning",
+            "aerial imagery",
+            "satellite imagery",
+            "image processing",
+            "geospatial"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "High Resolution Canopy Height Maps by WRI and Meta",
         "Description": "Global Canopy Height maps GeoTIFF files and Geojson files with observation date",
         "ARN": "arn:aws:s3:::dataforgood-fb-data/forests/v1/alsgedi_global_v6_float/",
         "Region": "us-east-1",
@@ -24558,8 +24588,8 @@
     },
     {
         "Name": "High Resolution Canopy Height Maps by WRI and Meta",
-        "Description": "Sub Saharan Africa Height maps GeoTIFF files and Geojson files with observation date",
-        "ARN": "arn:aws:s3:::dataforgood-fb-data/forests/v1/subsaharan_africa/",
+        "Description": "Sao Paulo Canopy Height maps GeoTIFF files and Geojson files with observation date",
+        "ARN": "arn:aws:s3:::dataforgood-fb-data/forests/v1/sao_paulo/",
         "Region": "us-east-1",
         "Type": "S3 Bucket",
         "Documentation": "https://github.com/facebookresearch/HighResCanopyHeight",
@@ -24590,36 +24620,6 @@
         "Name": "High Resolution Canopy Height Maps by WRI and Meta",
         "Description": "Model weights",
         "ARN": "arn:aws:s3:::dataforgood-fb-data/forests/v1/models/",
-        "Region": "us-east-1",
-        "Type": "S3 Bucket",
-        "Documentation": "https://github.com/facebookresearch/HighResCanopyHeight",
-        "Contact": "dataforgood@meta.com",
-        "ManagedBy": "[Meta](https://dataforgood.fb.com/)",
-        "UpdateFrequency": "TBD",
-        "License": "https://creativecommons.org/licenses/by/4.0/",
-        "Tags": [
-            "aws-pds",
-            "cog",
-            "earth observation",
-            "climate",
-            "land cover",
-            "agriculture",
-            "machine learning",
-            "aerial imagery",
-            "satellite imagery",
-            "image processing",
-            "geospatial"
-        ],
-        "Explore": null,
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "High Resolution Canopy Height Maps by WRI and Meta",
-        "Description": "Sao Paulo Canopy Height maps GeoTIFF files and Geojson files with observation date",
-        "ARN": "arn:aws:s3:::dataforgood-fb-data/forests/v1/sao_paulo/",
         "Region": "us-east-1",
         "Type": "S3 Bucket",
         "Documentation": "https://github.com/facebookresearch/HighResCanopyHeight",
@@ -24678,8 +24678,8 @@
     },
     {
         "Name": "High Resolution Population Density Maps + Demographic Estimates by CIESIN and Meta",
-        "Description": "CSV files",
-        "ARN": "arn:aws:s3:::dataforgood-fb-data/csv/",
+        "Description": "Cloud-optimized GeoTIFF files",
+        "ARN": "arn:aws:s3:::dataforgood-fb-data/hrsl-cogs/",
         "Region": "us-east-1",
         "Type": "S3 Bucket",
         "Documentation": "[Project overview](https://dataforgood.facebook.com/dfg/docs/methodology-high-resolution-population-density-maps) and [instructions for use with AWS Athena](https://dataforgood.facebook.com/dfg/docs/using-hrsl-public-dataset-with-athena)",
@@ -24706,8 +24706,8 @@
     },
     {
         "Name": "High Resolution Population Density Maps + Demographic Estimates by CIESIN and Meta",
-        "Description": "Cloud-optimized GeoTIFF files",
-        "ARN": "arn:aws:s3:::dataforgood-fb-data/hrsl-cogs/",
+        "Description": "CSV files",
+        "ARN": "arn:aws:s3:::dataforgood-fb-data/csv/",
         "Region": "us-east-1",
         "Type": "S3 Bucket",
         "Documentation": "[Project overview](https://dataforgood.facebook.com/dfg/docs/methodology-high-resolution-population-density-maps) and [instructions for use with AWS Athena](https://dataforgood.facebook.com/dfg/docs/using-hrsl-public-dataset-with-athena)",
@@ -25802,6 +25802,39 @@
     },
     {
         "Name": "Icechunk ERA5",
+        "Description": "Notifications for the ERA5 Zarr + Icechunk dataset",
+        "ARN": "arn:aws:sns:us-east-1:871265417473:earthmover-icechunk-era5-object_created",
+        "Region": "us-east-1",
+        "Type": "SNS Topic",
+        "Documentation": "https://app.earthmover.io/marketplace/6a19bcfe9aa6e97720a2fad2",
+        "Contact": "hello@earthmover.io",
+        "ManagedBy": "[Earthmover](https://earthmover.io)",
+        "UpdateFrequency": "Quarterly (every three months); historical reanalysis covering 1940 to 2025",
+        "License": "Creative Commons Attribution 4.0 International (CC-BY 4.0) - https://creativecommons.org/licenses/by/4.0/",
+        "Tags": [
+            "aws-pds",
+            "climate",
+            "model",
+            "atmosphere",
+            "land",
+            "data assimilation",
+            "forecast",
+            "meteorological",
+            "weather",
+            "geoscience",
+            "geospatial",
+            "machine learning",
+            "energy",
+            "zarr"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "Icechunk ERA5",
         "Description": "ERA5 Zarr / Icechunk Data (Cloud-Optimized) - Icechunk store at s3://earthmover-icechunk-era5/icechunkV2",
         "ARN": "arn:aws:s3:::earthmover-icechunk-era5/icechunkV2",
         "Region": "us-east-1",
@@ -25830,39 +25863,6 @@
         "Explore": [
             "[Browse Bucket](https://earthmover-icechunk-era5.s3.amazonaws.com/index.html)"
         ],
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "Icechunk ERA5",
-        "Description": "Notifications for the ERA5 Zarr + Icechunk dataset",
-        "ARN": "arn:aws:sns:us-east-1:871265417473:earthmover-icechunk-era5-object_created",
-        "Region": "us-east-1",
-        "Type": "SNS Topic",
-        "Documentation": "https://app.earthmover.io/marketplace/6a19bcfe9aa6e97720a2fad2",
-        "Contact": "hello@earthmover.io",
-        "ManagedBy": "[Earthmover](https://earthmover.io)",
-        "UpdateFrequency": "Quarterly (every three months); historical reanalysis covering 1940 to 2025",
-        "License": "Creative Commons Attribution 4.0 International (CC-BY 4.0) - https://creativecommons.org/licenses/by/4.0/",
-        "Tags": [
-            "aws-pds",
-            "climate",
-            "model",
-            "atmosphere",
-            "land",
-            "data assimilation",
-            "forecast",
-            "meteorological",
-            "weather",
-            "geoscience",
-            "geospatial",
-            "machine learning",
-            "energy",
-            "zarr"
-        ],
-        "Explore": null,
         "RequesterPays": null,
         "ControlledAccess": null,
         "AccountRequired": null,
@@ -26839,32 +26839,6 @@
     },
     {
         "Name": "JAXA / USGS / NASA Kaguya/SELENE Terrain Camera Observations",
-        "Description": "Scenes and metadata for monoscopic observing mode",
-        "ARN": "arn:aws:s3:::astrogeo-ard/moon/kaguya/terrain_camera/monoscopic/uncontrolled/",
-        "Region": "us-west-2",
-        "Type": "S3 Bucket",
-        "Documentation": "https://stac.astrogeology.usgs.gov/docs/data/moon/kaguyatc/",
-        "Contact": "https://answers.usgs.gov/",
-        "ManagedBy": "[NASA](https://www.nasa.gov)",
-        "UpdateFrequency": "The Kaguya/SELENE mission has completed. No updates to this dataset are planned.",
-        "License": "[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)",
-        "Tags": [
-            "aws-pds",
-            "planetary",
-            "satellite imagery",
-            "stac",
-            "cog"
-        ],
-        "Explore": [
-            "[STAC Catalog](https://stac.astrogeology.usgs.gov/browser-dev/#/api/collections/kaguya_terrain_camera_monoscopic_uncontrolled_observations)"
-        ],
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "JAXA / USGS / NASA Kaguya/SELENE Terrain Camera Observations",
         "Description": "Scenes and metadata for spectral profiler (spsupport) observing mode",
         "ARN": "arn:aws:s3:::astrogeo-ard/moon/kaguya/terrain_camera/spsupport/uncontrolled/",
         "Region": "us-west-2",
@@ -26909,6 +26883,32 @@
         ],
         "Explore": [
             "[STAC Catalog](https://stac.astrogeology.usgs.gov/browser-dev/#/api/collections/kaguya_terrain_camera_stereoscopic_uncontrolled_observations)"
+        ],
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "JAXA / USGS / NASA Kaguya/SELENE Terrain Camera Observations",
+        "Description": "Scenes and metadata for monoscopic observing mode",
+        "ARN": "arn:aws:s3:::astrogeo-ard/moon/kaguya/terrain_camera/monoscopic/uncontrolled/",
+        "Region": "us-west-2",
+        "Type": "S3 Bucket",
+        "Documentation": "https://stac.astrogeology.usgs.gov/docs/data/moon/kaguyatc/",
+        "Contact": "https://answers.usgs.gov/",
+        "ManagedBy": "[NASA](https://www.nasa.gov)",
+        "UpdateFrequency": "The Kaguya/SELENE mission has completed. No updates to this dataset are planned.",
+        "License": "[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)",
+        "Tags": [
+            "aws-pds",
+            "planetary",
+            "satellite imagery",
+            "stac",
+            "cog"
+        ],
+        "Explore": [
+            "[STAC Catalog](https://stac.astrogeology.usgs.gov/browser-dev/#/api/collections/kaguya_terrain_camera_monoscopic_uncontrolled_observations)"
         ],
         "RequesterPays": null,
         "ControlledAccess": null,
@@ -27071,10 +27071,10 @@
     },
     {
         "Name": "Japan Prefectures, 3D Point Cloud Data",
-        "Description": "Point Cloud Data for Prefectures Across Japan",
-        "ARN": "arn:aws:s3:::japan-pointcloud",
+        "Description": "Notifications for new japan-pointcloud data",
+        "ARN": "arn:aws:sns:ap-northeast-1:250546175908:japan-pointcloud-object_created",
         "Region": "ap-northeast-1",
-        "Type": "S3 Bucket",
+        "Type": "SNS Topic",
         "Documentation": "https://github.com/aigidjp/opendata_japan_pointcloud/blob/main/README.md",
         "Contact": "japan-pointcloud@aigid.jp",
         "ManagedBy": "[AIGID](https://aigid.jp/)",
@@ -27098,10 +27098,10 @@
     },
     {
         "Name": "Japan Prefectures, 3D Point Cloud Data",
-        "Description": "Notifications for new japan-pointcloud data",
-        "ARN": "arn:aws:sns:ap-northeast-1:250546175908:japan-pointcloud-object_created",
+        "Description": "Point Cloud Data for Prefectures Across Japan",
+        "ARN": "arn:aws:s3:::japan-pointcloud",
         "Region": "ap-northeast-1",
-        "Type": "SNS Topic",
+        "Type": "S3 Bucket",
         "Documentation": "https://github.com/aigidjp/opendata_japan_pointcloud/blob/main/README.md",
         "Contact": "japan-pointcloud@aigid.jp",
         "ManagedBy": "[AIGID](https://aigid.jp/)",
@@ -27447,8 +27447,8 @@
     },
     {
         "Name": "KyFromAbove on AWS",
-        "Description": "LiDAR-derived digital elevation models (DEM) for the Commonwealth of Kentucky organized in a 5000x5000 foot grid There are currently three data resources in this folder - 1) Phase 1 LiDAR-derived DEMs at a 5 foot resolution, 2) Phase 2 LiDAR-derived DEMs at a 2 foot resolution, and 3) Phase 3 LiDAR-derived DEMs at a 2 foot resolution All data has been converted to a Cloud Optimized GeoTIFF (COG) format Phase 3 efforts are still underway",
-        "ARN": "arn:aws:s3:::kyfromabove/elevation/DEM/",
+        "Description": "LiDAR-derived Point Cloud tiles for the Commonwealth of Kentucky organized in a 5000x5000 foot grid There  currently two complete resources in this folder -  1) Phase 1 LiDAR-derived point clouds in LAZ format and 2) Phase 2 LiDAR-derived Point Clouds in COPC format Phase 3 is partially availabe in COPC format while efforts are still ongoing",
+        "ARN": "arn:aws:s3:::kyfromabove/elevation/PointCloud/",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/kyfromabove",
@@ -27473,7 +27473,7 @@
             "tiles"
         ],
         "Explore": [
-            "[Browse Bucket](https://kyfromabove.s3.us-west-2.amazonaws.com/index.html#elevation/DEM/)"
+            "[Browse Bucket](https://kyfromabove.s3.us-west-2.amazonaws.com/index.html#elevation/PointCloud/)"
         ],
         "RequesterPays": false,
         "ControlledAccess": null,
@@ -27589,8 +27589,8 @@
     },
     {
         "Name": "KyFromAbove on AWS",
-        "Description": "Topographic contours created from the KyFromAbove Phase 1 LiDAR-derived digital elevation model (DEM) in geopackage and Esri file geodatabase format There are four data resources in this folder - 1) KyTopo contours at a 10-foot interval primarily for Western and Central Kentucky, 2) KyTopo contours at a 20-foot interval primarily for Central and Eastern Kentucky, 3) KyTopo contours at a 40-foot interval for Eastern Kentucky, and 4) KyTopo contours at a 5-foot interval for the entire Commonwealth",
-        "ARN": "arn:aws:s3:::kyfromabove/elevation/Contours/",
+        "Description": "KyFromAbove Topographic Contours, digital elevation models, point cloud, spot elevations and the KyTopo Map Series quadrangles can be found in this bucket",
+        "ARN": "arn:aws:s3:::kyfromabove/elevation/",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/kyfromabove",
@@ -27615,7 +27615,7 @@
             "tiles"
         ],
         "Explore": [
-            "[Browse Bucket](https://kyfromabove.s3.us-west-2.amazonaws.com/index.html#elevation/Contours/)"
+            "[Browse Bucket](https://kyfromabove.s3.us-west-2.amazonaws.com/index.html#elevation/)"
         ],
         "RequesterPays": false,
         "ControlledAccess": null,
@@ -27651,6 +27651,76 @@
         ],
         "Explore": [
             "[Browse Bucket](https://kyfromabove.s3.us-west-2.amazonaws.com/index.html#elevation/SpotElevations/)"
+        ],
+        "RequesterPays": false,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "KyFromAbove on AWS",
+        "Description": "LiDAR-derived digital elevation models (DEM) for the Commonwealth of Kentucky organized in a 5000x5000 foot grid There are currently three data resources in this folder - 1) Phase 1 LiDAR-derived DEMs at a 5 foot resolution, 2) Phase 2 LiDAR-derived DEMs at a 2 foot resolution, and 3) Phase 3 LiDAR-derived DEMs at a 2 foot resolution All data has been converted to a Cloud Optimized GeoTIFF (COG) format Phase 3 efforts are still underway",
+        "ARN": "arn:aws:s3:::kyfromabove/elevation/DEM/",
+        "Region": "us-west-2",
+        "Type": "S3 Bucket",
+        "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/kyfromabove",
+        "Contact": "More information regarding the KyFromAbove program can be found at https://kyfromabove.ky.gov. If you have specific questions please contact - kyfromabove@ky.gov.",
+        "ManagedBy": "[Kentucky Division of Geographic Information](https://kygeonet.ky.gov)",
+        "UpdateFrequency": "KyFromAbove data are typically updated on an annual basis. Each year, a portion of the state is acquired with an overall update cycle of every three to four years. This update cadance is determined by both funding and the length of leaf-off conditions in a given year. This catalog currently includes imagery and LiDAR data from 2010 through 2025 for most products.",
+        "License": "Public Domain with Attribution",
+        "Tags": [
+            "aerial imagery",
+            "aws-pds",
+            "cog",
+            "dtm",
+            "disaster response",
+            "earth observation",
+            "elevation",
+            "geopackage",
+            "geospatial",
+            "lidar",
+            "mapping",
+            "stac",
+            "tiff",
+            "tiles"
+        ],
+        "Explore": [
+            "[Browse Bucket](https://kyfromabove.s3.us-west-2.amazonaws.com/index.html#elevation/DEM/)"
+        ],
+        "RequesterPays": false,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "KyFromAbove on AWS",
+        "Description": "KyFromAbove ortho imagery for the Commonwealth of Kentucky organized in a 5000x5000 foot grid Each image tile has been converted to a COG format Phase 1 and 2 data are organized by acquisition year and are currently available for use Phase 3 is organized by year and season, as imagery was acquired during the fall and spring leaf-off seasons as sun angle permitted",
+        "ARN": "arn:aws:s3:::kyfromabove/imagery/orthos/",
+        "Region": "us-west-2",
+        "Type": "S3 Bucket",
+        "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/kyfromabove",
+        "Contact": "More information regarding the KyFromAbove program can be found at https://kyfromabove.ky.gov. If you have specific questions please contact - kyfromabove@ky.gov.",
+        "ManagedBy": "[Kentucky Division of Geographic Information](https://kygeonet.ky.gov)",
+        "UpdateFrequency": "KyFromAbove data are typically updated on an annual basis. Each year, a portion of the state is acquired with an overall update cycle of every three to four years. This update cadance is determined by both funding and the length of leaf-off conditions in a given year. This catalog currently includes imagery and LiDAR data from 2010 through 2025 for most products.",
+        "License": "Public Domain with Attribution",
+        "Tags": [
+            "aerial imagery",
+            "aws-pds",
+            "cog",
+            "dtm",
+            "disaster response",
+            "earth observation",
+            "elevation",
+            "geopackage",
+            "geospatial",
+            "lidar",
+            "mapping",
+            "stac",
+            "tiff",
+            "tiles"
+        ],
+        "Explore": [
+            "[Browse Bucket](https://kyfromabove.s3.us-west-2.amazonaws.com/index.html#imagery/orthos/)"
         ],
         "RequesterPays": false,
         "ControlledAccess": null,
@@ -27695,8 +27765,8 @@
     },
     {
         "Name": "KyFromAbove on AWS",
-        "Description": "LiDAR-derived Point Cloud tiles for the Commonwealth of Kentucky organized in a 5000x5000 foot grid There  currently two complete resources in this folder -  1) Phase 1 LiDAR-derived point clouds in LAZ format and 2) Phase 2 LiDAR-derived Point Clouds in COPC format Phase 3 is partially availabe in COPC format while efforts are still ongoing",
-        "ARN": "arn:aws:s3:::kyfromabove/elevation/PointCloud/",
+        "Description": "Topographic contours created from the KyFromAbove Phase 1 LiDAR-derived digital elevation model (DEM) in geopackage and Esri file geodatabase format There are four data resources in this folder - 1) KyTopo contours at a 10-foot interval primarily for Western and Central Kentucky, 2) KyTopo contours at a 20-foot interval primarily for Central and Eastern Kentucky, 3) KyTopo contours at a 40-foot interval for Eastern Kentucky, and 4) KyTopo contours at a 5-foot interval for the entire Commonwealth",
+        "ARN": "arn:aws:s3:::kyfromabove/elevation/Contours/",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/kyfromabove",
@@ -27721,77 +27791,7 @@
             "tiles"
         ],
         "Explore": [
-            "[Browse Bucket](https://kyfromabove.s3.us-west-2.amazonaws.com/index.html#elevation/PointCloud/)"
-        ],
-        "RequesterPays": false,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "KyFromAbove on AWS",
-        "Description": "KyFromAbove Topographic Contours, digital elevation models, point cloud, spot elevations and the KyTopo Map Series quadrangles can be found in this bucket",
-        "ARN": "arn:aws:s3:::kyfromabove/elevation/",
-        "Region": "us-west-2",
-        "Type": "S3 Bucket",
-        "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/kyfromabove",
-        "Contact": "More information regarding the KyFromAbove program can be found at https://kyfromabove.ky.gov. If you have specific questions please contact - kyfromabove@ky.gov.",
-        "ManagedBy": "[Kentucky Division of Geographic Information](https://kygeonet.ky.gov)",
-        "UpdateFrequency": "KyFromAbove data are typically updated on an annual basis. Each year, a portion of the state is acquired with an overall update cycle of every three to four years. This update cadance is determined by both funding and the length of leaf-off conditions in a given year. This catalog currently includes imagery and LiDAR data from 2010 through 2025 for most products.",
-        "License": "Public Domain with Attribution",
-        "Tags": [
-            "aerial imagery",
-            "aws-pds",
-            "cog",
-            "dtm",
-            "disaster response",
-            "earth observation",
-            "elevation",
-            "geopackage",
-            "geospatial",
-            "lidar",
-            "mapping",
-            "stac",
-            "tiff",
-            "tiles"
-        ],
-        "Explore": [
-            "[Browse Bucket](https://kyfromabove.s3.us-west-2.amazonaws.com/index.html#elevation/)"
-        ],
-        "RequesterPays": false,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "KyFromAbove on AWS",
-        "Description": "KyFromAbove ortho imagery for the Commonwealth of Kentucky organized in a 5000x5000 foot grid Each image tile has been converted to a COG format Phase 1 and 2 data are organized by acquisition year and are currently available for use Phase 3 is organized by year and season, as imagery was acquired during the fall and spring leaf-off seasons as sun angle permitted",
-        "ARN": "arn:aws:s3:::kyfromabove/imagery/orthos/",
-        "Region": "us-west-2",
-        "Type": "S3 Bucket",
-        "Documentation": "https://github.com/awslabs/open-data-docs/tree/main/docs/kyfromabove",
-        "Contact": "More information regarding the KyFromAbove program can be found at https://kyfromabove.ky.gov. If you have specific questions please contact - kyfromabove@ky.gov.",
-        "ManagedBy": "[Kentucky Division of Geographic Information](https://kygeonet.ky.gov)",
-        "UpdateFrequency": "KyFromAbove data are typically updated on an annual basis. Each year, a portion of the state is acquired with an overall update cycle of every three to four years. This update cadance is determined by both funding and the length of leaf-off conditions in a given year. This catalog currently includes imagery and LiDAR data from 2010 through 2025 for most products.",
-        "License": "Public Domain with Attribution",
-        "Tags": [
-            "aerial imagery",
-            "aws-pds",
-            "cog",
-            "dtm",
-            "disaster response",
-            "earth observation",
-            "elevation",
-            "geopackage",
-            "geospatial",
-            "lidar",
-            "mapping",
-            "stac",
-            "tiff",
-            "tiles"
-        ],
-        "Explore": [
-            "[Browse Bucket](https://kyfromabove.s3.us-west-2.amazonaws.com/index.html#imagery/orthos/)"
+            "[Browse Bucket](https://kyfromabove.s3.us-west-2.amazonaws.com/index.html#elevation/Contours/)"
         ],
         "RequesterPays": false,
         "ControlledAccess": null,
@@ -27800,10 +27800,10 @@
     },
     {
         "Name": "LAFC-Evict: Learning-Augmented Cache Eviction Dataset",
-        "Description": "Notifications for new objects created in the LAFC-Evict public bucket",
-        "ARN": "arn:aws:sns:us-west-2:761705104187:lafc-evict-open-data-object_created",
+        "Description": "LAFC-Evict S3 bucket Current v10 release is under s3://lafc-evict-open-data/v10/; historical v03 objects remain preserved at the bucket root",
+        "ARN": "arn:aws:s3:::lafc-evict-open-data",
         "Region": "us-west-2",
-        "Type": "SNS Topic",
+        "Type": "S3 Bucket",
         "Documentation": "https://huggingface.co/datasets/SoroushVahidi/lafc-evict",
         "Contact": "sv96@njit.edu",
         "ManagedBy": "Soroush Vahidi",
@@ -27822,10 +27822,10 @@
     },
     {
         "Name": "LAFC-Evict: Learning-Augmented Cache Eviction Dataset",
-        "Description": "LAFC-Evict S3 bucket Current v10 release is under s3://lafc-evict-open-data/v10/; historical v03 objects remain preserved at the bucket root",
-        "ARN": "arn:aws:s3:::lafc-evict-open-data",
+        "Description": "Notifications for new objects created in the LAFC-Evict public bucket",
+        "ARN": "arn:aws:sns:us-west-2:761705104187:lafc-evict-open-data-object_created",
         "Region": "us-west-2",
-        "Type": "S3 Bucket",
+        "Type": "SNS Topic",
         "Documentation": "https://huggingface.co/datasets/SoroushVahidi/lafc-evict",
         "Contact": "sv96@njit.edu",
         "ManagedBy": "Soroush Vahidi",
@@ -27901,6 +27901,31 @@
     },
     {
         "Name": "LGND Clay v1.5 Sentinel-2",
+        "Description": "Notifications for new data as it arrives",
+        "ARN": "arn:aws:sns:us-west-2:417712557820:source_coop-clay-lgnd-clay-v1-5-sentinel-2-l2a_new-object",
+        "Region": "us-west-2",
+        "Type": "SNS Topic",
+        "Documentation": "https://source.coop/clay/lgnd-clay-v1-5-sentinel-2-l2a",
+        "Contact": "contact@madewithclay.org",
+        "ManagedBy": "[Source Cooperative](https://source.coop/)",
+        "UpdateFrequency": "As new data versions become available",
+        "License": "Creative Commons Attribution 4.0 International License",
+        "Tags": [
+            "aws-pds",
+            "satellite imagery",
+            "earth observation",
+            "machine learning",
+            "imaging",
+            "computer vision"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "LGND Clay v1.5 Sentinel-2",
         "Description": "Clay v15 Sentinel-2",
         "ARN": "arn:aws:s3:::us-west-2.opendata.source.coop/clay/lgnd-clay-v1-5-sentinel-2-l2a",
         "Region": "us-west-2",
@@ -27921,31 +27946,6 @@
         "Explore": [
             "[Browse Dataset](https://source.coop/clay/lgnd-clay-v1-5-sentinel-2-l2a)"
         ],
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "LGND Clay v1.5 Sentinel-2",
-        "Description": "Notifications for new data as it arrives",
-        "ARN": "arn:aws:sns:us-west-2:417712557820:source_coop-clay-lgnd-clay-v1-5-sentinel-2-l2a_new-object",
-        "Region": "us-west-2",
-        "Type": "SNS Topic",
-        "Documentation": "https://source.coop/clay/lgnd-clay-v1-5-sentinel-2-l2a",
-        "Contact": "contact@madewithclay.org",
-        "ManagedBy": "[Source Cooperative](https://source.coop/)",
-        "UpdateFrequency": "As new data versions become available",
-        "License": "Creative Commons Attribution 4.0 International License",
-        "Tags": [
-            "aws-pds",
-            "satellite imagery",
-            "earth observation",
-            "machine learning",
-            "imaging",
-            "computer vision"
-        ],
-        "Explore": null,
         "RequesterPays": null,
         "ControlledAccess": null,
         "AccountRequired": null,
@@ -28456,8 +28456,8 @@
     },
     {
         "Name": "MAN TruckScenes",
-        "Description": "MAN TruckScenes trainval",
-        "ARN": "arn:aws:s3:::man-truckscenes/release/trainval/",
+        "Description": "MAN TruckScenes test",
+        "ARN": "arn:aws:s3:::man-truckscenes/release/test/",
         "Region": "eu-central-1",
         "Type": "S3 Bucket",
         "Documentation": "https://www.man.eu/truckscenes",
@@ -28522,8 +28522,8 @@
     },
     {
         "Name": "MAN TruckScenes",
-        "Description": "MAN TruckScenes test",
-        "ARN": "arn:aws:s3:::man-truckscenes/release/test/",
+        "Description": "MAN TruckScenes trainval",
+        "ARN": "arn:aws:s3:::man-truckscenes/release/trainval/",
         "Region": "eu-central-1",
         "Type": "S3 Bucket",
         "Documentation": "https://www.man.eu/truckscenes",
@@ -30140,32 +30140,6 @@
     },
     {
         "Name": "MeerKAT Radio Observations of ESO 137-006",
-        "Description": "Update notifications for s3://ratt-public-data Users can subscribe to this SNS topic with AWS Lambda or AWS Simple Queue Service",
-        "ARN": "arn:aws:sns:af-south-1:666850927229:ratt-public-data-object_created",
-        "Region": "af-south-1",
-        "Type": "SNS Topic",
-        "Documentation": "https://github.com/ratt-ru/ratt-public-open-data-tutorial/blob/main/documentation.md",
-        "Contact": "sperkins@sarao.ac.za",
-        "ManagedBy": "[South African Radio Astronomy Observatory (SARAO)](https://www.sarao.ac.za)",
-        "UpdateFrequency": "Not updated",
-        "License": "Creative Commons Attribution 4.0 International (CC BY 4.0).Attribution required for refereed scientific publications \u2014 please citeRamatsoku et al. (2020), A&A 636, L1, https://doi.org/10.1051/0004-6361/202037800.",
-        "Tags": [
-            "aws-pds",
-            "astronomy",
-            "archives",
-            "imaging",
-            "survey",
-            "zarr",
-            "signal processing"
-        ],
-        "Explore": null,
-        "RequesterPays": null,
-        "ControlledAccess": null,
-        "AccountRequired": null,
-        "Host": null
-    },
-    {
-        "Name": "MeerKAT Radio Observations of ESO 137-006",
         "Description": "MeerKAT Measurement Sets for ESO 137-006 in Zarr format Includes one primarycalibrator dataset (ms1_primaryzarr) and two target-field datasets(ms1_targetzarr, ms2_targetzarr) Each Measurement Set contains raw andcalibrated visibilities, flags, weights, UVW coordinates, and antenna/timingmetadata, stored as chunked Zarr arrays accessible via dask-ms",
         "ARN": "arn:aws:s3:::ratt-public-data/ESO137",
         "Region": "af-south-1",
@@ -30193,6 +30167,32 @@
         "Host": null
     },
     {
+        "Name": "MeerKAT Radio Observations of ESO 137-006",
+        "Description": "Update notifications for s3://ratt-public-data Users can subscribe to this SNS topic with AWS Lambda or AWS Simple Queue Service",
+        "ARN": "arn:aws:sns:af-south-1:666850927229:ratt-public-data-object_created",
+        "Region": "af-south-1",
+        "Type": "SNS Topic",
+        "Documentation": "https://github.com/ratt-ru/ratt-public-open-data-tutorial/blob/main/documentation.md",
+        "Contact": "sperkins@sarao.ac.za",
+        "ManagedBy": "[South African Radio Astronomy Observatory (SARAO)](https://www.sarao.ac.za)",
+        "UpdateFrequency": "Not updated",
+        "License": "Creative Commons Attribution 4.0 International (CC BY 4.0).Attribution required for refereed scientific publications \u2014 please citeRamatsoku et al. (2020), A&A 636, L1, https://doi.org/10.1051/0004-6361/202037800.",
+        "Tags": [
+            "aws-pds",
+            "astronomy",
+            "archives",
+            "imaging",
+            "survey",
+            "zarr",
+            "signal processing"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
         "Name": "MegaScenes",
         "Description": "The MegaScenes Dataset is an extensive collection of around 430k scenes, featuring over 100k structure-from-motion reconstructions and over 2 million registered images The format of the reconstructions follows COLMAP",
         "ARN": "arn:aws:s3:::megascenes",
@@ -30208,6 +30208,37 @@
             "benchmark",
             "computer vision",
             "deep learning"
+        ],
+        "Explore": null,
+        "RequesterPays": null,
+        "ControlledAccess": null,
+        "AccountRequired": null,
+        "Host": null
+    },
+    {
+        "Name": "MemProtMD: Membrane Proteins in Self-Assembled Lipid Bilayers",
+        "Description": "Simulations, structures, per-residue analysis, images and catalogue tables for every MemProtMD entry",
+        "ARN": "arn:aws:s3:::memprotmd-data",
+        "Region": "eu-north-1",
+        "Type": "S3 Bucket",
+        "Documentation": "https://github.com/stansfeldlab/stansfeldlab.github.io/blob/main/open-data/memprotmd/README.md",
+        "Contact": "https://stansfeldlab.github.io/memprotmd/#/about",
+        "ManagedBy": "[Stansfeld Research Group, University of Warwick](https://stansfeldlab.github.io/)",
+        "UpdateFrequency": "New membrane protein structures are simulated as the PDB releases them, typically weekly.",
+        "License": "[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)",
+        "Tags": [
+            "aws-pds",
+            "amino acid",
+            "bioinformatics",
+            "biomolecular modeling",
+            "life sciences",
+            "machine learning",
+            "molecular dynamics",
+            "molecule",
+            "parquet",
+            "protein",
+            "simulations",
+            "structural biology"
         ],
         "Explore": null,
         "RequesterPays": null,
@@ -49395,8 +49426,8 @@
     },
     {
         "Name": "NASA ATom Project",
-        "Description": "ATom_Aerosol_Properties_V2_2111 v21 - This dataset contains comprehensive measurements of aerosol microphysical, chemical, and optical properties derived for both dry and ambient conditions from in situ measurements made during the four ATom campaigns The dataset includes composition-resolved size distributions the integrated mass of sulfate, organics, nitrate, sea salt, dust, black carbon, and other compounds in coarse and fine fractions; extinction and absorption coefficients from each species at both dry and ambient conditions; asymmetry parameters; Angstrom exponents; and fitted lognormal functions to describe the size dis",
-        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/atom/ATom_Aerosol_Properties_V2/data",
+        "Description": "ATom_FullModel_DataStream_1877 v1 - This dataset provides Modeling Data Stream (MDS) and Reactivity Data Stream (RDS) products for each of the four ATom campaigns conducted from 2016 to 2018 MDS files contain the atmospheric constituents needed to model the RDS of the air parcels along ATom flight paths",
+        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/atom/ATom_FullModel_DataStream/data",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://www.earthdata.nasa.gov/data/projects/atom",
@@ -50347,8 +50378,8 @@
     },
     {
         "Name": "NASA ATom Project",
-        "Description": "ATom_FullModel_DataStream_1877 v1 - This dataset provides Modeling Data Stream (MDS) and Reactivity Data Stream (RDS) products for each of the four ATom campaigns conducted from 2016 to 2018 MDS files contain the atmospheric constituents needed to model the RDS of the air parcels along ATom flight paths",
-        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/atom/ATom_FullModel_DataStream/data",
+        "Description": "ATom_Aerosol_Properties_V2_2111 v21 - This dataset contains comprehensive measurements of aerosol microphysical, chemical, and optical properties derived for both dry and ambient conditions from in situ measurements made during the four ATom campaigns The dataset includes composition-resolved size distributions the integrated mass of sulfate, organics, nitrate, sea salt, dust, black carbon, and other compounds in coarse and fine fractions; extinction and absorption coefficients from each species at both dry and ambient conditions; asymmetry parameters; Angstrom exponents; and fitted lognormal functions to describe the size dis",
+        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/atom/ATom_Aerosol_Properties_V2/data",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://www.earthdata.nasa.gov/data/projects/atom",
@@ -111589,8 +111620,8 @@
     },
     {
         "Name": "NASA LBA-ECO Project",
-        "Description": "CD08_Leaf_Isotopes_Manaus_1245 v1 - This data set provides measurements for carbon (C), nitrogen (N), leaf area index (LAI), and carbon isotope ratio data (13C and 14C) of leaves sampled at the Manaus ZF2 Jacaranda transect area, Amazonas, Brazil, in 2001 Leaf tips and the petioles from the youngest and oldest leaves from a sampled branch were analyzed for nine different species",
-        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/lba/carbon_dynamics/CD08_Leaf_Isotopes_Manaus/data",
+        "Description": "CD08_Radiocarbon_Dates_Manaus_996 v1 - This data set reports the ages and growth rates of trees as determined by radiocarbon dating (14C), selected from a logging operation near the city of Itacoatiara, about 250 km east of Manaus, Brazil in 1997 Samples were collected from forty-four trees from 15 species with a basal diameter greater than 100 cm and prepared for radiocarbon dating by Accelerator Mass Spectrometry (AMS) at Lawrence Livermore National Laboratory",
+        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/lba/carbon_dynamics/CD08_Radiocarbon_Dates_Manaus/data",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://earthdata.nasa.gov/",
@@ -113565,8 +113596,8 @@
     },
     {
         "Name": "NASA LBA-ECO Project",
-        "Description": "CD05_Fuel_Loads_1233 v1 - This data set contains estimates of understory fuel loads (forest litter) at six locations near Paragominas in Northeastern Amazonia Samples were collected from three different forest conditions: primary forest, logged forest, and burned forest",
-        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/lba/grab_bag/CD05_Fuel_Loads/data",
+        "Description": "ND07_PLFA_Soils_Microbial_Biomass_1017 v1 - This data set reports the microbial biomass in soil samples collected from the Cerrado, a woodlands-savannah area, in Brasilia, Brazil Microbial biomass was determined as the total concentration of phospholipid fatty acids (PLFAs)",
+        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/lba/nutrient_dynamics/ND07_PLFA_Soils_Microbial_Biomass/data",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://earthdata.nasa.gov/",
@@ -113603,8 +113634,8 @@
     },
     {
         "Name": "NASA LBA-ECO Project",
-        "Description": "ND07_PLFA_Soils_Microbial_Biomass_1017 v1 - This data set reports the microbial biomass in soil samples collected from the Cerrado, a woodlands-savannah area, in Brasilia, Brazil Microbial biomass was determined as the total concentration of phospholipid fatty acids (PLFAs)",
-        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/lba/nutrient_dynamics/ND07_PLFA_Soils_Microbial_Biomass/data",
+        "Description": "CD05_Fuel_Loads_1233 v1 - This data set contains estimates of understory fuel loads (forest litter) at six locations near Paragominas in Northeastern Amazonia Samples were collected from three different forest conditions: primary forest, logged forest, and burned forest",
+        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/lba/grab_bag/CD05_Fuel_Loads/data",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://earthdata.nasa.gov/",
@@ -119113,8 +119144,8 @@
     },
     {
         "Name": "NASA LBA-ECO Project",
-        "Description": "CD08_Radiocarbon_Dates_Manaus_996 v1 - This data set reports the ages and growth rates of trees as determined by radiocarbon dating (14C), selected from a logging operation near the city of Itacoatiara, about 250 km east of Manaus, Brazil in 1997 Samples were collected from forty-four trees from 15 species with a basal diameter greater than 100 cm and prepared for radiocarbon dating by Accelerator Mass Spectrometry (AMS) at Lawrence Livermore National Laboratory",
-        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/lba/carbon_dynamics/CD08_Radiocarbon_Dates_Manaus/data",
+        "Description": "CD08_Leaf_Isotopes_Manaus_1245 v1 - This data set provides measurements for carbon (C), nitrogen (N), leaf area index (LAI), and carbon isotope ratio data (13C and 14C) of leaves sampled at the Manaus ZF2 Jacaranda transect area, Amazonas, Brazil, in 2001 Leaf tips and the petioles from the youngest and oldest leaves from a sampled branch were analyzed for nine different species",
+        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/lba/carbon_dynamics/CD08_Leaf_Isotopes_Manaus/data",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://earthdata.nasa.gov/",
@@ -120747,8 +120778,8 @@
     },
     {
         "Name": "NASA LBA-ECO Project",
-        "Description": "CD02_Atmosphere_CO2_Isotopes_1011 v1 - This data set reports carbon and oxygen stable isotope ratios of atmospheric carbon dioxide (CO2) collected at several forest and pasture sites and in the free troposphere over Amazonia There are three comma-delimited ASCII files with this data set",
-        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/lba/carbon_dynamics/CD02_Atmosphere_CO2_Isotopes/data",
+        "Description": "CD01_BRAMS_907 v1 - We have investigated mesoscale variations of atmospheric CO2 over a heterogeneous landscape of forests, pastures, and large rivers during the Santarem Mesoscale Campaign (SMC) of August 2001 The variations of atmospheric CO2 concentration were simulated using the Colorado State University (CSU) Regional Atmospheric Modeling System (RAMS) with four nested grids that included a 1-km finest grid centered on the Flona Tapajos",
+        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/lba/carbon_dynamics/CD01_BRAMS/data",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://earthdata.nasa.gov/",
@@ -120785,8 +120816,8 @@
     },
     {
         "Name": "NASA LBA-ECO Project",
-        "Description": "CD01_BRAMS_907 v1 - We have investigated mesoscale variations of atmospheric CO2 over a heterogeneous landscape of forests, pastures, and large rivers during the Santarem Mesoscale Campaign (SMC) of August 2001 The variations of atmospheric CO2 concentration were simulated using the Colorado State University (CSU) Regional Atmospheric Modeling System (RAMS) with four nested grids that included a 1-km finest grid centered on the Flona Tapajos",
-        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/lba/carbon_dynamics/CD01_BRAMS/data",
+        "Description": "CD02_Atmosphere_CO2_Isotopes_1011 v1 - This data set reports carbon and oxygen stable isotope ratios of atmospheric carbon dioxide (CO2) collected at several forest and pasture sites and in the free troposphere over Amazonia There are three comma-delimited ASCII files with this data set",
+        "ARN": "arn:aws:s3:::ornl-cumulus-prod-protected/lba/carbon_dynamics/CD02_Atmosphere_CO2_Isotopes/data",
         "Region": "us-west-2",
         "Type": "S3 Bucket",
         "Documentation": "https://earthdata.nasa.gov/",
