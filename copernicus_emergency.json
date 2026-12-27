@@ -1,6 +1,176 @@
 [
     {
         "type": "Collection",
+        "id": "cems-glofas-forecast",
+        "stac_version": "1.1.0",
+        "title": "River discharge and related forecasted data by the Global Flood Awareness System",
+        "description": "This dataset provides an ensemble of forecast time series of gridded hydrological data. The dataset is a product of the Global Flood Awareness System (GloFAS) and offers a consistent representation of key hydrological variables across the global domain including:\n\nAverage river discharge in the last 24 hours\nSoil wetness index (root zone)\nSnow depth water equivalent\nRunoff water equivalent (surface plus subsurface)\n\nAlso provided are static files for interpretation, containing the upstream area, the elevation and the local drain direction, available for download from this entry for each system version (see the table of related variables).\nThis dataset was produced by forcing the open-source LISFLOOD hydrological model with input from the European Centre for Medium-range Weather Forecasts (ECMWF). Two forcings are available: the ensemble forecast of the ECMWF Integrated Forecasting System (ECMWF-IFS; control and perturbed members) and the single forecast of the ECMWF Artificial Intelligence Forecasting System (ECMWF-AIFS), both with lead times up to 15 days.\nCompanion datasets, also available through the Early Warning Data Store (EWDS), are sub-seasonal forecasts with lead times up to 46 days; reforecasts of the medium- to sub-seasonal range, used for skill assessment and post-processing; historical simulations which can be used to derive the hydrological climatology and for verification; and seasonal forecasts for users looking for longer lead times, which also include the seasonal reforecasts for research, local skill assessment and post-processing. For users looking specifically for European hydrological data, see the European Flood Awareness System (EFAS) forecasts and historical simulations.\nAll the GloFAS and EFAS datasets are part of the operational flood forecasting within the Copernicus Emergency Management Service (CEMS), which is managed, technically implemented and developed by the European Commission\u2019s Joint Research Centre.",
+        "summaries": "{}",
+        "providers": [
+            {
+                "name": "ECMWF"
+            }
+        ],
+        "keywords": [
+            "Temporal coverage: Past",
+            "Spatial coverage: Global",
+            "Provider: Copernicus CEMS",
+            "Variable domain: Land (hydrology)",
+            "Temporal coverage: Present",
+            "Temporal coverage: Future",
+            "Product type: Forecasts"
+        ],
+        "license": "other",
+        "extent": {
+            "spatial": {
+                "bbox": [
+                    [
+                        -180,
+                        -60,
+                        180,
+                        90
+                    ]
+                ]
+            },
+            "temporal": {
+                "interval": [
+                    [
+                        "2023-07-26T00:00:00Z",
+                        "2026-12-26T00:00:00Z"
+                    ]
+                ]
+            }
+        },
+        "links": [
+            {
+                "rel": "self",
+                "type": "application/json",
+                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/collections/cems-glofas-forecast"
+            },
+            {
+                "rel": "parent",
+                "type": "application/json",
+                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
+            },
+            {
+                "rel": "root",
+                "type": "application/json",
+                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
+            }
+        ],
+        "assets": {
+            "thumbnail": {
+                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cems-glofas-forecast/overview_2290600774f5013864f894e713aca8906e4547b308e20605436ce23685d8e794.png",
+                "type": "image/jpg",
+                "roles": [
+                    "thumbnail"
+                ],
+                "thumborHref": "https://ewds.climate.copernicus.eu/thumbnails/NRwdlFrJk3VCHmZ3WG1w7B3bO2A=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cems-glofas-forecast/overview_2290600774f5013864f894e713aca8906e4547b308e20605436ce23685d8e794.png"
+            }
+        },
+        "published": "2020-05-19T00:00:00Z",
+        "updated": "2026-12-26T00:00:00Z",
+        "sci:doi": "10.24381/cds.ff1aef77",
+        "cads:message": {
+            "id": "contents/cems/2026-12-14-warning-cems-glofas-forecast.md",
+            "date": "2026-12-14T00:00:00Z",
+            "summary": null,
+            "url": null,
+            "severity": "warning",
+            "content": "Since 10 December 2026, the system version value **\"operational\" is no longer available: use \"version_5_0\"** for GloFAS v5.0. Since 14 December 2026, the \"System version\" option accepts **only one version per request**, and the GloFAS v4.0 forecasts are split by forecast date: **version_4_0** up to 8 December 2026, and **version_4_0_legacy** from 9 December 2026 (produced for 10 months). **API requests using \"operational\", several system versions, or version_4_0 after 8 December 2026 must be updated**; a request covering both v4.0 periods must be split in two. The \"Show API request code\" button on the download form gives the correct values.",
+            "live": true,
+            "show_date": true
+        },
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-12-27T02:15:48.942000+00:00"
+        },
+        "cads:update_frequency": "Daily",
+        "cads:fair": 96
+    },
+    {
+        "type": "Collection",
+        "id": "cems-glofas-historical",
+        "stac_version": "1.1.0",
+        "title": "River discharge and related historical data from the Global Flood Awareness System",
+        "description": "This dataset provides gridded modelled daily hydrological time series forced with meteorological reanalysis data. The dataset is a product of the Global Flood Awareness System (GloFAS) and offers a consistent representation of key hydrological variables across the global domain including:\n\nAverage river discharge in the last 24 hours\nSoil wetness index (root zone)\nSnow depth water equivalent\nRunoff water equivalent (surface plus subsurface)\n\nAlso provided are static files for interpretation, containing the upstream area, the elevation and the local drain direction (see the table of related variables and the associated link in the documentation).\nThis dataset was produced by forcing the open-source LISFLOOD hydrological model with ERA5 meteorological reanalysis data, interpolated to the GloFAS resolution, produced at a 24-hourly timestep. Two variations of the ERA5 forcing data are used, resulting in two types of hydrological data: intermediate and consolidated. Intermediate hydrological data is produced using ERA5 Near Real Time (ERA5T) data and is updated daily and available in near real time. Consolidated hydrological data is produced using the consolidated ERA5 reanalysis and is updated monthly and available approximately three months behind real time.\nCompanion datasets, also available through the Early Warning Data Store (EWDS), are medium-range forecasts; sub-seasonal forecasts with lead times up to 46 days; reforecasts of the medium- to sub-seasonal range, used for skill assessment and post-processing; and seasonal forecasts for users looking for longer lead times, which also include the seasonal reforecasts for research, local skill assessment and post-processing. For users specifically interested in European hydrological data, see the European Flood Awareness System (EFAS) forecasts and historical simulations. \nAll the GloFAS and EFAS datasets are part of the operational flood forecasting within the Copernicus Emergency Management Service (CEMS), which is managed, technically implemented and developed by the European Commission\u2019s Joint Research Centre.",
+        "summaries": "{}",
+        "providers": [
+            {
+                "name": "ECMWF"
+            }
+        ],
+        "keywords": [
+            "Product type: Reanalysis",
+            "Temporal coverage: Past",
+            "Spatial coverage: Global",
+            "Provider: Copernicus CEMS",
+            "Variable domain: Land (hydrology)",
+            "Temporal coverage: Present"
+        ],
+        "license": "other",
+        "extent": {
+            "spatial": {
+                "bbox": [
+                    [
+                        -180,
+                        -60,
+                        180,
+                        90
+                    ]
+                ]
+            },
+            "temporal": {
+                "interval": [
+                    [
+                        "1979-01-01T00:00:00Z",
+                        "2026-12-24T00:00:00Z"
+                    ]
+                ]
+            }
+        },
+        "links": [
+            {
+                "rel": "self",
+                "type": "application/json",
+                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/collections/cems-glofas-historical"
+            },
+            {
+                "rel": "parent",
+                "type": "application/json",
+                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
+            },
+            {
+                "rel": "root",
+                "type": "application/json",
+                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
+            }
+        ],
+        "assets": {
+            "thumbnail": {
+                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cems-glofas-historical/overview_3577f3b80336d2fde0e3bfeef2d5678153abced25d304e3a50facb0bd0520498.png",
+                "type": "image/jpg",
+                "roles": [
+                    "thumbnail"
+                ],
+                "thumborHref": "https://ewds.climate.copernicus.eu/thumbnails/WS7ip0Y04jVgidpZpSSTuueP2jY=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cems-glofas-historical/overview_3577f3b80336d2fde0e3bfeef2d5678153abced25d304e3a50facb0bd0520498.png"
+            }
+        },
+        "published": "2019-11-05T00:00:00Z",
+        "updated": "2026-12-26T00:00:00Z",
+        "sci:doi": "10.24381/cds.a4fdd6b9",
+        "cads:message": null,
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-12-27T02:16:06.100027+00:00"
+        },
+        "cads:update_frequency": "Daily",
+        "cads:fair": 96
+    },
+    {
+        "type": "Collection",
         "id": "efas-historical",
         "stac_version": "1.1.0",
         "title": "River discharge and related historical data from the European Flood Awareness System",
@@ -34,7 +204,7 @@
                 "interval": [
                     [
                         "1991-01-01T00:00:00Z",
-                        "2026-12-16T00:00:00Z"
+                        "2026-12-23T00:00:00Z"
                     ]
                 ]
             }
@@ -67,16 +237,16 @@
             }
         },
         "published": "2019-05-09T00:00:00Z",
-        "updated": "2026-12-19T00:00:00Z",
+        "updated": "2026-12-26T00:00:00Z",
         "sci:doi": "10.24381/cds.e3458969",
+        "cads:message": null,
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-20T02:15:34.366580+00:00"
+            "timestamp": "2026-12-27T02:16:02.708634+00:00"
         },
         "cads:update_frequency": "Daily",
-        "cads:fair": 84,
-        "cads:message": null
+        "cads:fair": 84
     },
     {
         "type": "Collection",
@@ -115,7 +285,7 @@
                 "interval": [
                     [
                         "2026-12-09T00:00:00Z",
-                        "2026-12-19T00:00:00Z"
+                        "2026-12-26T00:00:00Z"
                     ]
                 ]
             }
@@ -148,186 +318,16 @@
             }
         },
         "published": "2026-12-10T00:00:00Z",
-        "updated": "2026-12-19T00:00:00Z",
+        "updated": "2026-12-26T00:00:00Z",
         "sci:doi": "10.24381/ec3214ea",
+        "cads:message": null,
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-20T02:16:09.526663+00:00"
+            "timestamp": "2026-12-27T02:16:02.526397+00:00"
         },
         "cads:update_frequency": "Daily",
-        "cads:fair": 96,
-        "cads:message": null
-    },
-    {
-        "type": "Collection",
-        "id": "cems-glofas-historical",
-        "stac_version": "1.1.0",
-        "title": "River discharge and related historical data from the Global Flood Awareness System",
-        "description": "This dataset provides gridded modelled daily hydrological time series forced with meteorological reanalysis data. The dataset is a product of the Global Flood Awareness System (GloFAS) and offers a consistent representation of key hydrological variables across the global domain including:\n\nAverage river discharge in the last 24 hours\nSoil wetness index (root zone)\nSnow depth water equivalent\nRunoff water equivalent (surface plus subsurface)\n\nAlso provided are static files for interpretation, containing the upstream area, the elevation and the local drain direction (see the table of related variables and the associated link in the documentation).\nThis dataset was produced by forcing the open-source LISFLOOD hydrological model with ERA5 meteorological reanalysis data, interpolated to the GloFAS resolution, produced at a 24-hourly timestep. Two variations of the ERA5 forcing data are used, resulting in two types of hydrological data: intermediate and consolidated. Intermediate hydrological data is produced using ERA5 Near Real Time (ERA5T) data and is updated daily and available in near real time. Consolidated hydrological data is produced using the consolidated ERA5 reanalysis and is updated monthly and available approximately three months behind real time.\nCompanion datasets, also available through the Early Warning Data Store (EWDS), are medium-range forecasts; sub-seasonal forecasts with lead times up to 46 days; reforecasts of the medium- to sub-seasonal range, used for skill assessment and post-processing; and seasonal forecasts for users looking for longer lead times, which also include the seasonal reforecasts for research, local skill assessment and post-processing. For users specifically interested in European hydrological data, see the European Flood Awareness System (EFAS) forecasts and historical simulations. \nAll the GloFAS and EFAS datasets are part of the operational flood forecasting within the Copernicus Emergency Management Service (CEMS), which is managed, technically implemented and developed by the European Commission\u2019s Joint Research Centre.",
-        "summaries": "{}",
-        "providers": [
-            {
-                "name": "ECMWF"
-            }
-        ],
-        "keywords": [
-            "Product type: Reanalysis",
-            "Temporal coverage: Past",
-            "Spatial coverage: Global",
-            "Provider: Copernicus CEMS",
-            "Variable domain: Land (hydrology)",
-            "Temporal coverage: Present"
-        ],
-        "license": "other",
-        "extent": {
-            "spatial": {
-                "bbox": [
-                    [
-                        -180,
-                        -60,
-                        180,
-                        90
-                    ]
-                ]
-            },
-            "temporal": {
-                "interval": [
-                    [
-                        "1979-01-01T00:00:00Z",
-                        "2026-12-17T00:00:00Z"
-                    ]
-                ]
-            }
-        },
-        "links": [
-            {
-                "rel": "self",
-                "type": "application/json",
-                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/collections/cems-glofas-historical"
-            },
-            {
-                "rel": "parent",
-                "type": "application/json",
-                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
-            },
-            {
-                "rel": "root",
-                "type": "application/json",
-                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
-            }
-        ],
-        "assets": {
-            "thumbnail": {
-                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cems-glofas-historical/overview_3577f3b80336d2fde0e3bfeef2d5678153abced25d304e3a50facb0bd0520498.png",
-                "type": "image/jpg",
-                "roles": [
-                    "thumbnail"
-                ],
-                "thumborHref": "https://ewds.climate.copernicus.eu/thumbnails/WS7ip0Y04jVgidpZpSSTuueP2jY=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cems-glofas-historical/overview_3577f3b80336d2fde0e3bfeef2d5678153abced25d304e3a50facb0bd0520498.png"
-            }
-        },
-        "published": "2019-11-05T00:00:00Z",
-        "updated": "2026-12-19T00:00:00Z",
-        "sci:doi": "10.24381/cds.a4fdd6b9",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-12-20T02:15:48.348868+00:00"
-        },
-        "cads:update_frequency": "Daily",
-        "cads:fair": 96,
-        "cads:message": null
-    },
-    {
-        "type": "Collection",
-        "id": "cems-glofas-forecast",
-        "stac_version": "1.1.0",
-        "title": "River discharge and related forecasted data by the Global Flood Awareness System",
-        "description": "This dataset provides an ensemble of forecast time series of gridded hydrological data. The dataset is a product of the Global Flood Awareness System (GloFAS) and offers a consistent representation of key hydrological variables across the global domain including:\n\nAverage river discharge in the last 24 hours\nSoil wetness index (root zone)\nSnow depth water equivalent\nRunoff water equivalent (surface plus subsurface)\n\nAlso provided are static files for interpretation, containing the upstream area, the elevation and the local drain direction, available for download from this entry for each system version (see the table of related variables).\nThis dataset was produced by forcing the open-source LISFLOOD hydrological model with input from the European Centre for Medium-range Weather Forecasts (ECMWF). Two forcings are available: the ensemble forecast of the ECMWF Integrated Forecasting System (ECMWF-IFS; control and perturbed members) and the single forecast of the ECMWF Artificial Intelligence Forecasting System (ECMWF-AIFS), both with lead times up to 15 days.\nCompanion datasets, also available through the Early Warning Data Store (EWDS), are sub-seasonal forecasts with lead times up to 46 days; reforecasts of the medium- to sub-seasonal range, used for skill assessment and post-processing; historical simulations which can be used to derive the hydrological climatology and for verification; and seasonal forecasts for users looking for longer lead times, which also include the seasonal reforecasts for research, local skill assessment and post-processing. For users looking specifically for European hydrological data, see the European Flood Awareness System (EFAS) forecasts and historical simulations.\nAll the GloFAS and EFAS datasets are part of the operational flood forecasting within the Copernicus Emergency Management Service (CEMS), which is managed, technically implemented and developed by the European Commission\u2019s Joint Research Centre.",
-        "summaries": "{}",
-        "providers": [
-            {
-                "name": "ECMWF"
-            }
-        ],
-        "keywords": [
-            "Temporal coverage: Past",
-            "Spatial coverage: Global",
-            "Provider: Copernicus CEMS",
-            "Variable domain: Land (hydrology)",
-            "Temporal coverage: Present",
-            "Temporal coverage: Future",
-            "Product type: Forecasts"
-        ],
-        "license": "other",
-        "extent": {
-            "spatial": {
-                "bbox": [
-                    [
-                        -180,
-                        -60,
-                        180,
-                        90
-                    ]
-                ]
-            },
-            "temporal": {
-                "interval": [
-                    [
-                        "2023-07-26T00:00:00Z",
-                        "2026-12-19T00:00:00Z"
-                    ]
-                ]
-            }
-        },
-        "links": [
-            {
-                "rel": "self",
-                "type": "application/json",
-                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/collections/cems-glofas-forecast"
-            },
-            {
-                "rel": "parent",
-                "type": "application/json",
-                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
-            },
-            {
-                "rel": "root",
-                "type": "application/json",
-                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
-            }
-        ],
-        "assets": {
-            "thumbnail": {
-                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/cems-glofas-forecast/overview_2290600774f5013864f894e713aca8906e4547b308e20605436ce23685d8e794.png",
-                "type": "image/jpg",
-                "roles": [
-                    "thumbnail"
-                ],
-                "thumborHref": "https://ewds.climate.copernicus.eu/thumbnails/NRwdlFrJk3VCHmZ3WG1w7B3bO2A=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/cems-glofas-forecast/overview_2290600774f5013864f894e713aca8906e4547b308e20605436ce23685d8e794.png"
-            }
-        },
-        "published": "2020-05-19T00:00:00Z",
-        "updated": "2026-12-19T00:00:00Z",
-        "sci:doi": "10.24381/cds.ff1aef77",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "down",
-            "timestamp": "2026-12-20T02:15:34.735112+00:00"
-        },
-        "cads:update_frequency": "Daily",
-        "cads:fair": 96,
-        "cads:message": {
-            "id": "contents/cems/2026-12-14-warning-cems-glofas-forecast.md",
-            "date": "2026-12-14T00:00:00Z",
-            "summary": null,
-            "url": null,
-            "severity": "warning",
-            "content": "Since 10 December 2026, the system version value **\"operational\" is no longer available: use \"version_5_0\"** for GloFAS v5.0. Since 14 December 2026, the \"System version\" option accepts **only one version per request**, and the GloFAS v4.0 forecasts are split by forecast date: **version_4_0** up to 8 December 2026, and **version_4_0_legacy** from 9 December 2026 (produced for 10 months). **API requests using \"operational\", several system versions, or version_4_0 after 8 December 2026 must be updated**; a request covering both v4.0 periods must be split in two. The \"Show API request code\" button on the download form gives the correct values.",
-            "live": true,
-            "show_date": true
-        }
+        "cads:fair": 96
     },
     {
         "type": "Collection",
@@ -364,7 +364,7 @@
                 "interval": [
                     [
                         "2018-10-11T00:00:00Z",
-                        "2026-11-16T00:00:00Z"
+                        "2026-11-23T00:00:00Z"
                     ]
                 ]
             }
@@ -397,16 +397,16 @@
             }
         },
         "published": "2019-05-09T00:00:00Z",
-        "updated": "2026-12-16T00:00:00Z",
+        "updated": "2026-12-23T00:00:00Z",
         "sci:doi": "10.24381/cds.9f696a7a",
+        "cads:message": null,
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-20T02:15:38.807078+00:00"
+            "timestamp": "2026-12-27T02:16:02.661402+00:00"
         },
         "cads:update_frequency": "Weekly",
-        "cads:fair": 84,
-        "cads:message": null
+        "cads:fair": 84
     },
     {
         "type": "Collection",
@@ -442,8 +442,8 @@
             "temporal": {
                 "interval": [
                     [
-                        "2024-11-21T00:00:00Z",
-                        "2026-12-13T00:00:00Z"
+                        "2023-03-27T00:00:00Z",
+                        "2026-12-09T00:00:00Z"
                     ]
                 ]
             }
@@ -476,16 +476,95 @@
             }
         },
         "published": "2020-12-09T00:00:00Z",
-        "updated": "2026-12-16T00:00:00Z",
+        "updated": "2026-12-23T00:00:00Z",
         "sci:doi": "10.24381/cds.2d78664e",
+        "cads:message": null,
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "down",
-            "timestamp": "2026-12-20T02:16:02.693516+00:00"
+            "timestamp": "2026-12-27T02:16:11.555672+00:00"
         },
         "cads:update_frequency": "Every 4 days (for each reference date)",
-        "cads:fair": 96,
-        "cads:message": null
+        "cads:fair": 96
+    },
+    {
+        "type": "Collection",
+        "id": "efas-seasonal",
+        "stac_version": "1.1.0",
+        "title": "Seasonal forecasts of river discharge and related data by the European Flood Awareness System",
+        "description": "This dataset provides gridded modelled daily hydrological time series forced with seasonal meteorological forecasts. The dataset is a consistent representation of the most important hydrological variables across the European Flood Awareness (EFAS) domain. The temporal resolution is daily forecasts initialised once a month consisting of:\n\nRiver discharge\nVolumetric soil moisture\nSnow water equivalent\nSoil wetness index (root zone)\nRunoff water equivalent (surface plus subsurface)\n\nAlso provided are auxiliary (time invariant) data to aid interpretation of river discharge and soil moisture data. These auxiliary data are the upstream area, elevation, soil depth, wilting capacity and field capacity. The latter three are provided at three soil levels, one for each of the three soil layers represented in LISFLOOD.\nThis data set was produced by forcing the open-source LISFLOOD hydrological model at a 1x1 arcminute resolution (~1.5 km at EFAS latitudes) with seasonal meteorological ensemble forecasts. For version 4.0 and older, the open-source LISFLOOD hydrological model was forced at a 5x5km resolution. The forecasts are initialised on the first of each month with a lead time of 215 days at 24-hour time steps. The meteorological data are seasonal forecasts (SEAS5) from the European Centre of Medium-range Weather Forecasts (ECMWF) with 51 ensemble members. The forecasts are available from November 2020.\nCompanion datasets, also available through the Early Warning Data Store (EWDS), are seasonal reforecasts for research, local skill assessment and post-processing of the seasonal forecasts. There are also medium-range forecasts for users who want to look at shorter time ranges. These are accompanied by historical simulations which can be used to derive the hydrological climatology, and medium-range reforecasts. For users looking for global hydrological data, we refer to the Global Flood Awareness System (GloFAS) forecasts and historical simulations.\nAll these datasets are part of the operational flood forecasting within the Copernicus Emergency Management Service (CEMS), which is managed, technically implemented and developed by the European Commission\u2019s Joint Research Centre.",
+        "summaries": "{}",
+        "providers": [
+            {
+                "name": "ECMWF"
+            }
+        ],
+        "keywords": [
+            "Spatial coverage: Europe",
+            "Provider: Copernicus CEMS",
+            "Product type: Seasonal forecasts",
+            "Variable domain: Land (hydrology)",
+            "Temporal coverage: Present"
+        ],
+        "license": "other",
+        "extent": {
+            "spatial": {
+                "bbox": [
+                    [
+                        0,
+                        -70,
+                        360,
+                        70
+                    ]
+                ]
+            },
+            "temporal": {
+                "interval": [
+                    [
+                        "2020-11-01T00:00:00Z",
+                        "2026-12-01T00:00:00Z"
+                    ]
+                ]
+            }
+        },
+        "links": [
+            {
+                "rel": "self",
+                "type": "application/json",
+                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/collections/efas-seasonal"
+            },
+            {
+                "rel": "parent",
+                "type": "application/json",
+                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
+            },
+            {
+                "rel": "root",
+                "type": "application/json",
+                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
+            }
+        ],
+        "assets": {
+            "thumbnail": {
+                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/efas-seasonal/overview_027e11ba4b15ebcb3217e766cb5c74cfd08665cf129d439a9ef52724a1961fa0.png",
+                "type": "image/jpg",
+                "roles": [
+                    "thumbnail"
+                ],
+                "thumborHref": "https://ewds.climate.copernicus.eu/thumbnails/O1bh_HpiA2OYGzlcy0IGnZu_pAI=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/efas-seasonal/overview_027e11ba4b15ebcb3217e766cb5c74cfd08665cf129d439a9ef52724a1961fa0.png"
+            }
+        },
+        "published": "2020-11-12T00:00:00Z",
+        "updated": "2026-12-10T00:00:00Z",
+        "sci:doi": "10.24381/cds.eb224b0e",
+        "cads:message": null,
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-12-27T02:16:12.949003+00:00"
+        },
+        "cads:update_frequency": "Monthly",
+        "cads:fair": 84
     },
     {
         "type": "Collection",
@@ -560,13 +639,6 @@
         "published": "2020-12-09T00:00:00Z",
         "updated": "2026-12-10T00:00:00Z",
         "sci:doi": "10.24381/cds.00b6c4fb",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "down",
-            "timestamp": "2026-12-20T02:15:48.211377+00:00"
-        },
-        "cads:update_frequency": "Monthly",
-        "cads:fair": 96,
         "cads:message": {
             "id": "contents/cems/2026-12-14-warning-cems-glofas-seasonal.md",
             "date": "2026-12-14T00:00:00Z",
@@ -576,86 +648,14 @@
             "content": "Since 10 December 2026, the system version value **\"operational\" is no longer available**. **API requests using \"operational\" must be updated: use \"version_5_0\"** for GloFAS v5.0, or an explicit earlier version. The \"Show API request code\" button on the download form gives the correct values.",
             "live": true,
             "show_date": true
-        }
-    },
-    {
-        "type": "Collection",
-        "id": "efas-seasonal",
-        "stac_version": "1.1.0",
-        "title": "Seasonal forecasts of river discharge and related data by the European Flood Awareness System",
-        "description": "This dataset provides gridded modelled daily hydrological time series forced with seasonal meteorological forecasts. The dataset is a consistent representation of the most important hydrological variables across the European Flood Awareness (EFAS) domain. The temporal resolution is daily forecasts initialised once a month consisting of:\n\nRiver discharge\nVolumetric soil moisture\nSnow water equivalent\nSoil wetness index (root zone)\nRunoff water equivalent (surface plus subsurface)\n\nAlso provided are auxiliary (time invariant) data to aid interpretation of river discharge and soil moisture data. These auxiliary data are the upstream area, elevation, soil depth, wilting capacity and field capacity. The latter three are provided at three soil levels, one for each of the three soil layers represented in LISFLOOD.\nThis data set was produced by forcing the open-source LISFLOOD hydrological model at a 1x1 arcminute resolution (~1.5 km at EFAS latitudes) with seasonal meteorological ensemble forecasts. For version 4.0 and older, the open-source LISFLOOD hydrological model was forced at a 5x5km resolution. The forecasts are initialised on the first of each month with a lead time of 215 days at 24-hour time steps. The meteorological data are seasonal forecasts (SEAS5) from the European Centre of Medium-range Weather Forecasts (ECMWF) with 51 ensemble members. The forecasts are available from November 2020.\nCompanion datasets, also available through the Early Warning Data Store (EWDS), are seasonal reforecasts for research, local skill assessment and post-processing of the seasonal forecasts. There are also medium-range forecasts for users who want to look at shorter time ranges. These are accompanied by historical simulations which can be used to derive the hydrological climatology, and medium-range reforecasts. For users looking for global hydrological data, we refer to the Global Flood Awareness System (GloFAS) forecasts and historical simulations.\nAll these datasets are part of the operational flood forecasting within the Copernicus Emergency Management Service (CEMS), which is managed, technically implemented and developed by the European Commission\u2019s Joint Research Centre.",
-        "summaries": "{}",
-        "providers": [
-            {
-                "name": "ECMWF"
-            }
-        ],
-        "keywords": [
-            "Spatial coverage: Europe",
-            "Provider: Copernicus CEMS",
-            "Product type: Seasonal forecasts",
-            "Variable domain: Land (hydrology)",
-            "Temporal coverage: Present"
-        ],
-        "license": "other",
-        "extent": {
-            "spatial": {
-                "bbox": [
-                    [
-                        0,
-                        -70,
-                        360,
-                        70
-                    ]
-                ]
-            },
-            "temporal": {
-                "interval": [
-                    [
-                        "2020-11-01T00:00:00Z",
-                        "2026-12-01T00:00:00Z"
-                    ]
-                ]
-            }
         },
-        "links": [
-            {
-                "rel": "self",
-                "type": "application/json",
-                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/collections/efas-seasonal"
-            },
-            {
-                "rel": "parent",
-                "type": "application/json",
-                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
-            },
-            {
-                "rel": "root",
-                "type": "application/json",
-                "href": "https://ewds.climate.copernicus.eu/api/catalogue/v1/"
-            }
-        ],
-        "assets": {
-            "thumbnail": {
-                "href": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/efas-seasonal/overview_027e11ba4b15ebcb3217e766cb5c74cfd08665cf129d439a9ef52724a1961fa0.png",
-                "type": "image/jpg",
-                "roles": [
-                    "thumbnail"
-                ],
-                "thumborHref": "https://ewds.climate.copernicus.eu/thumbnails/O1bh_HpiA2OYGzlcy0IGnZu_pAI=/150x0/filters:format(webp)/object-store.os-api.cci2.ecmwf.int/cci2-prod-catalogue/resources/efas-seasonal/overview_027e11ba4b15ebcb3217e766cb5c74cfd08665cf129d439a9ef52724a1961fa0.png"
-            }
-        },
-        "published": "2020-11-12T00:00:00Z",
-        "updated": "2026-12-10T00:00:00Z",
-        "sci:doi": "10.24381/cds.eb224b0e",
         "cads:disabled_reason": null,
         "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-12-20T02:16:50.046615+00:00"
+            "status": "down",
+            "timestamp": "2026-12-27T02:16:11.920138+00:00"
         },
         "cads:update_frequency": "Monthly",
-        "cads:fair": 84,
-        "cads:message": null
+        "cads:fair": 96
     },
     {
         "type": "Collection",
@@ -727,13 +727,6 @@
         "published": "2019-09-30T00:00:00Z",
         "updated": "2026-11-16T00:00:00Z",
         "sci:doi": "10.24381/cds.0e89c522",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-12-20T02:16:44.755183+00:00"
-        },
-        "cads:update_frequency": "Daily",
-        "cads:fair": 92,
         "cads:message": {
             "id": "contents/cems/2026-11-12-warning-cems-fire.md",
             "date": "2026-11-12T00:00:00Z",
@@ -743,7 +736,14 @@
             "content": "On Monday, 16th November 2026, updates to this dataset will cease until further notice. A new mars configuration is required to support this dataset into the future.\nPlease see [this page](https://confluence.ecmwf.int/spaces/CEMS/pages/738062330/Upgrade+of+the+Global+Wildfire+Mars+structure) for further details.",
             "live": true,
             "show_date": true
-        }
+        },
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-12-27T02:17:15.817214+00:00"
+        },
+        "cads:update_frequency": "Daily",
+        "cads:fair": 92
     },
     {
         "type": "Collection",
@@ -815,13 +815,6 @@
         "published": "2023-10-17T00:00:00Z",
         "updated": "2026-11-05T00:00:00Z",
         "sci:doi": "10.24381/cds.b9c753f1",
-        "cads:disabled_reason": null,
-        "cads:sanity_check": {
-            "status": "available",
-            "timestamp": "2026-12-20T02:17:26.943856+00:00"
-        },
-        "cads:update_frequency": "Monthly",
-        "cads:fair": 92,
         "cads:message": {
             "id": "contents/cems/2026-11-12-warning-cems-fire.md",
             "date": "2026-11-12T00:00:00Z",
@@ -831,7 +824,14 @@
             "content": "On Monday, 16th November 2026, updates to this dataset will cease until further notice. A new mars configuration is required to support this dataset into the future.\nPlease see [this page](https://confluence.ecmwf.int/spaces/CEMS/pages/738062330/Upgrade+of+the+Global+Wildfire+Mars+structure) for further details.",
             "live": true,
             "show_date": true
-        }
+        },
+        "cads:disabled_reason": null,
+        "cads:sanity_check": {
+            "status": "available",
+            "timestamp": "2026-12-27T02:17:18.564115+00:00"
+        },
+        "cads:update_frequency": "Monthly",
+        "cads:fair": 92
     },
     {
         "type": "Collection",
@@ -903,14 +903,14 @@
         "published": "2020-11-12T00:00:00Z",
         "updated": "2020-11-12T00:00:00Z",
         "sci:doi": "10.24381/cds.768eefc2",
+        "cads:message": null,
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-20T02:18:17.293782+00:00"
+            "timestamp": "2026-12-27T02:19:00.305967+00:00"
         },
         "cads:update_frequency": "Monthly",
-        "cads:fair": 84,
-        "cads:message": null
+        "cads:fair": 84
     },
     {
         "type": "Collection",
@@ -982,13 +982,13 @@
         "published": "2019-05-09T00:00:00Z",
         "updated": "2019-05-09T00:00:00Z",
         "sci:doi": "10.24381/cds.c83f560f",
+        "cads:message": null,
         "cads:disabled_reason": null,
         "cads:sanity_check": {
             "status": "available",
-            "timestamp": "2026-12-20T02:18:26.686113+00:00"
+            "timestamp": "2026-12-27T02:18:36.434715+00:00"
         },
         "cads:update_frequency": "Weekly",
-        "cads:fair": 84,
-        "cads:message": null
+        "cads:fair": 84
     }
 ]
